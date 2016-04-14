@@ -1,0 +1,46 @@
+---
+title: Releasing
+permalink: /Releasing/
+---
+
+This is a short documentation on creating a release of phpMyAdmin. The --tag option should not be used on pre-release versions.
+
+1.  Adjust ChangeLog in the target branch - at least release date has to be set
+2.  Checkout the **phpmyadmin** repository, **master** branch (even if you intend to release from another branch).
+3.  Run `./scripts/create-release.sh`, for example: `./scripts/create-release.sh` `3.3.0` `MAINT_3_3_0` `--tag` `--stable`
+4.  Follow instructions printed by the script, most imprtantly
+    -   Write release notes
+    -   Upload the files to the file server
+    -   Add news item and send announcement mails
+    -   Increase version in released branch
+
+Stable releases
+---------------
+
+For stable releases, we maintain separate STABLE branch in Git, which users can follow. This one is updated by pass `--stable` to the create release script:
+
+`./scripts/create-release.sh 4.5.4 MAINT_4_5_4 --tag --stable`
+
+Only most up to date stable branch should be marked as stable.
+
+Security release
+----------------
+
+If doing security release, you need to first merge embargoed security branch into release one:
+
+`git checkout MAINT_4_4_15`
+`git merge MAINT_4_4_15-security`
+
+Then you can follow the usual release instructions:
+
+`git checkout master`
+`./scripts/create-release.sh 4.4.15.3 MAINT_4_4_15 --tag`
+
+Removing stale maintenance branches
+-----------------------------------
+
+Once maintenance for given branch is over, it can be removed from git. For example once 4.5.4 is released, maintenance branch for 4.5.3 can be removed as it won't receive further updates:
+
+`git push origin :MAINT_4_5_3`
+
+[Category:Devel](/Category:Devel "wikilink")

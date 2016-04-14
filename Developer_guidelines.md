@@ -1,0 +1,90 @@
+---
+title: Developer guidelines
+permalink: /Developer_guidelines/
+---
+
+[phpMyAdmin](/phpMyAdmin "wikilink") is [Open Source](/:wikipedia:Open_source_software "wikilink"), so you're invited to contribute to it. Many great features have been written by other people and you too can help to make phpMyAdmin a useful tool.
+
+If you're planning to contribute source, please read the following information:
+
+Structure
+---------
+
+-   All files include `libraries/common.inc.php` (common functions) at the very top.
+-   Only configuration data should go in `libraries/config.default.php`. Please keep it free from other code.
+-   Commonly used functions should be added to `libraries/core.lib.php` or `libraries/common.lib.php` and more specific ones may be added within a library stored into the `libraries/` sub-directory.
+
+File names
+----------
+
+-   The file names should match purpose of the code
+-   In top level directory, there are scripts for user interface, starting with prefix indicating scope of actions (eg. `db_*` for database, `table_*` for table and `server_*` for server wide operations).
+-   In the libraries directory, each file should contain single class and should be named according to it (there is still some legacy code which does not follow this).
+
+Branches in Git
+---------------
+
+-   All new features are developed in master branch.
+-   There are also maintenance branches for every code stream (eg. all 4.1.x releases are made from QA_4_1 branch), these get bug fixes.
+-   There are branches for every release (eg. MAINT_4_1_1 for 4.1.1 release), which are used for possible security releases.
+
+Coding style
+------------
+
+-   Please stick with PEAR coding style and please try to keep your code as simple as possible: beginners are using phpMyAdmin as an example application.
+-   To verify coding style you can install PHP_CodeSniffer and validate your code using `phpcs` `--standard=PMAStandard` `file.php`, see [CodeSniffer](/CodeSniffer "wikilink") for more details.
+-   As far as possible, we want the scripts to be HTML 5 and CSS 2 compliant on one hand, they fit the [PEAR coding standards](http://pear.php.net/manual/en/standards.php) on the other hand. Please pay attention to this.
+-   The exception from PEAR coding standards is not wrapping long translated strings - it cause further complication to translators (embedded new lines in strings).
+-   Variables used for phpMyAdmin Configuration Storage should use underscores; i.e. `table_info` not `bookmarktable`.
+
+Indentation
+-----------
+
+-   Use an indent of 4 spaces, with no tabs.
+-   See [PEAR identation rules](http://pear.php.net/manual/en/standards.indenting.php) for more details.
+-   If you're using vim as an editor, tabs will automatically be converted into 4 spaces by the directive on top of each file in the phpMyAdmin codebase :
+
+` /* vim: set expandtab sw=4 ts=4 sts=4: */`
+
+Make sure to add this to your .vimrc to make it work :
+
+` set modeline`
+
+Unit testing
+------------
+
+We use several test suites to help ensure quality code. All new code should be covered by test cases to ensure proper [Unit Testing](/Unit_Testing "wikilink").
+
+Best practices
+--------------
+
+-   Please enable error reporting in PHP by `error_reporting` `=` `E_ALL` in `php.ini`.
+-   Please enable showing PHP errors and warnings by the `$cfg['Error_Handler']['display']` configuration directive, see [Config\#Error_Handler](/Config#Error_Handler "wikilink").
+-   Please use gettext wrappers around all messages (`__('Some` `text')` or `_ngettext()` function). See [Gettext for developers](/Gettext_for_developers "wikilink") for more information.
+-   The DBG extension ([PHP Debugger DBG](http://phpdbg.com/)) is now supported by phpMyAdmin for developers to better debug and profile their code. Please see the [configuration options](http://docs.phpmyadmin.net/en/latest/config.html#cfg_DBG) for more information.
+-   If you want to be really helpful, write an entry for the [ChangeLog](/ChangeLog "wikilink").
+
+Join mailing list
+-----------------
+
+-   Join the phpmyadmin-git mailinglist if you are interested in every single commit.
+-   When you have commit access, make sure you join this list with your sourceforce emailalias, otherwise every commit message email is placed in the moderation queue.
+
+Document the code
+-----------------
+
+-   Use inline documenation.
+-   PHP-Doc compatible for PHP.
+-   JS-Doc compatible for JavaScript.
+
+Author names
+------------
+
+Except from "borrowed" libraries like PHPExcel and tcpdf, we do not put author names in source code. Here are the reasons:
+
+-   over time, code gets modified so marking that some block of code was authored by X becomes misleading
+-   the source-code revision control (git for us) already tracks authorship (line by line)
+-   the author does not "own" the code; he may be more familiar with it but team members can modify it (and the community can propose patches)
+-   significant authors are credited our documentation.
+
+[Category:Devel](/Category:Devel "wikilink")

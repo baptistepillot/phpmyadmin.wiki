@@ -1,0 +1,52 @@
+---
+title: Continuous Integration
+permalink: /Continuous_Integration/
+---
+
+ci.phpmyadmin
+-------------
+
+Continous integration server runs at <http://ci.phpmyadmin.net/> . It is running Jenkins as described on [Jenkins Setup](/Jenkins_Setup "wikilink") page.
+
+It does two jobs:
+
+-   nightly full tests run
+-   tests master branch on every commit
+-   tests maintenance branches on every commit
+
+It is configured to send mails to all people who have commited code while the tests broke. This email is sent to devel mailing list as well.
+
+Travis CI
+---------
+
+[Travis CI](http://travis-ci.org) is used with integration to GitHub to test all commits and notify about failures.
+
+-   it tests master and maintenance branches on every commit
+-   it tests all pull requests and feeds it's status into pull requests (see [their blog for examples](http://about.travis-ci.org/blog/2012-09-04-pull-requests-just-got-even-more-awesome/))
+
+You can see current results here:
+
+-   <https://travis-ci.org/phpmyadmin/phpmyadmin>
+-   <https://travis-ci.org/phpmyadmin/error-reporting-server>
+
+Coveralls
+---------
+
+[Coveralls](https://coveralls.io/) is a tool to show testsuite coverage. For us it shows results from Travis CI.
+
+You can see current results here:
+
+-   <https://coveralls.io/r/phpmyadmin/phpmyadmin>
+-   <https://coveralls.io/r/phpmyadmin/error-reporting-server>
+
+Scrutinizer
+-----------
+
+The Scrutinizer service is another type of automated code checker. As of mid-2014, some of the checks might need tuning, but the nice thing is that it comments on pull requests and states the changes caused by it.
+
+You can see current results here:
+
+-   <https://scrutinizer-ci.com/g/phpmyadmin/phpmyadmin/>
+-   <https://scrutinizer-ci.com/g/phpmyadmin/error-reporting-server/>
+
+[Category:Devel](/Category:Devel "wikilink")
