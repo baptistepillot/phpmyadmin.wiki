@@ -1,1 +1,1 @@
-Welcome to the phpMyAdmin wiki!
+Welcome to the phpMyAdmin wiki! It is mostly focused on developers, if you are looking for user documentation, you can find it at <http://docs.phpmyadmin.net/>.
