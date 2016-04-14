@@ -1,1 +1,0 @@
-<includeonly>[{{ \#if: | | }}](/Category:Translations "wikilink")</includeonly>
