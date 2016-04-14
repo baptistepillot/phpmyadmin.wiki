@@ -3,7 +3,7 @@ Released November 20th, 2007.
 Release notes
 -------------
 
-This release fixes [PMASA-2007-8](/:pmasa:2007-8 "wikilink"),
+This release fixes [PMASA-2007-8](https://www.phpmyadmin.net/security/PMASA-2016-13/),
 
 see <http://sf.net/support/tracker.php?aid=1835123>
 

@@ -5,7 +5,7 @@ Release notes
 
 ### Fixes
 
--   XSS fix ([:pmasa:2006-6](/:pmasa:2006-6 "wikilink"))
+-   XSS fix ([:pmasa:2006-6](https://www.phpmyadmin.net/security/PMASA-2016-13/))
 -   Wrong import when ;; is at buffer boundary
 -   Duplicate id for checkbox on table Operations page
 -   Better behavior on the Add new fields page

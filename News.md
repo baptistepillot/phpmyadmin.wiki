@@ -2,7 +2,7 @@
 
 ### 2010-08-20
 
-[phpMyAdmin 3.3.5.1](/phpMyAdmin_3.3 "wikilink") and [phpMyAdmin 2.11.10.1](/phpMyAdmin_2.11.10 "wikilink") released (security fix [PMASA-2010-5](/:pmasa:2010-5 "wikilink")).
+[phpMyAdmin 3.3.5.1](/phpMyAdmin_3.3 "wikilink") and [phpMyAdmin 2.11.10.1](/phpMyAdmin_2.11.10 "wikilink") released (security fix [PMASA-2010-5](https://www.phpmyadmin.net/security/PMASA-2016-13/)).
 
 [phpMyAdmin 3.3.6-rc1](/phpMyAdmin_3.3 "wikilink") first release candidate (a bugfix release).
 
@@ -100,7 +100,7 @@
 
 ### 2009-10-12
 
-[phpMyAdmin 3.2.2.1](/phpMyAdmin_3.2 "wikilink") and [phpMyAdmin 2.11.9.6](/phpMyAdmin_2.11.9 "wikilink") released (security fix [PMASA-2009-6](/:pmasa:2009-6 "wikilink")).
+[phpMyAdmin 3.2.2.1](/phpMyAdmin_3.2 "wikilink") and [phpMyAdmin 2.11.9.6](/phpMyAdmin_2.11.9 "wikilink") released (security fix [PMASA-2009-6](https://www.phpmyadmin.net/security/PMASA-2016-13/)).
 
 ### 2009-09-13
 
@@ -120,7 +120,7 @@
 
 ### 2009-06-30
 
-[phpMyAdmin 3.2.0.1](/phpMyAdmin_3.2 "wikilink") released (security fix [PMASA-2009-5](/:pmasa:2009-5 "wikilink")).
+[phpMyAdmin 3.2.0.1](/phpMyAdmin_3.2 "wikilink") released (security fix [PMASA-2009-5](https://www.phpmyadmin.net/security/PMASA-2016-13/)).
 
 ### 2009-06-15
 
@@ -152,7 +152,7 @@
 
 ### 2009-04-14
 
-[phpMyAdmin 3.1.3.2](/phpMyAdmin_3.1 "wikilink") and [phpMyAdmin 3.1.4-rc1](/phpMyAdmin_3.1 "wikilink") released (security fix [PMASA-2009-4](/:pmasa:2009-4 "wikilink"), new release candidate).
+[phpMyAdmin 3.1.3.2](/phpMyAdmin_3.1 "wikilink") and [phpMyAdmin 3.1.4-rc1](/phpMyAdmin_3.1 "wikilink") released (security fix [PMASA-2009-4](https://www.phpmyadmin.net/security/PMASA-2016-13/), new release candidate).
 
 ### 2009-03-25
 
@@ -160,7 +160,7 @@ Wiki now has official address <http://wiki.phpmyadmin.net/> and you can now also
 
 ### 2009-03-24
 
-[phpMyAdmin 3.1.3.1](/phpMyAdmin_3.1 "wikilink") and [phpMyAdmin 2.11.9.5](/phpMyAdmin_2.11.9 "wikilink") released (security fix [PMASA-2009-1](/:pmasa:2009-1 "wikilink"), [PMASA-2009-2](/:pmasa:2009-2 "wikilink") and [PMASA-2009-3](/:pmasa:2009-3 "wikilink")).
+[phpMyAdmin 3.1.3.1](/phpMyAdmin_3.1 "wikilink") and [phpMyAdmin 2.11.9.5](/phpMyAdmin_2.11.9 "wikilink") released (security fix [PMASA-2009-1](https://www.phpmyadmin.net/security/PMASA-2016-13/), [PMASA-2009-2](https://www.phpmyadmin.net/security/PMASA-2016-13/) and [PMASA-2009-3](https://www.phpmyadmin.net/security/PMASA-2016-13/)).
 
 ### 2009-02-28
 
@@ -180,7 +180,7 @@ Wiki now has official address <http://wiki.phpmyadmin.net/> and you can now also
 
 ### 2008-12-09
 
-[phpMyAdmin 3.1.1](/phpMyAdmin_3.1 "wikilink") and [phpMyAdmin 2.11.9.4](/phpMyAdmin_2.11.9 "wikilink") released (bugfix/maintainance version, also fixes [PMASA-2008-10](/:pmasa:2008-10 "wikilink")).
+[phpMyAdmin 3.1.1](/phpMyAdmin_3.1 "wikilink") and [phpMyAdmin 2.11.9.4](/phpMyAdmin_2.11.9 "wikilink") released (bugfix/maintainance version, also fixes [PMASA-2008-10](https://www.phpmyadmin.net/security/PMASA-2016-13/)).
 
 ### 2008-12-06
 
@@ -200,7 +200,7 @@ phpMyAdmin has a new website, check it at <http://www.phpmyadmin.net/>
 
 ### 2008-10-30
 
-[phpMyAdmin 3.0.1.1](/phpMyAdmin_3.0.0 "wikilink") and [phpMyAdmin 2.11.9.3](/phpMyAdmin_2.11.9 "wikilink") released (which fixes [PMASA-2008-9](/:pmasa:2008-9 "wikilink")).
+[phpMyAdmin 3.0.1.1](/phpMyAdmin_3.0.0 "wikilink") and [phpMyAdmin 2.11.9.3](/phpMyAdmin_2.11.9 "wikilink") released (which fixes [PMASA-2008-9](https://www.phpmyadmin.net/security/PMASA-2016-13/)).
 
 ### 2008-10-22
 
@@ -220,7 +220,7 @@ phpMyAdmin has a new website, check it at <http://www.phpmyadmin.net/>
 
 ### 2008-09-15
 
-[phpMyAdmin 2.11.9.1](/phpMyAdmin_2.11.9 "wikilink") and [phpMyAdmin 3.0.0-rc2](/phpMyAdmin_3.0.0 "wikilink") released (mainly security fixes, see [PMASA-2008-7](/:pmasa:2008-7 "wikilink")).
+[phpMyAdmin 2.11.9.1](/phpMyAdmin_2.11.9 "wikilink") and [phpMyAdmin 3.0.0-rc2](/phpMyAdmin_3.0.0 "wikilink") released (mainly security fixes, see [PMASA-2008-7](https://www.phpmyadmin.net/security/PMASA-2016-13/)).
 
 ### 2008-09-07
 
@@ -248,11 +248,11 @@ Wiki has been updated to MediaWiki 1.13.0, if you encounter any problems, please
 
 ### 2008-07-15
 
-[phpMyAdmin 2.11.7.1](/phpMyAdmin_2.11.7 "wikilink") released (security fix, see [PMASA-2008-5](/:pmasa:2008-5 "wikilink")).
+[phpMyAdmin 2.11.7.1](/phpMyAdmin_2.11.7 "wikilink") released (security fix, see [PMASA-2008-5](https://www.phpmyadmin.net/security/PMASA-2016-13/)).
 
 ### 2008-06-23
 
-[phpMyAdmin 2.11.7](/phpMyAdmin_2.11.7 "wikilink") released (bugfix/maintainance version, also fixes [PMASA-2008-4](/:pmasa:2008-4 "wikilink")).
+[phpMyAdmin 2.11.7](/phpMyAdmin_2.11.7 "wikilink") released (bugfix/maintainance version, also fixes [PMASA-2008-4](https://www.phpmyadmin.net/security/PMASA-2016-13/)).
 
 ### 2008-04-29
 
@@ -260,7 +260,7 @@ Wiki has been updated to MediaWiki 1.13.0, if you encounter any problems, please
 
 ### 2008-04-23
 
-[phpMyAdmin 2.11.5.2](/phpMyAdmin_2.11.5.2 "wikilink") released (bugfix/maintainance version, fixes [PMASA-2008-3](/:pmasa:2008-3 "wikilink"))
+[phpMyAdmin 2.11.5.2](/phpMyAdmin_2.11.5.2 "wikilink") released (bugfix/maintainance version, fixes [PMASA-2008-3](https://www.phpmyadmin.net/security/PMASA-2016-13/))
 
 ### 2008-04-20
 
@@ -268,11 +268,11 @@ Wiki has been updated to MediaWiki 1.13.0, if you encounter any problems, please
 
 ### 2008-03-29
 
-[phpMyAdmin 2.11.5.1](/phpMyAdmin_2.11.5.1 "wikilink") released, fixes [PMASA-2008-2](/:pmasa:2008-2 "wikilink").
+[phpMyAdmin 2.11.5.1](/phpMyAdmin_2.11.5.1 "wikilink") released, fixes [PMASA-2008-2](https://www.phpmyadmin.net/security/PMASA-2016-13/).
 
 ### 2008-03-01
 
-[phpMyAdmin 2.11.5](/phpMyAdmin_2.11.5 "wikilink") released (bugfix/maintainance version, fixes [PMASA-2008-1](/:pmasa:2008-1 "wikilink") as well)
+[phpMyAdmin 2.11.5](/phpMyAdmin_2.11.5 "wikilink") released (bugfix/maintainance version, fixes [PMASA-2008-1](https://www.phpmyadmin.net/security/PMASA-2016-13/) as well)
 
 ### 2008-02-24
 
@@ -296,11 +296,11 @@ Wiki has been updated to MediaWiki 1.13.0, if you encounter any problems, please
 
 ### 2007-11-20
 
-[phpMyAdmin 2.11.2.2](/phpMyAdmin_2.11.2.2 "wikilink") released, fixes [PMASA-2007-8](/:pmasa:2007-8 "wikilink").
+[phpMyAdmin 2.11.2.2](/phpMyAdmin_2.11.2.2 "wikilink") released, fixes [PMASA-2007-8](https://www.phpmyadmin.net/security/PMASA-2016-13/).
 
 ### 2007-11-11
 
-[phpMyAdmin 2.11.2.1](/phpMyAdmin_2.11.2.1 "wikilink") released, fixes [PMASA-2007-7](/:pmasa:2007-7 "wikilink").
+[phpMyAdmin 2.11.2.1](/phpMyAdmin_2.11.2.1 "wikilink") released, fixes [PMASA-2007-7](https://www.phpmyadmin.net/security/PMASA-2016-13/).
 
 ### 2007-11-06
 
@@ -316,11 +316,11 @@ We decided to introduce stricter editing policy to fight against spam. In short 
 
 ### 2007-10-17
 
-[phpMyAdmin 2.11.1.2](/phpMyAdmin_2.11.1.2 "wikilink") released, fixes [PMASA-2007-6](/:pmasa:2007-6 "wikilink").
+[phpMyAdmin 2.11.1.2](/phpMyAdmin_2.11.1.2 "wikilink") released, fixes [PMASA-2007-6](https://www.phpmyadmin.net/security/PMASA-2016-13/).
 
 ### 2007-10-15
 
-[phpMyAdmin 2.11.1.1](/phpMyAdmin_2.11.1.1 "wikilink") released, fixes [PMASA-2007-5](/:pmasa:2007-5 "wikilink").
+[phpMyAdmin 2.11.1.1](/phpMyAdmin_2.11.1.1 "wikilink") released, fixes [PMASA-2007-5](https://www.phpmyadmin.net/security/PMASA-2016-13/).
 
 ### 2007-09-20
 

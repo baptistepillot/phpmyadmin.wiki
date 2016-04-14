@@ -7,7 +7,7 @@ Release notes
 
 ### About patch level 3
 
-Version 2.6.0-pl3 fixes [XSS](/XSS "wikilink") vulnerabilities. See the [PMASA-2004-3](/:pmasa:2004-3 "wikilink") security announcement.
+Version 2.6.0-pl3 fixes [XSS](/XSS "wikilink") vulnerabilities. See the [PMASA-2004-3](https://www.phpmyadmin.net/security/PMASA-2016-13/) security announcement.
 
 ### About patch level 2
 
