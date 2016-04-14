@@ -7,7 +7,7 @@ Supporting Conservancy in general
 
 We already support Conservancy with a percentage of our revenues. In March 2015 we agreed to donate yearly, let's confirm this and discuss about the amount for this year.
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 14:40, 26 November 2015 (CET)
+--[Lem9](https://github.com/Lem9) 14:40, 26 November 2015 (CET)
 
 ### Meeting
 
@@ -20,7 +20,7 @@ Summer without GSoC
 
 Since Google has declined our application this year, is there any other program we'd like to run or participate in?
 
---[Ibennetch](/User:Ibennetch "wikilink") ([talk](/User_talk:Ibennetch "wikilink")) 16:16, 7 March 2016 (CET)
+--[Ibennetch](https://github.com/Ibennetch) 16:16, 7 March 2016 (CET)
 
 ### Meeting
 
@@ -41,7 +41,7 @@ Links:
 
 \[1\] : <https://wiki.phpmyadmin.net/pma/Requirements>
 
---[Bansod_deven](/User:Bansod_deven "wikilink") ([talk](/User_talk:Bansod_deven "wikilink")) 11:37 AM, 12 March 2016 (CET)
+--[Bansod_deven](https://github.com/Bansod_deven) 11:37 AM, 12 March 2016 (CET)
 
 ### Meeting
 
@@ -54,7 +54,7 @@ Resignation
 
 Atul has announced his resignation; we'll have a formal vote about this.
 
---[Ibennetch](/User:Ibennetch "wikilink") ([talk](/User_talk:Ibennetch "wikilink")) 05:49, 4 April 2016 (CEST)
+--[Ibennetch](https://github.com/Ibennetch) 05:49, 4 April 2016 (CEST)
 
 ### Meeting
 
@@ -67,7 +67,7 @@ Team meeting
 
 It seems that only two members will be able to attend planned team meeting at DebConf, maybe it's time to reconsider it? However it might be too late to find better date in 2016...
 
---[Nijel](/User:Nijel "wikilink") ([talk](/User_talk:Nijel "wikilink")) 15:12, 5 April 2016 (CEST)
+--[Nijel](https://github.com/Nijel) 15:12, 5 April 2016 (CEST)
 
 ### Meeting
 
@@ -82,7 +82,7 @@ Contractors
 
 With Madhura ending the contract, we might be open to hire somebody else. Opinions?
 
---[Nijel](/User:Nijel "wikilink") ([talk](/User_talk:Nijel "wikilink")) 15:12, 5 April 2016 (CEST)
+--[Nijel](https://github.com/Nijel) 15:12, 5 April 2016 (CEST)
 
 ### Meeting
 
@@ -95,7 +95,7 @@ T-shirts for members
 
 I've received t-shirts Marc had and I'd like to send it to every team member who doesn't yet have it :-). I guess we should formally agree to spend money on sending t-shirts around the world.
 
---[Nijel](/User:Nijel "wikilink") ([talk](/User_talk:Nijel "wikilink")) 15:12, 5 April 2016 (CEST)
+--[Nijel](https://github.com/Nijel) 15:12, 5 April 2016 (CEST)
 
 ### Meeting
 

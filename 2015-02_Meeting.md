@@ -10,7 +10,7 @@ Should we change how it works? See
 -   <https://sourceforge.net/p/phpmyadmin/bugs/4749/>
 -   <https://sourceforge.net/p/phpmyadmin/bugs/4754/>
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 13:45, 9 February 2015 (CET)
+--[Lem9](https://github.com/Lem9) 13:45, 9 February 2015 (CET)
 
 ### Meeting
 
@@ -29,7 +29,7 @@ Bug discussion: after creating a table
 
 Let's discuss <https://sourceforge.net/p/phpmyadmin/bugs/4752/>
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 18:17, 9 February 2015 (CET)
+--[Lem9](https://github.com/Lem9) 18:17, 9 February 2015 (CET)
 
 ### Meeting
 
@@ -56,7 +56,7 @@ This list has been gathered by Madhura for discussion:
 
 -   <https://sourceforge.net/p/phpmyadmin/feature-requests/260/>
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 08:26, 10 February 2015 (CET)
+--[Lem9](https://github.com/Lem9) 08:26, 10 February 2015 (CET)
 
 ### Meeting
 

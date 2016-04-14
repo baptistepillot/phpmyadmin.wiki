@@ -9,7 +9,7 @@ Structure
 
 -   What is phpMyadmin?
 
-Speaker : [Ruleant](/User:Ruleant "wikilink")
+Speaker : [Ruleant](https://github.com/Ruleant)
 
 ### Basic features
 

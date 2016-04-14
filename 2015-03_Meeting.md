@@ -9,7 +9,7 @@ Conservancy is supporting and funding Linux kernel developer Christoph Hellwig's
 
 Do we want to donate to the campaign?
 
---[Nijel](/User:Nijel "wikilink") ([talk](/User_talk:Nijel "wikilink")) 16:25, 9 March 2015 (CET)
+--[Nijel](https://github.com/Nijel) 16:25, 9 March 2015 (CET)
 
 ### Meeting
 
@@ -22,7 +22,7 @@ Supporting Conservancy in general
 
 We already support Conservancy with a percentage of our revenues but should we do more? See <http://sfconservancy.org/supporter/>.
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 12:52, 10 March 2015 (CET)
+--[Lem9](https://github.com/Lem9) 12:52, 10 March 2015 (CET)
 
 ### Meeting
 
@@ -37,7 +37,7 @@ When we moved support to Stackoverflow (Sept 2013), we decided to keep the users
 
 This list receives subscription requests to which we reply that the list is closed.
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 11:34, 5 March 2015 (CET)
+--[Lem9](https://github.com/Lem9) 11:34, 5 March 2015 (CET)
 
 ### Meeting
 
@@ -50,7 +50,7 @@ Themes
 
 We don't have alternative themes compatible with 4.x. Also, we don't have a color-blind-friendly theme. As part of his tasks, Madhura could adapt a few earlier themes.
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 12:48, 9 March 2015 (CET)
+--[Lem9](https://github.com/Lem9) 12:48, 9 March 2015 (CET)
 
 ### Meeting
 
@@ -69,7 +69,7 @@ Feature requests discussion
 -   <https://sourceforge.net/p/phpmyadmin/feature-requests/415/>
 -   <https://sourceforge.net/p/phpmyadmin/feature-requests/1609/> (lock table structure page on dropdown changes?)
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 13:36, 9 March 2015 (CET)
+--[Lem9](https://github.com/Lem9) 13:36, 9 March 2015 (CET)
 
 ### Meeting
 
@@ -91,7 +91,7 @@ So we should do something to reduce the number of older tickets in this server. 
 -   server-side (we can mark all older reports as "out of date")
 -   client-side (so that newer releases would have logic to avoid offering to send a report if user is running an outdated version)
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 13:44, 5 March 2015 (CET)
+--[Lem9](https://github.com/Lem9) 13:44, 5 March 2015 (CET)
 
 ### Meeting
 
@@ -104,7 +104,7 @@ About the closing tag
 
 See <https://github.com/phpmyadmin/phpmyadmin/pull/1547>.
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 13:03, 9 March 2015 (CET)
+--[Lem9](https://github.com/Lem9) 13:03, 9 March 2015 (CET)
 
 ### Meeting
 

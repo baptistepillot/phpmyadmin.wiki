@@ -5,7 +5,7 @@ Conservancy
 
 ### Agenda
 
-I will report current status of our membership in Conservancy. [Nijel](/User:Nijel "wikilink") ([talk](/User_talk:Nijel "wikilink")) 17:18, 11 September 2013 (CEST)
+I will report current status of our membership in Conservancy. [Nijel](https://github.com/Nijel) 17:18, 11 September 2013 (CEST)
 
 ### Meeting
 
@@ -31,7 +31,7 @@ So basically there are following options:
 -   Keep old server solely for phpMyAdmin purposes, phpMyAdmin will pay hosting.
 -   Use some other hosting provider and transfer phpMyAdmin services there.
 
-[Nijel](/User:Nijel "wikilink") ([talk](/User_talk:Nijel "wikilink")) 11:48, 21 August 2013 (CEST)
+[Nijel](https://github.com/Nijel) 11:48, 21 August 2013 (CEST)
 
 ### Meeting
 
@@ -48,7 +48,7 @@ Infrastructure
 
 Who wants to participate in [Infrastructure](/Infrastructure "wikilink") maintenance? The most important thing is that there would be backup for me in case I'm not available.
 
-[Nijel](/User:Nijel "wikilink") ([talk](/User_talk:Nijel "wikilink")) 11:48, 21 August 2013 (CEST)
+[Nijel](https://github.com/Nijel) 11:48, 21 August 2013 (CEST)
 
 ### Meeting
 
@@ -64,7 +64,7 @@ Would it be better to merge bug and feature tracker to single one and only tag i
 
 It would allow to have better overview what is reported by users and also more freedom in moving things (currently moving can be only done by tracker admins).
 
-[Nijel](/User:Nijel "wikilink") ([talk](/User_talk:Nijel "wikilink")) 11:48, 21 August 2013 (CEST)
+[Nijel](https://github.com/Nijel) 11:48, 21 August 2013 (CEST)
 
 ### Meeting
 
@@ -80,7 +80,7 @@ Version 4.1 roadmap
 
 Marc suggests that at the beginning of October 2013, we release 4.1.0-alpha1. Looking back, 4.0.0-alpha1 was released on 2013-01-21 because of the numerous issues to solve after GSoC 2012.
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 14:37, 21 August 2013 (CEST)
+--[Lem9](https://github.com/Lem9) 14:37, 21 August 2013 (CEST)
 
 ### Meeting
 
@@ -100,15 +100,15 @@ Now that the announcement has gone out and we're starting to offer support throu
 
 With the announcement of consolidating support to Stackoverflow, some users have brought up reasonable objections. One such objection is that the Stackoverflow community and moderators are not friendly to new people. Additionally, as the -users mailing list is generally low-volume, I propose keeping the mailing list opening and discussing whether we should consider an alternative to Stackoverflow (Google Groups was suggested by one user).
 
---[Ibennetch](/User:Ibennetch "wikilink") ([talk](/User_talk:Ibennetch "wikilink")) 09:56, 25 August 2013 (CEST)
+--[Ibennetch](https://github.com/Ibennetch) 09:56, 25 August 2013 (CEST)
 
 The page <https://sourceforge.net/projects/phpmyadmin/support?source=navbar> should be updated with our decision, too.
 
---[mynetx](/User:Mynetx "wikilink") ([talk](/User_talk:Mynetx "wikilink")) 14:35, 11 September 2013 (CEST)
+--[Mynetx](https://github.com/Mynetx) 14:35, 11 September 2013 (CEST)
 
 The page should be fixed now.
 
-[Nijel](/User:Nijel "wikilink") ([talk](/User_talk:Nijel "wikilink")) 17:19, 11 September 2013 (CEST)
+[Nijel](https://github.com/Nijel) 17:19, 11 September 2013 (CEST)
 
 ### Meeting
 

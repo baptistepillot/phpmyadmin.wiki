@@ -7,7 +7,7 @@ RFE Human readable/writable URLs
 
 -   <https://sourceforge.net/p/phpmyadmin/feature-requests/1680/>
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 19:19, 21 June 2015 (CEST)
+--[Lem9](https://github.com/Lem9) 19:19, 21 June 2015 (CEST)
 
 ### Meeting
 
@@ -23,7 +23,7 @@ RFE Cross-tabulation / pivot table
 -   <https://sourceforge.net/p/phpmyadmin/feature-requests/548/>
 -   probably out of scope
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 19:35, 21 June 2015 (CEST)
+--[Lem9](https://github.com/Lem9) 19:35, 21 June 2015 (CEST)
 
 ### Meeting
 
@@ -36,7 +36,7 @@ RFE Unite Structure and Relation view
 
 -   <https://sourceforge.net/p/phpmyadmin/feature-requests/1235/>
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 20:04, 21 June 2015 (CEST)
+--[Lem9](https://github.com/Lem9) 20:04, 21 June 2015 (CEST)
 
 ### Meeting
 
@@ -52,7 +52,7 @@ RFE Auto-updater (re-discuss)
 -   Was discussed here: <http://wiki.phpmyadmin.net/pma/2013-10_Meeting#Auto-updater>
 -   We got a request to reconsider the decision (in the RFE)
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 13:05, 24 June 2015 (CEST)
+--[Lem9](https://github.com/Lem9) 13:05, 24 June 2015 (CEST)
 
 ### Meeting
 
@@ -66,7 +66,7 @@ Terminology: Users vs Accounts
 -   Discussion started in <https://sourceforge.net/p/phpmyadmin/bugs/4973/>
 -   See also <http://dev.mysql.com/doc/refman/5.7/en/account-names.html> for a justification to switch to "User accounts" in our UI
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 14:26, 2 July 2015 (CEST)
+--[Lem9](https://github.com/Lem9) 14:26, 2 July 2015 (CEST)
 
 ### Meeting
 
@@ -79,7 +79,7 @@ Naming style for Configuration Storage variables
 
 Whether to use underscore between words in Configuration Storage variable names; for instance we have `$cfg['Servers'][$i]['navigationhiding']` and `$cfg['Servers'][$i]['bookmarktable']` but also `$cfg['Servers'][$i]['designer_settings']` and `$cfg['Servers'][$i]['table_uiprefs']`. We should pick one style for future tables; I do not propose changing any existing variables, only standardizing moving forward.
 
---[Ibennetch](/User:Ibennetch "wikilink") ([talk](/User_talk:Ibennetch "wikilink")) 17:54, 2 July 2015 (CEST)
+--[Ibennetch](https://github.com/Ibennetch) 17:54, 2 July 2015 (CEST)
 
 ### Meeting
 
@@ -95,7 +95,7 @@ RFE Ctrl+Enter submit for textarea in Table Insert form
 -   PR: <https://github.com/phpmyadmin/phpmyadmin/pull/1750> adds Ctrl+Enter submit not only for textarea but for all inputs (ENUM, function dropdowns etc.)
 -   Discussion so far: There is some similarity with console/sql query box (where we run SQL queries with ctrl+enter) and grid editing (which by definition has double-click + enter way to edit).
 
---[Zixtor](/User:Zixtor "wikilink") ([talk](/User_talk:Zixtor "wikilink")) 00:31, 7 July 2015 (CEST)
+--[Zixtor](https://github.com/Zixtor) 00:31, 7 July 2015 (CEST)
 
 ### Meeting
 

@@ -7,15 +7,15 @@ Proposal to close issues
 
 -   <https://github.com/phpmyadmin/phpmyadmin/issues/6078>
 
---[Ibennetch](/User:Ibennetch "wikilink") ([talk](/User_talk:Ibennetch "wikilink")) 20:09, 11 November 2015 (CET)
+--[Ibennetch](https://github.com/Ibennetch) 20:09, 11 November 2015 (CET)
 
 -   <https://github.com/phpmyadmin/phpmyadmin/issues/11688>
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 16:02, 24 November 2015 (CET)
+--[Lem9](https://github.com/Lem9) 16:02, 24 November 2015 (CET)
 
 -   <https://github.com/phpmyadmin/phpmyadmin/issues/11841>
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 12:47, 13 January 2016 (CET)
+--[Lem9](https://github.com/Lem9) 12:47, 13 January 2016 (CET)
 
 ### Meeting
 
@@ -31,7 +31,7 @@ Some old bugs are probably not worth fixing, either because they are edge case o
 -   <https://github.com/phpmyadmin/phpmyadmin/issues/9673>
 -   <https://github.com/phpmyadmin/phpmyadmin/issues/11231>
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 14:48, 22 November 2015 (CET)
+--[Lem9](https://github.com/Lem9) 14:48, 22 November 2015 (CET)
 
 ### Meeting
 
@@ -45,7 +45,7 @@ Enhancements discussion
 -   <https://github.com/phpmyadmin/phpmyadmin/issues/6350>
     -   I would prefer that unhex() in exports be treated as an option (off by default)
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 11:50, 22 December 2015 (CET)
+--[Lem9](https://github.com/Lem9) 11:50, 22 December 2015 (CET)
 
 ### Meeting
 
@@ -58,7 +58,7 @@ Vote on membership changes
 
 Smita and Hugues wish to step down as a team member.
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 23:06, 27 December 2015 (CET)
+--[Lem9](https://github.com/Lem9) 23:06, 27 December 2015 (CET)
 
 ### Meeting
 
@@ -71,7 +71,7 @@ Suggesting a donation amount
 
 To increase the amount of donations from the general public, we could suggest a donation amount, on the Donate page, the Download page and maybe as a tooltip on the Download button. I think that some users would be glad to get an hint about how much to donate.
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 14:35, 7 January 2016 (CET)
+--[Lem9](https://github.com/Lem9) 14:35, 7 January 2016 (CET)
 
 ### Meeting
 
@@ -84,7 +84,7 @@ LoginCookieValidity
 
 After reading <https://github.com/phpmyadmin/phpmyadmin/pull/11844> I would like a discussion to confirm that LoginCookieValidity is still a good idea. I believe so but maybe I'm blinded by my inertia.
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 22:11, 11 January 2016 (CET)
+--[Lem9](https://github.com/Lem9) 22:11, 11 January 2016 (CET)
 
 ### Meeting
 

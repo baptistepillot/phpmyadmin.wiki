@@ -10,7 +10,7 @@ We should vote on committee member changes:
 -   Accept Chirayu
 -   Accept Smita
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 16:30, 19 September 2014 (CEST)
+--[Lem9](https://github.com/Lem9) 16:30, 19 September 2014 (CEST)
 
 ### Meeting
 
@@ -25,7 +25,7 @@ Roadmap to version 4.3
 
 What are the show-stoppers for an alpha1 release?
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 16:30, 19 September 2014 (CEST)
+--[Lem9](https://github.com/Lem9) 16:30, 19 September 2014 (CEST)
 
 ### Meeting
 
@@ -44,7 +44,7 @@ GSoC 2015
 
 Taking into consideration our new full-time developer, should we participate to GSoC in 2015? What would be the goals?
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 14:00, 25 September 2014 (CEST)
+--[Lem9](https://github.com/Lem9) 14:00, 25 September 2014 (CEST)
 
 ### Meeting
 
@@ -62,7 +62,7 @@ Suggestion for contract developer
 
 Madhura would like to receive team's suggestions on which work need to be prioritized ahead of the others.
 
---[Madhuracj](/User:Madhuracj "wikilink") ([talk](/User_talk:Madhuracj "wikilink")) 05:00, 8 October 2014 (CEST)
+--[Madhuracj](https://github.com/Madhuracj) 05:00, 8 October 2014 (CEST)
 
 ### Meeting
 

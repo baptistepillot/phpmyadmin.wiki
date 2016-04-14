@@ -11,7 +11,7 @@ Also, there is this ticket <https://sourceforge.net/p/phpmyadmin/bugs/4057/>.
 
 Assuming it worked without a token before 4.0, what will be the fate of this feature?
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 14:56, 24 November 2013 (CET)
+--[Lem9](https://github.com/Lem9) 14:56, 24 November 2013 (CET)
 
 ### Meeting
 
@@ -24,7 +24,7 @@ Handling js error reports
 
 Who will take charge of the issues from <http://reports.phpmyadmin.net>? And maybe we need another state for bugs that have been submitted to SourceForge but not yet fixed.
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 15:10, 24 November 2013 (CET)
+--[Lem9](https://github.com/Lem9) 15:10, 24 November 2013 (CET)
 
 ### Meeting
 
@@ -39,7 +39,7 @@ Ideas for GSoC 2014
 -   Can we discuss this idea: <http://wiki.phpmyadmin.net/pma/GSoC_2014_Ideas_List#Structure_tools> ?
 -   Also, what about an input validation module (for Insert/Edit, probably based on jQuery validate or something like that)
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 18:32, 28 November 2013 (CET)
+--[Lem9](https://github.com/Lem9) 18:32, 28 November 2013 (CET)
 
 ### Meeting
 
@@ -54,7 +54,7 @@ Wiki preparation for GSoC 2014
 
 -   Who wants to copy/adjust last year's pages on the wiki, for 2014?
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 18:32, 28 November 2013 (CET)
+--[Lem9](https://github.com/Lem9) 18:32, 28 November 2013 (CET)
 
 ### Meeting
 
@@ -78,7 +78,7 @@ Advertisement on wiki
 
 I've agreed to show one sponsor link on wiki and demo server till March 2014 with ooshirts.com. Now when the server will come under phpMyAdmin control, I'd like to ask the project for keeping the link in this period, so that the current agreement can be fulfilled.
 
---[Nijel](/User:Nijel "wikilink") ([talk](/User_talk:Nijel "wikilink")) 10:49, 29 November 2013 (CET)
+--[Nijel](https://github.com/Nijel) 10:49, 29 November 2013 (CET)
 
 ### Meeting
 
@@ -93,7 +93,7 @@ Any objection to 4.1.0 final?
 
 When 4.1.0 is published, I suggest we indicate on the Downloads page about 4.0.10 that it's supported only for security fixes, until Jul 1, 2014 for example.
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 18:29, 4 December 2013 (CET)
+--[Lem9](https://github.com/Lem9) 18:29, 4 December 2013 (CET)
 
 ### Meeting
 
@@ -124,7 +124,7 @@ Questions:
 -   And would the tests be done on more than one platform, for multi-platform browsers?
 -   If this testing happens, on which platform(s) should it be done?
 
---[mynetx](/User:Mynetx "wikilink") ([talk](/User_talk:Mynetx "wikilink")) 19:53, 8 December 2013 (CET)
+--[Mynetx](https://github.com/Mynetx) 19:53, 8 December 2013 (CET)
 
 ### Meeting
 
@@ -137,7 +137,7 @@ New messages in a bugfix version
 
 Now that Weblate makes the life easier for translators, should we accept bugfixes with new messages?
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 13:38, 11 December 2013 (CET)
+--[Lem9](https://github.com/Lem9) 13:38, 11 December 2013 (CET)
 
 ### Meeting
 

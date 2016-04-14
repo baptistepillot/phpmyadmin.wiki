@@ -7,7 +7,7 @@ Dividing the work between developers
 
 Postponed from last month, and only needing to be discussed if there are remaining issues or questions after the mailing list discussion.
 
---[Ibennetch](/User:Ibennetch "wikilink") ([talk](/User_talk:Ibennetch "wikilink")) 15:45, 14 October 2015 (CEST)
+--[Ibennetch](https://github.com/Ibennetch) 15:45, 14 October 2015 (CEST)
 
 ### Meeting
 
@@ -25,7 +25,7 @@ Vote on membership changes
 -   Chirayu wants to step down from the team
 -   New team members: Deven Bansod, Dan Ungureanu
 
---[Nijel](/User:Nijel "wikilink") ([talk](/User_talk:Nijel "wikilink")) 16:56, 3 November 2015 (CET)
+--[Nijel](https://github.com/Nijel) 16:56, 3 November 2015 (CET)
 
 ### Meeting
 
@@ -38,7 +38,7 @@ Theme configuration directives
 
 For quite a long time the theme configuration directives have been under a $cfg array but are defined exclusively in themes/themename/layout.inc.php. See for example <http://docs.phpmyadmin.net/en/latest/config.html?highlight=mainbackground#cfg_MainBackground>. Note that in files under themes/themename/css they are referred to as $GLOBALS\['cfg'\]\['something'\]. This brings a possible confusion (like myself trying to add such directive in config.inc.php) so maybe we should move these directives under another array (starting with 4.6 and its themes)
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 23:55, 4 November 2015 (CET)
+--[Lem9](https://github.com/Lem9) 23:55, 4 November 2015 (CET)
 
 ### Meeting
 
@@ -71,7 +71,7 @@ GSoC 2016
     -   Those two features might be combined (workload to evaluate)
 -   Marc will be the org admin, with Isaac as the backup
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 16:22, 9 November 2015 (CET)
+--[Lem9](https://github.com/Lem9) 16:22, 9 November 2015 (CET)
 
 Packagist (follow-up)
 ---------------------
@@ -85,7 +85,7 @@ Packagist (follow-up)
 -   The Packagist theme does not seem to want to implement anything special for us
 -   Dan will document how to use our composer package
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 16:08, 10 November 2015 (CET)
+--[Lem9](https://github.com/Lem9) 16:08, 10 November 2015 (CET)
 
 Ability to disable the navigationhiding Feature
 -----------------------------------------------
@@ -98,7 +98,7 @@ Ability to disable the navigationhiding Feature
 
 We won't add configuration directives to disable these features, but will just use the existing directives where one defines the corresponding table. It was suggested that some value (for example null or 'disable') would indicate that this feature is disabled with no warning in the configuration storage verification page.
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 03:28, 11 November 2015 (CET)
+--[Lem9](https://github.com/Lem9) 03:28, 11 November 2015 (CET)
 
 Suggestion for milestone 4.6.0
 ------------------------------
@@ -113,6 +113,6 @@ This would mean that GSoC 2016 would target a 4.7.0 release.
 
 Accepted.
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 01:16, 11 November 2015 (CET)
+--[Lem9](https://github.com/Lem9) 01:16, 11 November 2015 (CET)
 
 [Category:Meetings](/Category:Meetings "wikilink")

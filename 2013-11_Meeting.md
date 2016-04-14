@@ -7,7 +7,7 @@ DCO and Signed-Off-By when committing
 
 A transition to 'GPLv2 and later' is planned. To smooth the process, it could be useful, to start annotating new commits as already being GPLv2+. We could use the system used by the kernel developers, implementing a Developer Certificate Of Origin (DCO, see fe. [kernel DCO](http://elinux.org/Developer_Certificate_Of_Origin)) that mentions that a commit is released under GPLv2+ and adding Signed-Off-By to the commit to acknowledge this.
 
---[Ruleant](/User:Ruleant "wikilink") ([talk](/User_talk:Ruleant "wikilink")) 23:26, 10 October 2013 (CEST)
+--[Ruleant](https://github.com/Ruleant) 23:26, 10 October 2013 (CEST)
 
 ### Meeting
 
@@ -22,7 +22,7 @@ preparing for GSoC 2014
 
 In preparation for GSoC 2014, we would need some ideas on the [GSoC 2014 Ideas List](/GSoC_2014_Ideas_List "wikilink").
 
---[Ruleant](/User:Ruleant "wikilink") ([talk](/User_talk:Ruleant "wikilink")) 20:17, 9 October 2013 (CEST)
+--[Ruleant](https://github.com/Ruleant) 20:17, 9 October 2013 (CEST)
 
 ### Meeting
 
@@ -48,7 +48,7 @@ If there is a specific set of countries where you know pMA is extremely popular,
 
 -   We will apply for a trademark only in the US, and only for the phpMyAdmin name, not the logo
 
---[Nijel](/User:Nijel "wikilink") ([talk](/User_talk:Nijel "wikilink")) 16:11, 5 November 2013 (CET)
+--[Nijel](https://github.com/Nijel) 16:11, 5 November 2013 (CET)
 
 Domain names
 ------------
@@ -59,7 +59,7 @@ Do we want to fight for phpmyadmin.{com,org} domains?
 
 Owners of registered trademarks have a significant advantage over domain squatters under the ICANN's Uniform Domain-Name Dispute Resolution Policy (UDRP). The fees for filing a UDRP complaint can vary depending on the number of domain names in dispute. For 1-2 domain names, the fees for filing a UDRP complaint starts at $1300. Of course, any pre-complaint negotiations would only cost Conservancy staff time.
 
---[Nijel](/User:Nijel "wikilink") ([talk](/User_talk:Nijel "wikilink")) 16:11, 5 November 2013 (CET)
+--[Nijel](https://github.com/Nijel) 16:11, 5 November 2013 (CET)
 
 ### Meeting
 
@@ -80,7 +80,7 @@ Server migration status:
 -   500GB is enough for us, though 1TB is not much more expensive.
 -   Any suggestions on hostname? :-)
 
---[Nijel](/User:Nijel "wikilink") ([talk](/User_talk:Nijel "wikilink")) 16:11, 5 November 2013 (CET)
+--[Nijel](https://github.com/Nijel) 16:11, 5 November 2013 (CET)
 
 ### Meeting
 
@@ -98,7 +98,7 @@ It's really a question, I think, of whether or not your userbase uses eBay a lot
 
 I think Missionfish works best for much larger charities with brands that have already penetrated the psyche of the public at large. Random eBay auctioneers will donate a percentage of their sales to the American Red Cross, Komen for the Cure, etc., without any direct pleas from those organizations to use eBay/MissionFish, just because eBay presents it as an option. FLOSS orgs and projects don't carry the same brand equity, naturally, so it takes more effort for us to educate users about the MissionFish - and we're far less likely to get unsolicited donations from people outside of our respective user communities. So, while it's fine to register for an account and post a blurb on the pMA website about it, I would advise against sinking any more marketing resources into this particular fundraising channel than that.
 
---[Nijel](/User:Nijel "wikilink") ([talk](/User_talk:Nijel "wikilink")) 16:17, 5 November 2013 (CET)
+--[Nijel](https://github.com/Nijel) 16:17, 5 November 2013 (CET)
 
 ### Meeting
 
@@ -112,7 +112,7 @@ Roadmap to 4.1
 -   Slowdown in bug fixing
 -   Show stoppers for 4.1.0-rc1 ?
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 18:30, 11 November 2013 (CET)
+--[Lem9](https://github.com/Lem9) 18:30, 11 November 2013 (CET)
 
 ### Meeting
 

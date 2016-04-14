@@ -30,7 +30,7 @@ Do we want to receive donations using MissionFish?
 `             without incurring transaction fees.  Receiving donations is `
 `             easy; hosting auctions is a bit more complicated.`
 
---[Nijel](/User:Nijel "wikilink") ([talk](/User_talk:Nijel "wikilink")) 09:12, 8 October 2013 (CEST)
+--[Nijel](https://github.com/Nijel) 09:12, 8 October 2013 (CEST)
 
 ### Meeting
 
@@ -47,11 +47,11 @@ Mobile-readiness
 
 pma is not mobile-ready yet. For database admins be able to use pma while abroad, we should think about how to support a wider range of target platforms, such as smartphones and tablets. Auto-detect mobile users and/or use responsive CSS? Touchability with enough margins for avoiding mis-clicks?
 
---[mynetx](/User:Mynetx "wikilink") ([talk](/User_talk:Mynetx "wikilink")) 19:17, 24 August 2013 (CEST)
+--[Mynetx](https://github.com/Mynetx) 19:17, 24 August 2013 (CEST)
 
 Please discuss this topic with or without me. I assume you know what I am referring to. (If not: Take a look at <http://jumpgap.biz/> with smartphone, tablet PC and/or desktop browser.)
 
-[mynetx](/User:Mynetx "wikilink") ([talk](/User_talk:Mynetx "wikilink")) 10:40, 8 October 2013 (CEST)
+[Mynetx](https://github.com/Mynetx) 10:40, 8 October 2013 (CEST)
 
 ### Meeting
 
@@ -73,11 +73,11 @@ Ideas:
 -   ETA: 4.2?
 -   If too lengthy discussion or more ideas needed, delay topic to October meeting.
 
---[mynetx](/User:Mynetx "wikilink") ([talk](/User_talk:Mynetx "wikilink")) 13:16, 8 September 2013 (CEST)
+--[Mynetx](https://github.com/Mynetx) 13:16, 8 September 2013 (CEST)
 
 Marc doesn't think auto-updating would work in practice. Most phpMyAdmin installation are probably on a shared server where (normally) the web server's effective user does not have write rights to the install folder (otherwise the security risk would be high).
 
-The update link should only displayed for users with root rights. --[mynetx](/User:Mynetx "wikilink") ([talk](/User_talk:Mynetx "wikilink")) 13:58, 11 September 2013 (CEST)
+The update link should only displayed for users with root rights. --[Mynetx](https://github.com/Mynetx) 13:58, 11 September 2013 (CEST)
 
 ### Meeting
 
@@ -90,7 +90,7 @@ GSoC feedback
 
 Feedback from this year's GSoC? Anything that needs to be talked about at the mentor summit?
 
---[ruleant](/User:Ruleant "wikilink") ([talk](/User_talk:Ruleant "wikilink")) 19:19, 11 September 2013 (CEST)
+--[Ruleant](https://github.com/Ruleant) 19:19, 11 September 2013 (CEST)
 
 ### Meeting
 
@@ -112,11 +112,11 @@ Look at Burhan Khalid's comment here:
 
 <http://stackoverflow.com/questions/18943802/how-to-setup-a-phpmyadmin-apache-virtualhost-configuration-in-a-apache-with-ngin>
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 18:52, 25 September 2013 (CEST)
+--[Lem9](https://github.com/Lem9) 18:52, 25 September 2013 (CEST)
 
 ### Meeting
 
-Agreed to change the support page, to redirect to either stackoverflow.com or serverfault.com. [Lem9](/User:Lem9 "wikilink") will make the changes.
+Agreed to change the support page, to redirect to either stackoverflow.com or serverfault.com. [Lem9](https://github.com/Lem9) will make the changes.
 
 Pull request: Audio notification
 --------------------------------
@@ -125,7 +125,7 @@ Pull request: Audio notification
 
 Let's discuss the fate of <https://github.com/phpmyadmin/phpmyadmin/pull/639>
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 21:44, 2 October 2013 (CEST)
+--[Lem9](https://github.com/Lem9) 21:44, 2 October 2013 (CEST)
 
 ### Meeting
 
@@ -138,7 +138,7 @@ Next version roadmap
 
 Assuming no big surprises come out of 4.1.0-alpha2, I suggest -beta1 next week.
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 14:10, 7 October 2013 (CEST)
+--[Lem9](https://github.com/Lem9) 14:10, 7 October 2013 (CEST)
 
 ### Meeting
 
@@ -165,7 +165,7 @@ Now, I'm not determining whether pMA should or shouldn't allow unaffiliated proj
 
 Filing a TM application will cost the project $275 in fees (per class). Conservancy will handle the legal work, and any necessary follow up. If we're able to successfully register the mark, Conservancy, as pMA's nonprofit corporate home, would hold the resulting TM registration on pMA's behalf.
 
---[Nijel](/User:Nijel "wikilink") ([talk](/User_talk:Nijel "wikilink")) 08:55, 8 October 2013 (CEST)
+--[Nijel](https://github.com/Nijel) 08:55, 8 October 2013 (CEST)
 
 ### Meeting
 

@@ -14,7 +14,7 @@ This page describes migration of Git repositories to [github](https://github.com
 
 ### Details
 
-You generally don't need these recipes, these are just to prevent me forgetting them until the migration is done. --[Nijel](/User:Nijel "wikilink") 10:52, 5 February 2012 (CET)
+You generally don't need these recipes, these are just to prevent me forgetting them until the migration is done. --[Nijel](https://github.com/Nijel) 10:52, 5 February 2012 (CET)
 
 Pushing all branches from origin to github:
 

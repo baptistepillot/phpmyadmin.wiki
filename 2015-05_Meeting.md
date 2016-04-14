@@ -7,7 +7,7 @@ RFE Improve caching
 
 -   <https://sourceforge.net/p/phpmyadmin/feature-requests/1665/>
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 19:13, 1 May 2015 (CEST)
+--[Lem9](https://github.com/Lem9) 19:13, 1 May 2015 (CEST)
 
 ### Meeting
 
@@ -21,7 +21,7 @@ RFE Better performance / profiling
 -   <https://sourceforge.net/p/phpmyadmin/feature-requests/1658/>
 -   Should we include profiling hooks in the code, or use an external profiler tool?
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 19:13, 1 May 2015 (CEST)
+--[Lem9](https://github.com/Lem9) 19:13, 1 May 2015 (CEST)
 
 ### Meeting
 
@@ -34,7 +34,7 @@ RFE Change table/column name by double-clicking
 
 -   <https://sourceforge.net/p/phpmyadmin/feature-requests/1638/>
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 19:13, 1 May 2015 (CEST)
+--[Lem9](https://github.com/Lem9) 19:13, 1 May 2015 (CEST)
 
 ### Meeting
 
@@ -47,7 +47,7 @@ RFE Select from previously used table or column names
 
 -   <https://sourceforge.net/p/phpmyadmin/feature-requests/1637/>
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 19:13, 1 May 2015 (CEST)
+--[Lem9](https://github.com/Lem9) 19:13, 1 May 2015 (CEST)
 
 ### Meeting
 
@@ -60,7 +60,7 @@ RFE Don't group tables in tree if the result has only one group
 
 -   <https://sourceforge.net/p/phpmyadmin/feature-requests/1634/>
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 19:17, 1 May 2015 (CEST)
+--[Lem9](https://github.com/Lem9) 19:17, 1 May 2015 (CEST)
 
 ### Meeting
 
@@ -73,7 +73,7 @@ RFE Need "display binary as hex/string" option in Settings UI
 
 -   <https://sourceforge.net/p/phpmyadmin/feature-requests/1628/>
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 19:17, 1 May 2015 (CEST)
+--[Lem9](https://github.com/Lem9) 19:17, 1 May 2015 (CEST)
 
 ### Meeting
 
@@ -86,7 +86,7 @@ RFE Group dbs/tables by regexp
 
 -   <https://sourceforge.net/p/phpmyadmin/feature-requests/862/>
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 19:54, 1 May 2015 (CEST)
+--[Lem9](https://github.com/Lem9) 19:54, 1 May 2015 (CEST)
 
 ### Meeting
 
@@ -99,7 +99,7 @@ Pull request: add configuration directive for logo_left.png
 
 -   <https://github.com/phpmyadmin/phpmyadmin/pull/1669>
 
---[Ibennetch](/User:Ibennetch "wikilink") ([talk](/User_talk:Ibennetch "wikilink")) 05:52, 13 May 2015 (CEST)
+--[Ibennetch](https://github.com/Ibennetch) 05:52, 13 May 2015 (CEST)
 
 ### Meeting
 

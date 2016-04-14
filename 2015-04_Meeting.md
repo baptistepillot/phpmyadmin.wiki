@@ -7,7 +7,7 @@ Removing unmaintained branches
 
 Marc would like to remove all unmaintained branches. These branches clutter the branch selector on github, the listing when adding a remote repository, and they are not useful. If needed, we can recreate a branch from a tag. After verification with **git tag**, we have tags for all releases starting from 2.2.0 (the beginning of source control for our codebase).
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 13:47, 2 April 2015 (CEST)
+--[Lem9](https://github.com/Lem9) 13:47, 2 April 2015 (CEST)
 
 ### Meeting
 
@@ -20,7 +20,7 @@ Tags for non-stable releases
 
 Do we need tags for alpha, beta, rc releases? Marc does not see the need for these, and the repo only has a few of them.
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 14:31, 2 April 2015 (CEST)
+--[Lem9](https://github.com/Lem9) 14:31, 2 April 2015 (CEST)
 
 ### Meeting
 
@@ -33,7 +33,7 @@ End of support for 4.3
 
 Marc suggests "Supported for security fixes only, until Oct 1, 2015."
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 21:02, 1 April 2015 (CEST)
+--[Lem9](https://github.com/Lem9) 21:02, 1 April 2015 (CEST)
 
 ### Meeting
 
@@ -46,7 +46,7 @@ RFE Add support for xz compression
 
 -   <https://sourceforge.net/p/phpmyadmin/feature-requests/1621/>
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 19:29, 1 April 2015 (CEST)
+--[Lem9](https://github.com/Lem9) 19:29, 1 April 2015 (CEST)
 
 ### Meeting
 
@@ -62,7 +62,7 @@ RFE Voice commands
 -   <https://sourceforge.net/p/phpmyadmin/feature-requests/1585/>
 -   Was discussed on phpmyadmin-devel, with pros and cons
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 19:29, 1 April 2015 (CEST)
+--[Lem9](https://github.com/Lem9) 19:29, 1 April 2015 (CEST)
 
 ### Meeting
 
@@ -75,7 +75,7 @@ RFE Plain English configuration options
 
 -   <https://sourceforge.net/p/phpmyadmin/feature-requests/1594/>
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 19:29, 1 April 2015 (CEST)
+--[Lem9](https://github.com/Lem9) 19:29, 1 April 2015 (CEST)
 
 ### Meeting
 
@@ -88,7 +88,7 @@ RFE Export non-permanent settings to PHP (no pmadb)
 
 -   <https://sourceforge.net/p/phpmyadmin/feature-requests/1573/>
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 19:34, 1 April 2015 (CEST)
+--[Lem9](https://github.com/Lem9) 19:34, 1 April 2015 (CEST)
 
 ### Meeting
 
@@ -101,7 +101,7 @@ RFE Allow changing the keyboard shortcut for console
 
 -   <https://sourceforge.net/p/phpmyadmin/feature-requests/1563/>
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 19:34, 1 April 2015 (CEST)
+--[Lem9](https://github.com/Lem9) 19:34, 1 April 2015 (CEST)
 
 ### Meeting
 
@@ -112,7 +112,7 @@ RFE-1628 need "display binary as hex/string" option in Settings UI
 
 -   <https://sourceforge.net/p/phpmyadmin/feature-requests/1628/>
 
--- [Chirayu Chiripal](/User:ChirayuChiripal "wikilink") ([talk](/User_talk:ChirayuChiripal "wikilink")) 22:41, 2 April 2015 (CEST)
+-- [ChirayuChiripal](https://github.com/ChirayuChiripal) 22:41, 2 April 2015 (CEST)
 
 ### Meeting
 
@@ -125,7 +125,7 @@ The team seems to agree this is reasonable for the user to desire, so we should 
 
 -   <https://sourceforge.net/p/phpmyadmin/bugs/4842/> basically old rule sets block the filename .cookie which affects our jQuery. This isn't really our responsibility to fix but is affecting at least one user.
 
---[Ibennetch](/User:Ibennetch "wikilink") ([talk](/User_talk:Ibennetch "wikilink")) 13:26, 8 April 2015 (CEST)
+--[Ibennetch](https://github.com/Ibennetch) 13:26, 8 April 2015 (CEST)
 
 ### Meeting
 

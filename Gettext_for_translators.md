@@ -7,7 +7,7 @@ The translations (po files) are utf-8 plain text files, which you can translate 
 
 You can also use our [translation server](https://l10n.cihar.com/) and do the changes online.
 
-By default, every logged in user can translate, if you want to have more control over the translation, the privileges can be adjusted so that only selected users can translate and other ones only contribute. If you want to do so, please write to [Michal Čihař](/User:Nijel "wikilink").
+By default, every logged in user can translate, if you want to have more control over the translation, the privileges can be adjusted so that only selected users can translate and other ones only contribute. If you want to do so, please write to [Nijel](https://github.com/Nijel).
 
 The changes made through web interface are comitted under your name to a local branch, which is then occasionally (usually every day) merged and pushed to master.
 

@@ -9,7 +9,7 @@ We should vote on this committee member change:
 
 -   remove Chanaka Dharmarathna (on his own request)
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 13:58, 4 January 2015 (CET)
+--[Lem9](https://github.com/Lem9) 13:58, 4 January 2015 (CET)
 
 ### Meeting
 
@@ -22,7 +22,7 @@ Preparing FOSDEM 2015 discussions
 
 Can the whole team suggest items to discuss at the FOSDEM 2015 meeting?
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 14:04, 4 January 2015 (CET)
+--[Lem9](https://github.com/Lem9) 14:04, 4 January 2015 (CET)
 
 ### Meeting
 

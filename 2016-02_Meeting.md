@@ -7,7 +7,7 @@ Vote on membership changes
 
 Marc wishes to step down as a team member.
 
---[Nijel](/User:Nijel "wikilink") ([talk](/User_talk:Nijel "wikilink")) 16:05, 21 January 2016 (CET)
+--[Nijel](https://github.com/Nijel) 16:05, 21 January 2016 (CET)
 
 ### Meeting
 
@@ -22,7 +22,7 @@ Isaac *potentially* has a few GSoC items to discuss. The official project applic
 
 -   Number of slots requested
 
---[Ibennetch](/User:Ibennetch "wikilink") ([talk](/User_talk:Ibennetch "wikilink")) 05:40, 8 February 2016 (CET)
+--[Ibennetch](https://github.com/Ibennetch) 05:40, 8 February 2016 (CET)
 
 ### Meeting
 
@@ -33,7 +33,7 @@ Ready for 4.6.0 release?
 
 ### Agenda
 
-This week we're discussing a 4.6.0-rc release. Are we ready for `-alpha`? How long will we support 4.5.x and in which ways, also do we wish to consider extending security support for 4.4.x? --[Ibennetch](/User:Ibennetch "wikilink") ([talk](/User_talk:Ibennetch "wikilink")) 05:40, 8 February 2016 (CET)
+This week we're discussing a 4.6.0-rc release. Are we ready for `-alpha`? How long will we support 4.5.x and in which ways, also do we wish to consider extending security support for 4.4.x? --[Ibennetch](https://github.com/Ibennetch) 05:40, 8 February 2016 (CET)
 
 ### Meeting
 

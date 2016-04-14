@@ -9,7 +9,7 @@ BUG Supporting huge databases
 
 According to the bug report phpMyAdmin chokes on 30k tables in a single database. Should phpMyAdmin be supporting such huge databases?
 
-[Madhuracj](/User:Madhuracj "wikilink") ([talk](/User_talk:Madhuracj "wikilink")) 06:42, 5 June 2015 (CEST)
+[Madhuracj](https://github.com/Madhuracj) 06:42, 5 June 2015 (CEST)
 
 ### Meeting
 
@@ -23,7 +23,7 @@ RFE Bring back Show: start row in Browse
 -   <https://sourceforge.net/p/phpmyadmin/feature-requests/1666/>
 -   This change was done for version 4.1.0 in December 2013, as asked in RFE 1434 and I don't think we should bring this back
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 11:57, 6 June 2015 (CEST)
+--[Lem9](https://github.com/Lem9) 11:57, 6 June 2015 (CEST)
 
 ### Meeting
 
@@ -36,7 +36,7 @@ RFE Browse mode: apply functions to columns
 
 -   <https://sourceforge.net/p/phpmyadmin/feature-requests/520/>
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 12:06, 6 June 2015 (CEST)
+--[Lem9](https://github.com/Lem9) 12:06, 6 June 2015 (CEST)
 
 ### Meeting
 
@@ -50,7 +50,7 @@ Workaround for PHP bug ?
 -   <https://sourceforge.net/p/phpmyadmin/bugs/4952/>
 -   <https://github.com/phpmyadmin/phpmyadmin/pull/1719>
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 21:07, 9 June 2015 (CEST)
+--[Lem9](https://github.com/Lem9) 21:07, 9 June 2015 (CEST)
 
 ### Meeting
 

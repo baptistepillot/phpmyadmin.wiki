@@ -30,7 +30,7 @@ Supporting version 4.0
 
 According to our downloads page, support for version 4.0 series will end soon (Jul 1, 2014). Since versions 4.1 and 4.2 required MySQL version 5.5, should the support deadline be extended? Or has MySQL 5.5 enough adoptions for phpMyAdmin to end support on Jul 1, 2014?
 
---[Madhuracj](/User:Madhuracj "wikilink") ([talk](/User_talk:Madhuracj "wikilink")) 20:13, 5 June 2014 (CEST)
+--[Madhuracj](https://github.com/Madhuracj) 20:13, 5 June 2014 (CEST)
 
 ### Meeting
 
@@ -43,7 +43,7 @@ About the "Navigate away" patch
 
 There are some issues with a patch merged for <https://sourceforge.net/p/phpmyadmin/feature-requests/1518/>, see <https://sourceforge.net/p/phpmyadmin/bugs/4415>. Should we revert?
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 14:33, 6 June 2014 (CEST)
+--[Lem9](https://github.com/Lem9) 14:33, 6 June 2014 (CEST)
 
 ### Meeting
 

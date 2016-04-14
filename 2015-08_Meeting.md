@@ -34,7 +34,7 @@ Proposal to close these issues
 -   <https://github.com/phpmyadmin/phpmyadmin/issues/11377>
 -   <https://github.com/phpmyadmin/phpmyadmin/issues/11381>
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 01:34, 29 July 2015 (CEST)
+--[Lem9](https://github.com/Lem9) 01:34, 29 July 2015 (CEST)
 
 ### Meeting
 
@@ -47,7 +47,7 @@ Minimum disclosure mode
 
 Some of the requests in <https://github.com/phpmyadmin/phpmyadmin/issues/5726> can be satisfied with the configurable menus, but some do not related to menus. Should we offer a "minimum disclosure" mode?
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 14:56, 3 August 2015 (CEST)
+--[Lem9](https://github.com/Lem9) 14:56, 3 August 2015 (CEST)
 
 ### Meeting
 
@@ -60,7 +60,7 @@ Mailing lists on sf.net
 
 I suggest to delete or hide all those old mailing lists.
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 13:48, 7 August 2015 (CEST)
+--[Lem9](https://github.com/Lem9) 13:48, 7 August 2015 (CEST)
 
 ### Meeting
 
@@ -73,7 +73,7 @@ Newbie issues
 
 How about tagging some issues which look easy to fix for newbies? I sometimes get questions about such issue and try to find one, but tagging them while receiving might be better approach. The [Tasks_for_junior_developers](/Tasks_for_junior_developers "wikilink") contains no useful information for newbies at all...
 
---[Nijel](/User:Nijel "wikilink") ([talk](/User_talk:Nijel "wikilink")) 15:36, 11 August 2015 (CEST)
+--[Nijel](https://github.com/Nijel) 15:36, 11 August 2015 (CEST)
 
 ### Meeting
 

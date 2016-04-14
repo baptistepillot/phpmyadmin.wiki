@@ -13,7 +13,7 @@ Also, I assume there will be Visa fees around USD 320 (160 each)
 
 So it will be around USD 920 (600+320) additional to what Google will refund.
 
---[Zixtor](/User:Zixtor "wikilink") ([talk](/User_talk:Zixtor "wikilink")) 08:29, 26 June 2014 (CEST)
+--[Zixtor](https://github.com/Zixtor) 08:29, 26 June 2014 (CEST)
 
 ### Meeting
 
@@ -26,7 +26,7 @@ Security coordinator and team
 
 Michal has stepped down from the security coordinator role (for now). It's time to find a replacement and to discuss about the security team mailing list. Details about the security tasks are on [Security Of phpMyAdmin](/Security_Of_phpMyAdmin "wikilink").
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 16:42, 8 July 2014 (CEST)
+--[Lem9](https://github.com/Lem9) 16:42, 8 July 2014 (CEST)
 
 ### Meeting
 

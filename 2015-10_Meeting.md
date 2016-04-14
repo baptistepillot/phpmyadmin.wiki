@@ -7,7 +7,7 @@ Schedule for 4.5.1
 
 Now that we have settled for a monthly bugfix release, I would prefer extra precautions for 4.5.1 (especially taking into account its 33 issues fixed). How about a bugfix freeze one week before the bugfix release? This would mean opening MAINT_4_5_1 on Oct 17 and convincing volunteers to look for regressions during the last week of the cycle.
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 00:14, 14 October 2015 (CEST)
+--[Lem9](https://github.com/Lem9) 00:14, 14 October 2015 (CEST)
 
 ### Meeting
 
@@ -20,7 +20,7 @@ Work repartition for contractors
 
 Starting on Dec. 1st we will have two contractors, so should we plan the work repartition? For example, who will handle security coordination?
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 00:57, 7 October 2015 (CEST)
+--[Lem9](https://github.com/Lem9) 00:57, 7 October 2015 (CEST)
 
 ### Meeting
 
@@ -33,7 +33,7 @@ GSoC 2016
 
 Now that GSoC 2016 has been announced, do we wish to participate? If so, what kind of improvements are we looking for, taking into account what our contractors' will be doing until Summer 2016?
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 00:57, 7 October 2015 (CEST)
+--[Lem9](https://github.com/Lem9) 00:57, 7 October 2015 (CEST)
 
 ### Meeting
 
@@ -49,7 +49,7 @@ This is related to <https://github.com/phpmyadmin/phpmyadmin/issues/11507>.
 -   Should we move "Sort by key" at the right of "Filter rows", possibly replacing Ascending/Descending with ASC/DESC?
 -   Apart from that, do you see a need to optimize space on this page?
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 01:12, 7 October 2015 (CEST)
+--[Lem9](https://github.com/Lem9) 01:12, 7 October 2015 (CEST)
 
 ### Meeting
 
@@ -62,7 +62,7 @@ Packagist version
 
 See <https://github.com/phpmyadmin/phpmyadmin/issues/11508>.
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 13:59, 14 October 2015 (CEST)
+--[Lem9](https://github.com/Lem9) 13:59, 14 October 2015 (CEST)
 
 ### Meeting
 
@@ -77,7 +77,7 @@ Proposal to close some issues
 -   <https://github.com/phpmyadmin/phpmyadmin/issues/6369> (out of scope for a UI-oriented software?)
 -   <https://github.com/phpmyadmin/phpmyadmin/issues/6353> (asking to kill queries ran by another user?)
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 15:54, 13 October 2015 (CEST)
+--[Lem9](https://github.com/Lem9) 15:54, 13 October 2015 (CEST)
 
 ### Meeting
 

@@ -13,7 +13,7 @@ We have nice balance and quite stable income, so we can plan some expenses as we
 -   Hiring developers (either new ones or paying team members)
 -   Funding some other projects (eg. Non-Profit Accounting Software)
 
---[Nijel](/User:Nijel "wikilink") ([talk](/User_talk:Nijel "wikilink")) 13:53, 29 April 2014 (CEST)
+--[Nijel](https://github.com/Nijel) 13:53, 29 April 2014 (CEST)
 
 ### Meeting
 
@@ -26,7 +26,7 @@ Improving shared hosting support
 
 For 4.x, we made a bet on information_schema speed improvements, but looking at <https://sourceforge.net/p/phpmyadmin/bugs/4243> we might need to revise our strategy. Do we want to support environments with thousands of databases and/or grants?
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 23:14, 3 May 2014 (CEST)
+--[Lem9](https://github.com/Lem9) 23:14, 3 May 2014 (CEST)
 
 ### Meeting
 
@@ -43,7 +43,7 @@ Next meeting
 
 When and where do we want to meet again?
 
---[Nijel](/User:Nijel "wikilink") ([talk](/User_talk:Nijel "wikilink")) 14:46, 5 May 2014 (CEST)
+--[Nijel](https://github.com/Nijel) 14:46, 5 May 2014 (CEST)
 
 Suggestions:
 
@@ -76,7 +76,7 @@ Suggestions:
 -   Distro-specific conference? (such as:)
     -   DebConf
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 17:28, 10 May 2014 (CEST)
+--[Lem9](https://github.com/Lem9) 17:28, 10 May 2014 (CEST)
 
 ### Meeting
 
@@ -95,7 +95,7 @@ Banner stand
 
 We've banner stand, but carrying it around in plane looks like complicated thing. Maybe it would be better to just rent or buy one on a location where we need one and fly with banner only.
 
---[Nijel](/User:Nijel "wikilink") ([talk](/User_talk:Nijel "wikilink")) 14:46, 5 May 2014 (CEST)
+--[Nijel](https://github.com/Nijel) 14:46, 5 May 2014 (CEST)
 
 ### Meeting
 
@@ -108,7 +108,7 @@ State of automated testing
 
 As there is no GSoC project this year for improving testsuite, we should really focus on not making the coverage even worse. Also there are several timing issues in Selenium tests which should be fixed to have reliable run of Selenium testing. I also think that all GSoC students should cover their work with testcases.
 
---[Nijel](/User:Nijel "wikilink") ([talk](/User_talk:Nijel "wikilink")) 16:39, 5 May 2014 (CEST)
+--[Nijel](https://github.com/Nijel) 16:39, 5 May 2014 (CEST)
 
 ### Meeting
 
@@ -123,7 +123,7 @@ Status in Conservancy
 
 We've been with Conservancy since our last team meeting, not yet a full year. We could briefly discuss whether we are happy with the choice and if we have any concerns to pass along to the Conservancy people.
 
---[Ibennetch](/User:Ibennetch "wikilink") ([talk](/User_talk:Ibennetch "wikilink")) 15:22, 10 May 2014 (CEST)
+--[Ibennetch](https://github.com/Ibennetch) 15:22, 10 May 2014 (CEST)
 
 ### Meeting
 

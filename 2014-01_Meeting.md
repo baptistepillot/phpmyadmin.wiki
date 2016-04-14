@@ -16,17 +16,17 @@ My proposal is to have team members which have all of following:
 
 I don't see much value in splitting up these permissions (as we do currently) as it only causes confusion. This would also mean that we should vote on accepting every new member.
 
---[Nijel](/User:Nijel "wikilink") ([talk](/User_talk:Nijel "wikilink")) 14:47, 17 December 2013 (CET)
+--[Nijel](https://github.com/Nijel) 14:47, 17 December 2013 (CET)
 
 > is committee member for interacting Conservancy
 
 I don’t have that, have I? Does that have any consequences?
 
---[mynetx](/User:Mynetx "wikilink") ([talk](/User_talk:Mynetx "wikilink")) 16:04, 18 December 2013 (CET)
+--[Mynetx](https://github.com/Mynetx) 16:04, 18 December 2013 (CET)
 
 @Mynetx : You are a committee member, see the FSA, section 6, 2nd paragraph, mailed by Michal to Conservancy on August 20th, 2013.
 
---[ruleant](/User:Ruleant "wikilink") ([talk](/User_talk:Ruleant "wikilink")) 11:22, 19 December 2013 (CET)
+--[Ruleant](https://github.com/Ruleant) 11:22, 19 December 2013 (CET)
 
 ### Meeting
 
@@ -55,7 +55,7 @@ We should vote on committee member changes:
     -   add Hugues Peccatte
     -   add Piotr Przybylski
 
---[Nijel](/User:Nijel "wikilink") ([talk](/User_talk:Nijel "wikilink")) 14:47, 17 December 2013 (CET)
+--[Nijel](https://github.com/Nijel) 14:47, 17 December 2013 (CET)
 
 ### Meeting
 
@@ -83,7 +83,7 @@ How to remain a team member
 
 Should we put together a list with ways to follow in order to avoid being taken out of the team?
 
---[Lem9](/User:Lem9 "wikilink")
+--[Lem9](https://github.com/Lem9)
 
 ### Meeting
 
@@ -97,7 +97,7 @@ Next IRL meeting
 
 LinuxTag 2014 is suggested.
 
---[Lem9](/User:Lem9 "wikilink")
+--[Lem9](https://github.com/Lem9)
 
 ### Meeting
 

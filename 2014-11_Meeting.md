@@ -7,7 +7,7 @@ Version 4.3
 
 Let's talk about the progress on the two issues mentioned during last meeting.
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 15:00, 29 October 2014 (CET)
+--[Lem9](https://github.com/Lem9) 15:00, 29 October 2014 (CET)
 
 ### Meeting
 
@@ -32,7 +32,7 @@ GSoC 2015 org admin
 
 Who would like to be the organization administrator for GSoC 2015?
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 15:00, 29 October 2014 (CET)
+--[Lem9](https://github.com/Lem9) 15:00, 29 October 2014 (CET)
 
 ### Meeting
 
@@ -47,7 +47,7 @@ Tester role
 
 Does someone want to be an official tester for our code under HHVM, and also for new MySQL releases and features?
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 15:00, 29 October 2014 (CET)
+--[Lem9](https://github.com/Lem9) 15:00, 29 October 2014 (CET)
 
 ### Meeting
 
@@ -60,7 +60,7 @@ Scrutinizer and code duplication
 
 I have noticed some false code duplication reports from Scrutinizer. Any volunteer to report this to the Scrutinizer team and do the follow-up?
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 15:00, 29 October 2014 (CET)
+--[Lem9](https://github.com/Lem9) 15:00, 29 October 2014 (CET)
 
 ### Meeting
 
@@ -75,7 +75,7 @@ Target: version 4.4
 
 Each time I enter the Designer, I stare at a bunch of icons. In a GSoC project, we conducted a usability test that showed that it is better to show the icon and text by default. I suggest to do the same in the Designer. It could be done using menu levels (for example, page management as level 1) and moving icons less often used (like angular links, snap to grid, etc) under something like Options.
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 13:53, 4 November 2014 (CET)
+--[Lem9](https://github.com/Lem9) 13:53, 4 November 2014 (CET)
 
 ### Meeting
 
@@ -94,7 +94,7 @@ There are also other ways to set options. In Browse, we have Options, and other 
 
 Finally, if this idea is worth implementing, would it occupy a student for 12 weeks?
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 12:06, 8 November 2014 (CET)
+--[Lem9](https://github.com/Lem9) 12:06, 8 November 2014 (CET)
 
 ### Meeting
 

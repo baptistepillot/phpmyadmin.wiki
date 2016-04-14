@@ -9,7 +9,7 @@ This meeting is taking place on phpMyAdmin's birthday; the first entry in the fi
 
     v 0.9.0 - 09/09/1998: + First internally used version
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 15:08, 2 September 2015 (CEST)
+--[Lem9](https://github.com/Lem9) 15:08, 2 September 2015 (CEST)
 
 ### Meeting
 
@@ -25,7 +25,7 @@ Proposal to close these issues
 -   <https://github.com/phpmyadmin/phpmyadmin/issues/5852>
 -   <https://github.com/phpmyadmin/phpmyadmin/issues/11464>
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 16:24, 15 August 2015 (CEST)
+--[Lem9](https://github.com/Lem9) 16:24, 15 August 2015 (CEST)
 
 ### Meeting
 
@@ -40,7 +40,7 @@ Let's decide of the LTS date for 4.4, to be announced at the release of 4.5.
 
 Some background info about RHEL/CentOS: <https://lists.phpmyadmin.net/pipermail/developers/2015-August/019079.html>
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 15:08, 2 September 2015 (CEST)
+--[Lem9](https://github.com/Lem9) 15:08, 2 September 2015 (CEST)
 
 ### Meeting
 
@@ -53,7 +53,7 @@ Sponsorship
 
 Do we need to increase the rates or do some changes in the levels?
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 15:49, 2 September 2015 (CEST)
+--[Lem9](https://github.com/Lem9) 15:49, 2 September 2015 (CEST)
 
 ### Meeting
 

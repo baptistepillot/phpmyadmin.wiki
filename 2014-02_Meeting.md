@@ -20,7 +20,7 @@ We should vote on committee member changes:
 
 -   remove Dieter (on his own request)
 
---[Nijel](/User:Nijel "wikilink") ([talk](/User_talk:Nijel "wikilink")) 16:55, 10 February 2014 (CET)
+--[Nijel](https://github.com/Nijel) 16:55, 10 February 2014 (CET)
 
 ### Meeting
 
@@ -33,7 +33,7 @@ Mobile version: follow-up
 
 Let's conclude about this, after reading the reactions on the devel list.
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 12:25, 11 February 2014 (CET)
+--[Lem9](https://github.com/Lem9) 12:25, 11 February 2014 (CET)
 
 ### Meeting
 
@@ -48,7 +48,7 @@ Synchronize data idea
 
 I suggest to remove it from the list, due to not having a possible mentor and the uncertain direction we see for this.
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 12:25, 11 February 2014 (CET)
+--[Lem9](https://github.com/Lem9) 12:25, 11 February 2014 (CET)
 
 ### Meeting
 
@@ -59,7 +59,7 @@ LinuxTag 2014 and hotel contract
 
 ### Agenda
 
-Let's make a decision about this issue. --[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 16:59, 12 February 2014 (CET)
+Let's make a decision about this issue. --[Lem9](https://github.com/Lem9) 16:59, 12 February 2014 (CET)
 
 ### Meeting
 

@@ -7,18 +7,18 @@ Umbrella organization
 
 Depending on recent evolution, we will discuss which umbrella organization we will join, details of the Fiscal Sponsorship Agreement (FSA) or sign the required documents.
 
---[Ruleant](/User:Ruleant "wikilink") ([talk](/User_talk:Ruleant "wikilink")) 13:09, 03 July 2013 (CEST)
+--[Ruleant](https://github.com/Ruleant) 13:09, 03 July 2013 (CEST)
 
 For conservancy:
 
 -   We should decide how committee voting will be done.
 -   For example quorum of 50%+ committee members.
 
---[Nijel](/User:Nijel "wikilink") ([talk](/User_talk:Nijel "wikilink"))
+--[Nijel](https://github.com/Nijel)
 
 Quorum and majority of votes are two different things. Quorum is the percentage of people voting in relation to all people who are allowed to vote, a majority is the number of votes that have to be cast on one of the options. We'll have to decide rules for both of them.
 
---[Ruleant](/User:Ruleant "wikilink") ([talk](/User_talk:Ruleant "wikilink")) 15:22, 09 Augustus 2013 (CEST)
+--[Ruleant](https://github.com/Ruleant) 15:22, 09 Augustus 2013 (CEST)
 
 ### Meeting
 
@@ -42,7 +42,7 @@ Main problem : Because service providers don't (re)distribute code, they are not
 
 Should we consider to relicense phpMyAdmin under the AGPL?
 
---[Ruleant](/User:Ruleant "wikilink") ([talk](/User_talk:Ruleant "wikilink")) 13:23, 03 July 2013 (CEST)
+--[Ruleant](https://github.com/Ruleant) 13:23, 03 July 2013 (CEST)
 
 Issues with this:
 
@@ -50,7 +50,7 @@ Issues with this:
 -   We would have to provide in application link to download complete source.
 -   Strictly speaking, config.inc.php is also code, but I don't think we would want to expose this one.
 
---[Nijel](/User:Nijel "wikilink") ([talk](/User_talk:Nijel "wikilink")) 11:46, 8 July 2013 (CEST)
+--[Nijel](https://github.com/Nijel) 11:46, 8 July 2013 (CEST)
 
 ### Meeting
 
@@ -63,7 +63,7 @@ License for error reporting server
 
 The new error reporting server, being developed by a GSoC 2013 student, is based on cakePHP, which is licensed under MIT 2.0. Under which license will we license the work on the error reporting server. As it will not be shipped with phpMyAdmin, we have an option of GPL or MIT (GPL is compatible MIT license)
 
---[Ruleant](/User:Ruleant "wikilink") ([talk](/User_talk:Ruleant "wikilink")) 15:26, 09 Augustus 2013 (CEST)
+--[Ruleant](https://github.com/Ruleant) 15:26, 09 Augustus 2013 (CEST)
 
 ### Meeting
 
@@ -76,7 +76,7 @@ We'll use the MIT license. We'll ask the GSoC student to add a license notice ab
 
 phpMyAdmin was born on 1998-09-09, so let's plan something for 2013-09-09 ...
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 07 June 2013
+--[Lem9](https://github.com/Lem9) 07 June 2013
 
 ### Meeting
 
@@ -94,7 +94,7 @@ Teams
 
 We have the security team, the mentoring team and the admin team but I believe that we should create more teams, to increase the sense of responsibility of each developer towards the project. For example, Bugs team, New features team, Release team(?) ...
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 19:04, 4 July 2013 (CEST)
+--[Lem9](https://github.com/Lem9) 19:04, 4 July 2013 (CEST)
 
 ### Meeting
 
@@ -134,7 +134,7 @@ Several items regarding servers and hosting :
 -   SSL enabled host
 -   hosting and name of error-reporting server
 
---[Ruleant](/User:Ruleant "wikilink") ([talk](/User_talk:Ruleant "wikilink")) 12:50, 08 July 2013 (CEST)
+--[Ruleant](https://github.com/Ruleant) 12:50, 08 July 2013 (CEST)
 
 ### Meeting
 
@@ -148,7 +148,7 @@ Browser support
 -   How to deal with bug tickets about less popular browsers and browser versions?
 -   Take into account the guarantees offered by the libraries we are using?
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 17:24, 30 July 2013 (CEST)
+--[Lem9](https://github.com/Lem9) 17:24, 30 July 2013 (CEST)
 
 ### Meeting
 
@@ -161,7 +161,7 @@ Version 4
 
 How to deal with various complaints about this version?
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 17:24, 30 July 2013 (CEST)
+--[Lem9](https://github.com/Lem9) 17:24, 30 July 2013 (CEST)
 
 ### Meeting
 
@@ -176,7 +176,7 @@ GSoC co-mentoring
 
 Was is a good experience? How was the mentoring work divided between the co-mentors?
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 16:42, 8 July 2013 (CEST)
+--[Lem9](https://github.com/Lem9) 16:42, 8 July 2013 (CEST)
 
 ### Meeting
 
@@ -189,7 +189,7 @@ phpMyAdmin RoadMap / Ideas for next GSoC
 
 With last two GSoC's being mainly focused on improving code quality and maintainability (refactoring, testing, plugins, ...), we can start thinking about new features.
 
---[Ruleant](/User:Ruleant "wikilink") ([talk](/User_talk:Ruleant "wikilink")) 13:09, 03 July 2013 (CEST)
+--[Ruleant](https://github.com/Ruleant) 13:09, 03 July 2013 (CEST)
 
 ### Meeting
 
@@ -207,7 +207,7 @@ Social media / Support
 
 Should phpMyAdmin be more present in social media (Facebook, Google+, Twitter, Stackoverflow, ...) and how will we use these media? Only information sharing (news, updates, new releases, ...) or also support?
 
---[Ruleant](/User:Ruleant "wikilink") ([talk](/User_talk:Ruleant "wikilink")) 15:32, 09 Augustus 2013 (CEST)
+--[Ruleant](https://github.com/Ruleant) 15:32, 09 Augustus 2013 (CEST)
 
 ### Meeting
 
@@ -224,7 +224,7 @@ Next Team meeting
 
 Discuss ideas for location and time of a next team meeting.
 
---[Ruleant](/User:Ruleant "wikilink") ([talk](/User_talk:Ruleant "wikilink")) 18:21, 25 July 2013 (CEST)
+--[Ruleant](https://github.com/Ruleant) 18:21, 25 July 2013 (CEST)
 
 ### Meeting
 

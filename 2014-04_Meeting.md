@@ -9,7 +9,7 @@ LinuxTag - reimbursements
 
 We should vote on reimbursing tickets to LinuxTag to all team members (we will have limited number of exhibitor passes).
 
---[Nijel](/User:Nijel "wikilink") ([talk](/User_talk:Nijel "wikilink")) 14:32, 1 April 2014 (CEST)
+--[Nijel](https://github.com/Nijel) 14:32, 1 April 2014 (CEST)
 
 ### Meeting
 
@@ -22,7 +22,7 @@ LinuxTag - focus
 
 What is main focus of our presence there? Do we want to attract new users or developers?
 
---[Nijel](/User:Nijel "wikilink") ([talk](/User_talk:Nijel "wikilink")) 14:32, 1 April 2014 (CEST)
+--[Nijel](https://github.com/Nijel) 14:32, 1 April 2014 (CEST)
 
 ### Meeting
 
@@ -35,7 +35,7 @@ LinuxTag - demo
 
 What demo will we show on the beamer?
 
---[Nijel](/User:Nijel "wikilink") ([talk](/User_talk:Nijel "wikilink")) 14:32, 1 April 2014 (CEST)
+--[Nijel](https://github.com/Nijel) 14:32, 1 April 2014 (CEST)
 
 ### Meeting
 
@@ -50,7 +50,7 @@ LinuxTag - flyers
 
 Will we bring some flyers to give away? Maybe this could be opportunity to attract new developers?
 
---[Nijel](/User:Nijel "wikilink") ([talk](/User_talk:Nijel "wikilink")) 14:32, 1 April 2014 (CEST)
+--[Nijel](https://github.com/Nijel) 14:32, 1 April 2014 (CEST)
 
 ### Meeting
 
@@ -63,7 +63,7 @@ LinuxTag - banner graphics
 
 What should be on the banner? We have only one proposal so far which does not look that good.
 
---[Nijel](/User:Nijel "wikilink") ([talk](/User_talk:Nijel "wikilink")) 14:32, 1 April 2014 (CEST)
+--[Nijel](https://github.com/Nijel) 14:32, 1 April 2014 (CEST)
 
 ### Meeting
 
@@ -76,13 +76,13 @@ LinuxTag - ordering and bringing banner
 
 Who will order and bring the banner to the conference?
 
---[Nijel](/User:Nijel "wikilink") ([talk](/User_talk:Nijel "wikilink")) 14:32, 1 April 2014 (CEST)
+--[Nijel](https://github.com/Nijel) 14:32, 1 April 2014 (CEST)
 
 ------------------------------------------------------------------------
 
 Please read team mail for looking at a banner suggestion. We'll be getting it + bringing it with, when we know what we want.
 
---[mynetx](/User:Mynetx "wikilink") ([talk](/User_talk:Mynetx "wikilink")) 13:56, 5 April 2014 (CEST)
+--[Mynetx](https://github.com/Mynetx) 13:56, 5 April 2014 (CEST)
 
 ------------------------------------------------------------------------
 
@@ -99,7 +99,7 @@ Marc has to order two free exhibitor passes for the booth personnel; names have 
 
 Also, have a look at <http://www.linuxtag.org/2014/en/> to see the tickets pricing and the possibility of asking for a scholarship.
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 19:06, 2 April 2014 (CEST)
+--[Lem9](https://github.com/Lem9) 19:06, 2 April 2014 (CEST)
 
 ### Meeting
 
@@ -125,7 +125,7 @@ Security coordinator
 
 We are looking for a team member to occupy this role.
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 12:47, 2 April 2014 (CEST)
+--[Lem9](https://github.com/Lem9) 12:47, 2 April 2014 (CEST)
 
 ### Meeting
 
@@ -138,7 +138,7 @@ Publishing version 4.2 before GSoC ?
 
 The master branch has many new (small) features and a few bug fixes. We could start the 4.2 publishing cycle soon.
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 12:47, 2 April 2014 (CEST)
+--[Lem9](https://github.com/Lem9) 12:47, 2 April 2014 (CEST)
 
 ### Meeting
 
@@ -158,7 +158,7 @@ Marc was contacted by a user who has to manage 30 MySQL servers; this user would
 
 He would like to know if the team thinks that this kind of feature is relevant to phpMyAdmin.
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 17:00, 4 April 2014 (CEST)
+--[Lem9](https://github.com/Lem9) 17:00, 4 April 2014 (CEST)
 
 ### Meeting
 

@@ -22,7 +22,7 @@ Of course we should wait until we are officially accepted, to order something.
 
 I found a site in Montréal where they offer several models and where we upload a PDF. The economy model (retractable) (when open, 33 inches x 79 inches), printing included, is 99 CDN. Transport is 23 CDN, so I assume that the cost including taxes would be about 150 CDN.
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 18:47, 9 March 2014 (CET)
+--[Lem9](https://github.com/Lem9) 18:47, 9 March 2014 (CET)
 
 ### Meeting
 

@@ -7,7 +7,7 @@ GSoC 2014 report
 
 As GSoC 2014 is almost over, it would be interesting to hear from mentors how it went and which new features have been merged. See [GSoC 2014 Projects](/GSoC_2014_Projects "wikilink").
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 18:39, 11 August 2014 (CEST)
+--[Lem9](https://github.com/Lem9) 18:39, 11 August 2014 (CEST)
 
 ### Meeting
 
@@ -20,7 +20,7 @@ Extending 4.0 EOL
 
 Some distros (at least RHEL 6) are shipping MySQL 5.0, which requires phpMyAdmin 4.0.x. RHEL 6 is supported till 2020, so can we extend security support for phpMyAdmin 4.0.x for a few years?
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 18:39, 11 August 2014 (CEST)
+--[Lem9](https://github.com/Lem9) 18:39, 11 August 2014 (CEST)
 
 ### Meeting
 
@@ -33,7 +33,7 @@ FOSDEM 2015?
 
 Let's vote about a IRL (In Real Life) team meeting during FOSDEM 2015 (31 January - 1 February).
 
---[Lem9](/User:Lem9 "wikilink") ([talk](/User_talk:Lem9 "wikilink")) 18:39, 11 August 2014 (CEST)
+--[Lem9](https://github.com/Lem9) 18:39, 11 August 2014 (CEST)
 
 ### Meeting
 
