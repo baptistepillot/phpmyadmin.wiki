@@ -1,4 +1,4 @@
-This page establishes some of the expectations for when we interact with the user. See also the [English styleguide](/English_styleguide "wikilink") for information about how we use the English language.
+This page establishes some of the expectations for when we interact with the user. See also the [[English styleguide|English_styleguide]] for information about how we use the English language.
 
 Testing user input
 ------------------
