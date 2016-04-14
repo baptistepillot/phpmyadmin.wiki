@@ -1,8 +1,3 @@
----
-title: Language si
-permalink: /Language/si/
----
-
 An initiative to make the Sinhala translation of phpMyAdmin complete has been started by Madhura Jayaratne.
 
 Your contribution to this initiative by means of translations is highly appreciated. [Glossary of information technology terms](http://www.siyabas.lk/docs/Glossary-v-1.2.pdf) will be a great help for Sinhala translators. Additionally you can help make the translation better with suggestions and corrections.

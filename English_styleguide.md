@@ -1,8 +1,3 @@
----
-title: English styleguide
-permalink: /English_styleguide/
----
-
 This page contains information about the style of text presented to the user (as opposed to coding style). It's written from an English language perspective and may not apply directly to all languages. This guide is written for the phpMyAdmin interface itself, but in general the concepts also apply equally well to the wiki and documentation.
 
 Use sentence case for headings

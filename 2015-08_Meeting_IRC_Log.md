@@ -1,8 +1,3 @@
----
-title: 2015-08 Meeting IRC Log
-permalink: /2015-08_Meeting_IRC_Log/
----
-
     <Marc99> Beginning of team meeting
     <Marc99> 1. Add support for xz compression
     <Marc99> Has anyone seen progress on this module?

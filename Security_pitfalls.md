@@ -1,8 +1,3 @@
----
-title: Security pitfalls
-permalink: /Security_pitfalls/
----
-
 Here are some guidelines on how to avoid security issues that could lead to security bugs.
 
 Sanitize input variables

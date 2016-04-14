@@ -1,8 +1,3 @@
----
-title: Languages
-permalink: /Languages/
----
-
 [phpMyAdmin](/phpMyAdmin "wikilink") is translated to many languages. Some of them are however in poor state, you are welcome to improve those. See [detailed status of all translations](http://cihar.com/phpMyAdmin/translations/) how each translation is up to date. If you want to create new translation, see [FAQ 7.2](/FAQ_7.2 "wikilink").
 
 Currently there is starting effort to translate documentation, this is being done using gettext and you can also translate online at [our translation server](http://l10n.cihar.com). See [Pootle translating howto](/Pootle_translating_howto "wikilink") for instructions.

@@ -1,8 +1,3 @@
----
-title: GSoC 2010 Application
-permalink: /GSoC_2010_Application/
----
-
 Description
 -----------
 

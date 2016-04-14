@@ -1,8 +1,3 @@
----
-title: 2013-10 Meeting
-permalink: /2013-10_Meeting/
----
-
 IRC meeting for October 2013, there is also [2013-10 Meeting IRC Log](/2013-10_Meeting_IRC_Log "wikilink").
 
 Conservancy

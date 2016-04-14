@@ -1,8 +1,3 @@
----
-title: GSoC 2010 Ideas List
-permalink: /GSoC_2010_Ideas_List/
----
-
 List of ideas for Google Summer of Code 2010. This list is not definite, generally any big enough thing from [feature tracker](http://sourceforge.net/tracker/?group_id=23067&atid=377411) can be accepted. Our development efforts aim towards the release of phpMyAdmin 3.5.
 
 For details about participating to Summer of Code for the phpMyAdmin project, please refer to our [GSoC 2010 Student Checklist](/GSoC_2010_Student_Checklist "wikilink").

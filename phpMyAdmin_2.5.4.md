@@ -1,8 +1,3 @@
----
-title: phpMyAdmin 2.5.4
-permalink: /phpMyAdmin_2.5.4/
----
-
 Released January 23rd, 2005.
 
 Release notes

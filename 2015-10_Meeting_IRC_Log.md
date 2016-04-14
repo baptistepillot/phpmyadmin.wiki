@@ -1,8 +1,3 @@
----
-title: 2015-10 Meeting IRC Log
-permalink: /2015-10_Meeting_IRC_Log/
----
-
     08:00 < ibennetch> Good morning/afternoon/day/evening/night; it's time for the monthly phpMyAdmin developer meeting. The log will be posted to the wiki shortly after the end of the meeting.
     08:00 -!- Irssi: #phpmyadmin: Total of 38 nicks [1 ops, 0 halfops, 0 voices, 37 normal]
     08:00 < Marc9> Is madhuracj there?

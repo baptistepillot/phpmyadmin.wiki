@@ -1,8 +1,3 @@
----
-title: SummerOfCode2008Application
-permalink: /SummerOfCode2008Application/
----
-
 About Your Organization
 -----------------------
 

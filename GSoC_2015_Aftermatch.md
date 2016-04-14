@@ -1,8 +1,3 @@
----
-title: GSoC 2015 Aftermatch
-permalink: /GSoC_2015_Aftermatch/
----
-
 GSoC 2015 Aftermatch
 --------------------
 

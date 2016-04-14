@@ -1,8 +1,3 @@
----
-title: Safari
-permalink: /Safari/
----
-
 Safari is the internet browser from Apple Computer. It is based on same codebase as [Konqueror](/Konqueror "wikilink"). See [wikipedia:Safari (web browser)](/wikipedia:Safari_(web_browser) "wikilink").
 
 Related articles

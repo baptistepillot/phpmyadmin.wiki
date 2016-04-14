@@ -1,8 +1,3 @@
----
-title: Template:Stub
-permalink: /Template:Stub/
----
-
 <noinclude>
 
 Usage

@@ -1,8 +1,3 @@
----
-title: Gettext for developers
-permalink: /Gettext_for_developers/
----
-
 Translatable messages
 ---------------------
 

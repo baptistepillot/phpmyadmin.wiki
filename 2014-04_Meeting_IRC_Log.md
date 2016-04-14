@@ -1,8 +1,3 @@
----
-title: 2014-04 Meeting IRC Log
-permalink: /2014-04_Meeting_IRC_Log/
----
-
     12:03 < ibennetch> Okay, good day. Thanks for your patience. First order, voting on reimbursements.
     12:03 < ibennetch> Any discussion? This seems pretty straightforward.
     12:03 < Marc9> Before voting, we should discuss about scholarship

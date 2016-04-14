@@ -1,8 +1,3 @@
----
-title: php.ini
-permalink: /php.ini/
----
-
 **php.ini** is the name of the **PHP configuration file**. Normally you will find the **php.ini** file on \*nix systems in `/etc/php.ini` (or `/etc/php5/`<flavour>`/php.ini`) and on Windows systems in the PHP installation directory, e.g., `c:\php5\php.ini` or in the windows system folder like `c:\windows\php.ini`. Some kits load it from `...\apache\bin\php.ini` . On some systems (specifically Windows), you may have several copies of php.ini -- only one of which actually affects your system. Make sure you modify the correct one. To determine where your php.ini is, look at the output of `phpinfo()` -- phpMyAdmin includes the file phpinfo.php for just this purpose (but it is not enabled by default).
 
 Related articles

@@ -1,8 +1,3 @@
----
-title: Security
-permalink: /Security/
----
-
 For information about vulnerabilities and security issues, please refer to the [security announcements page](http://www.phpmyadmin.net/home_page/security.php).
 
 While the phpMyAdmin project takes security very seriously, there are a number of ways you can make your server more secure. This page will focus primarily on securing phpMyAdmin, not MySQL itself or any other PHP scripts you happen to be running. These are suggestions, not following them won't make your system compromised but are worth familiarizing yourself with. Likewise, not all of these suggestions may apply to your situation.

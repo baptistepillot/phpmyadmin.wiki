@@ -1,8 +1,3 @@
----
-title: Themes in Contest
-permalink: /Themes_in_Contest/
----
-
 List of themes participating in contest:
 
 -   [Darkblue_orange theme](http://demo.phpmyadmin.net/theme-darkblue_orange/) ([screenshot](http://demo.phpmyadmin.net/master/themes/darkblue_orange/screen.png))

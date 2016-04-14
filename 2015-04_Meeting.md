@@ -1,8 +1,3 @@
----
-title: 2015-04 Meeting
-permalink: /2015-04_Meeting/
----
-
 See also the [2015-04 Meeting IRC Log](/2015-04_Meeting_IRC_Log "wikilink")
 
 Removing unmaintained branches

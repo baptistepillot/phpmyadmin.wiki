@@ -1,8 +1,3 @@
----
-title: 2014-03 Meeting IRC Log
-permalink: /2014-03_Meeting_IRC_Log/
----
-
     <Marc9> Hi
     <EdwardCheng> Hi
     <ibennetch> If I'm not mistaken it's time for the meeting.

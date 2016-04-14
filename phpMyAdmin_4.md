@@ -1,8 +1,3 @@
----
-title: phpMyAdmin 4
-permalink: /phpMyAdmin_4/
----
-
 This page shows the feature list for phpMyAdmin 4. This is a base for discussion. Some ideas for [version 3](/phpMyAdmin_3 "wikilink") could be reused.
 
 Roadmap

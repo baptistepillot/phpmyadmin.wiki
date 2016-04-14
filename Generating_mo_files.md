@@ -1,8 +1,3 @@
----
-title: Generating mo files
-permalink: /Generating_mo_files/
----
-
 Generating .mo files
 --------------------
 

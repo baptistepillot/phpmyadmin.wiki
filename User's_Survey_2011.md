@@ -1,8 +1,3 @@
----
-title: User's Survey 2011
-permalink: /User's_Survey_2011/
----
-
 Questions
 ---------
 

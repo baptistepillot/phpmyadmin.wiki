@@ -1,8 +1,3 @@
----
-title: Templates
-permalink: /Templates/
----
-
 This is a developer guide towards using Templates in phpMyAdmin. As a whole, it is applicable on master branch towards version 4.6 or later and not for QA_4_5 or earlier.
 
 Instantiating, passing data and rendering a template

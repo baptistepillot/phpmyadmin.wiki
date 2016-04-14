@@ -1,8 +1,3 @@
----
-title: phpMyAdmin 1.1.0
-permalink: /phpMyAdmin_1.1.0/
----
-
 Released November 3, 1998.
 
 Release notes

@@ -1,8 +1,3 @@
----
-title: User interface
-permalink: /User_interface/
----
-
 This page establishes some of the expectations for when we interact with the user. See also the [English styleguide](/English_styleguide "wikilink") for information about how we use the English language.
 
 Testing user input

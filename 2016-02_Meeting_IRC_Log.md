@@ -1,8 +1,3 @@
----
-title: 2016-02 Meeting IRC Log
-permalink: /2016-02_Meeting_IRC_Log/
----
-
     07:00 < bennetch> Good morning
     07:00 < nijel> Hello everybody
     07:00 < bennetch> or afternoon, evening, or night

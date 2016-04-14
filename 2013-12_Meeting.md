@@ -1,8 +1,3 @@
----
-title: 2013-12 Meeting
-permalink: /2013-12_Meeting/
----
-
 IRC meeting for December 2013, there is also [2013-12 Meeting IRC Log](/2013-12_Meeting_IRC_Log "wikilink").
 
 Direct access to db/table

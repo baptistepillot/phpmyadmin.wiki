@@ -1,8 +1,3 @@
----
-title: Travel policy
-permalink: /Travel_policy/
----
-
 Software Freedom Conservancy Travel and Reimbursable Expense Policy
 
 Overview

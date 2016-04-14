@@ -1,8 +1,3 @@
----
-title: 2013-09 Meeting IRC Log
-permalink: /2013-09_Meeting_IRC_Log/
----
-
 `Marc9: Team meeting in five minutes`
 `Friberg: I wish I had a team :( `
 `ruleant: hi guys`

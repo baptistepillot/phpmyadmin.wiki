@@ -1,8 +1,3 @@
----
-title: phpMyAdmin 2.1.0
-permalink: /phpMyAdmin_2.1.0/
----
-
 Last release made by [Tobias Ratschiller](/Tobias_Ratschiller "wikilink").
 
 Released June 8, 2000.

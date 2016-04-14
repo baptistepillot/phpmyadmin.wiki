@@ -1,8 +1,3 @@
----
-title: Config Export
-permalink: /Config/Export/
----
-
 ### format
 
 sql/latex/excel/csv/xml/xls/htmlexcel/htmlword/ods/odt

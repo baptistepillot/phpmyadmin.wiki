@@ -1,8 +1,3 @@
----
-title: Team Membership
-permalink: /Team_Membership/
----
-
 For more information on how to become a team member, see [Becoming Team Member](/Becoming_Team_Member "wikilink").
 
 Things you should or can do as a phpMyAdmin team member:

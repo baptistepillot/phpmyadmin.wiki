@@ -1,8 +1,3 @@
----
-title: 2015-02 Meeting
-permalink: /2015-02_Meeting/
----
-
 See also the [2015-02 Meeting IRC Log](/2015-02_Meeting_IRC_Log "wikilink")
 
 Bug discussion: Zero Conf

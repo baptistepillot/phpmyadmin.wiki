@@ -1,8 +1,3 @@
----
-title: example LaTeX document
-permalink: /example_LaTeX_document/
----
-
 You can use this as a wrapper for your phpMyAdmin LaTeX export:
 
     \documentclass{article}

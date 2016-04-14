@@ -1,8 +1,3 @@
----
-title: Charts
-permalink: /Charts/
----
-
 This page is applicable only for phpMyAdmin versions &gt;= 4.0. For earlier version please refer to [Charts (Prior to version 4.0)](/Charts_(Prior_to_version_4.0) "wikilink")
 
 Chart display

@@ -1,8 +1,3 @@
----
-title: phpMyAdmin 2.9.0-rc1
-permalink: /phpMyAdmin_2.9.0-rc1/
----
-
 Released September 6th, 2006.
 
 Release notes

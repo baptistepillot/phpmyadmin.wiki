@@ -1,8 +1,3 @@
----
-title: GSoC 2016 Student Application Template
-permalink: /GSoC_2016_Student_Application_Template/
----
-
 Please keep the titles, the text is there just for description and you can delete it from your application. You can find more detailed information in our [applicant guide](/GSoC_2016_Applicant_Guide "wikilink").
 
 Name

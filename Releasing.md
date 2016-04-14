@@ -1,8 +1,3 @@
----
-title: Releasing
-permalink: /Releasing/
----
-
 This is a short documentation on creating a release of phpMyAdmin. The --tag option should not be used on pre-release versions.
 
 1.  Adjust ChangeLog in the target branch - at least release date has to be set

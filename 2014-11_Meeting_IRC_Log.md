@@ -1,8 +1,3 @@
----
-title: 2014-11 Meeting IRC Log
-permalink: /2014-11_Meeting_IRC_Log/
----
-
     11:00 < ibennetch> Welcome to the monthly phpMyAdmin developer meeting. I'll be posting the log of this meeting to the wiki shortly.
     11:00 < Marc9> ibennetch thanks for running the meeting
     11:00 < ibennetch> Our first topic is the progress towards 4.3.

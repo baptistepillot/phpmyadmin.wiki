@@ -1,8 +1,3 @@
----
-title: relation
-permalink: /relation/
----
-
 [phpMyAdmin](/phpMyAdmin "wikilink") allows relationships (similar to foreign keys) using MySQL-native (InnoDB) methods when available and falling back on special phpMyAdmin-only features when needed. There are two ways of editing these relations, with the *relation view* and the drag-and-drop *designer* -- both of which are explained on this page.
 
 __TOC__

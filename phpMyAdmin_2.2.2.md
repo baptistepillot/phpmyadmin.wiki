@@ -1,8 +1,3 @@
----
-title: phpMyAdmin 2.2.2
-permalink: /phpMyAdmin_2.2.2/
----
-
 Released on 02 Dec, 2001.
 
 Release notes

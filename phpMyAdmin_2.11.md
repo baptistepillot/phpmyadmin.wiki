@@ -1,8 +1,3 @@
----
-title: phpMyAdmin 2.11
-permalink: /phpMyAdmin_2.11/
----
-
 2.11.10.0 (2009-12-07)
 
 -   \[core\] safer handling of temporary files with open_basedir (thanks to Thijs Kinkhorst)

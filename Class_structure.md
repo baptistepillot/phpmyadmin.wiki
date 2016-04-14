@@ -1,8 +1,3 @@
----
-title: Class structure
-permalink: /Class_structure/
----
-
 This is a proposal - and possible should be recognized for new classes written.
 
 -   PMA

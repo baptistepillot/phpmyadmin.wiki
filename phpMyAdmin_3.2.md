@@ -1,8 +1,3 @@
----
-title: phpMyAdmin 3.2
-permalink: /phpMyAdmin_3.2/
----
-
 Welcome to phpMyAdmin 3.2.x.y This version contains a number of small new features and some bug fixes.
 
 3.2.5.0 (2010-01-10)

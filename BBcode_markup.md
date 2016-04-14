@@ -1,8 +1,3 @@
----
-title: BBcode markup
-permalink: /BBcode_markup/
----
-
 BBcode markup
 -------------
 

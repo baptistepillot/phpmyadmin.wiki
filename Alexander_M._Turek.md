@@ -1,8 +1,3 @@
----
-title: Alexander M. Turek
-permalink: /Alexander_M._Turek/
----
-
 **Alexander Marcus Turek** was born on June 2nd, 1984 in [Düsseldorf](/:wikipedia:Düsseldorf "wikilink"), [Germany](/:wikipedia:Germany "wikilink"). He currently lives in [Karlsruhe](/:wikipedia:Karlsruhe "wikilink") and studies [computer science](/:wikipedia:computer_science "wikilink") at the University of Karlsruhe (TH). Furthermore, he works as a developer of database driven web applications for the university's library.
 
 He started writing static [HTML](/HTML "wikilink") pages in 1998 and launched a small portal web site for game patches. As the page grew larger and larger, he moved on to [PHP](/PHP "wikilink"). Because his hoster did not provide SQL databases at that point of time, he developed his own flatfile based database, which of course was not very scalable.

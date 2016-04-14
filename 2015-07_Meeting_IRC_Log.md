@@ -1,8 +1,3 @@
----
-title: 2015-07 Meeting IRC Log
-permalink: /2015-07_Meeting_IRC_Log/
----
-
     09:00 < ibennetch> Hello, and welcome to the monthly meeting of the phpMyAdmin developers. Let's jump right in.
     09:00 < nisargjhaveri> Hi Marc.
     09:00 < nisargjhaveri> Hi everyone

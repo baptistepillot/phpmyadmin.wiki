@@ -1,8 +1,3 @@
----
-title: 2015-03 Meeting
-permalink: /2015-03_Meeting/
----
-
 See also the [2015-03 Meeting IRC Log](/2015-03_Meeting_IRC_Log "wikilink")
 
 Supporting Conservancy defend the GPL

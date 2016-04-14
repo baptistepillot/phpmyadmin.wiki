@@ -1,8 +1,3 @@
----
-title: 2014-07 Meeting IRC Log
-permalink: /2014-07_Meeting_IRC_Log/
----
-
 
     12:00 < ibennetch> Very well, let's begin then -- the first item is the reimbursement for the GSoC runion.
     12:00 -!- chanaka777 [67f7328a@gateway/web/freenode/ip.103.247.50.138] has joined #phpmyadmin

@@ -1,8 +1,3 @@
----
-title: Feasibility assessment for MVC architecture
-permalink: /Feasibility_assessment_for_MVC_architecture/
----
-
 Let us begin putting things into perspective, assess and discuss in concrete terms, what it means for phpMyAdmin to migrate towards MVC, it also includes a survey of progress recently initiated in that direction.
 
 Introduction

@@ -1,8 +1,3 @@
----
-title: File template
-permalink: /File_template/
----
-
 Each code file (.php, .js) should have this heading :
 
 `/* vim: set expandtab sw=4 ts=4 sts=4: */`

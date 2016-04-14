@@ -1,8 +1,3 @@
----
-title: GSoC 2014 After the Summer
-permalink: /GSoC_2014_After_the_Summer/
----
-
 One of the goals of the phpMyAdmin project to participate in GSoC is to attract new developers to the team. If a GSoC student is performing well during the summer and decides to stay active afterwards, we will offer several things.
 
 Active membership

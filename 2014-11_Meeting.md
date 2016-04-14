@@ -1,8 +1,3 @@
----
-title: 2014-11 Meeting
-permalink: /2014-11_Meeting/
----
-
 See also the [2014-11 Meeting IRC Log](/2014-11_Meeting_IRC_Log "wikilink").
 
 Version 4.3

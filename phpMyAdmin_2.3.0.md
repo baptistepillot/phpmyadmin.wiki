@@ -1,8 +1,3 @@
----
-title: phpMyAdmin 2.3.0
-permalink: /phpMyAdmin_2.3.0/
----
-
 Released November 8, 2001.
 
 Release notes

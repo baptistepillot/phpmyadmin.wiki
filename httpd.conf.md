@@ -1,8 +1,3 @@
----
-title: httpd.conf
-permalink: /httpd.conf/
----
-
 **httpd.conf** is the [Apache HTTP server](/Apache_HTTP_server "wikilink") configuration file.
 
 This file can be used for [restricting access](/restrict_access "wikilink") to [phpMyAdmin](/phpMyAdmin "wikilink") installation folders or add aliases to phpMyAdmin folder or make use of mode_rwrite for easy and [nice URLs](/nice_URLs "wikilink") to access phpMyAdmin.

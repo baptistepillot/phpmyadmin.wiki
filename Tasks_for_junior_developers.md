@@ -1,8 +1,3 @@
----
-title: Tasks for junior developers
-permalink: /Tasks_for_junior_developers/
----
-
 Issue fixing
 ============
 

@@ -1,8 +1,3 @@
----
-title: Translating
-permalink: /Translating/
----
-
 Translating
 -----------
 

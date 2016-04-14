@@ -1,8 +1,3 @@
----
-title: phpMyAdmin 3.3
-permalink: /phpMyAdmin_3.3/
----
-
 Welcome to phpMyAdmin 3.3.x. The main new features are:
 
 -   new import and export modules

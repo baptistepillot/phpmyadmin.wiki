@@ -1,8 +1,3 @@
----
-title: GSoC 2013 AJAX error reporting
-permalink: /GSoC_2013_AJAX_error_reporting/
----
-
 AJAX error reporting
 ====================
 

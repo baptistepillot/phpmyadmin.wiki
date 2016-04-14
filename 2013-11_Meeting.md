@@ -1,8 +1,3 @@
----
-title: 2013-11 Meeting
-permalink: /2013-11_Meeting/
----
-
 IRC meeting for November 2013, there is also [2013-11 Meeting IRC Log](/2013-11_Meeting_IRC_Log "wikilink").
 
 DCO and Signed-Off-By when committing

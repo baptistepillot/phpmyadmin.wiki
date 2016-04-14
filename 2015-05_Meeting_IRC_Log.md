@@ -1,8 +1,3 @@
----
-title: 2015-05 Meeting IRC Log
-permalink: /2015-05_Meeting_IRC_Log/
----
-
     08:49 -!- Hugues_ [52eacbde@gateway/web/freenode/ip.82.234.203.222] has joined #phpmyadmin
     08:49 < Hugues_> Hi everyone.
     08:49 < ibennetch> I can run the meeting and post the log

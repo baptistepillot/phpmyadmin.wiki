@@ -1,8 +1,3 @@
----
-title: Documentation
-permalink: /Documentation/
----
-
 The documentation for phpMyAdmin is written using <http://sphinx-doc.org/> and is placed in doc/ folder. To build the documentation, you need to have Sphinx installed.
 
 Installing Sphinx

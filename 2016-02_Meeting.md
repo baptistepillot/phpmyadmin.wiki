@@ -1,8 +1,3 @@
----
-title: 2016-02 Meeting
-permalink: /2016-02_Meeting/
----
-
 See also [2016-02 Meeting IRC Log](/2016-02_Meeting_IRC_Log "wikilink")
 
 Vote on membership changes

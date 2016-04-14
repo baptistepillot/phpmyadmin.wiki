@@ -1,8 +1,3 @@
----
-title: 2014-07 Meeting
-permalink: /2014-07_Meeting/
----
-
 See also the [2014-07_Meeting_IRC_Log](/2014-07_Meeting_IRC_Log "wikilink")
 
 Vote for covering some of GSoC reunion expenses

@@ -1,8 +1,3 @@
----
-title: Translation server
-permalink: /Translation_server/
----
-
 About l10n.cihar.com
 --------------------
 

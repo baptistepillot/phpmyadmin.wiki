@@ -1,8 +1,3 @@
----
-title: Articles
-permalink: /Articles/
----
-
 This page lists articles about [phpMyAdmin](/phpMyAdmin "wikilink"), sorted by language. Feel free to add any interesting article.
 
 Castellano (Spanish)

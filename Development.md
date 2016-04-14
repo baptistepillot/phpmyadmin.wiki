@@ -1,8 +1,3 @@
----
-title: Development
-permalink: /Development/
----
-
 Developer documentation
 -----------------------
 

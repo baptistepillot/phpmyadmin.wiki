@@ -1,8 +1,3 @@
----
-title: phpMyAdmin 2.0.0
-permalink: /phpMyAdmin_2.0.0/
----
-
 Released April 11, 1999.
 
 Release notes

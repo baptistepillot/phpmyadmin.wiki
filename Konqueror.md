@@ -1,8 +1,3 @@
----
-title: Konqueror
-permalink: /Konqueror/
----
-
 Konqueror is the internet browser from The KDE Team. See [wikipedia:Konqueror](/wikipedia:Konqueror "wikilink").
 
 Related articles

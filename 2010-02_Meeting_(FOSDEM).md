@@ -1,8 +1,3 @@
----
-title: 2010-02 Meeting (FOSDEM)
-permalink: /2010-02_Meeting_(FOSDEM)/
----
-
 Topic to discuss on developer meeting at FOSDEM 2010. Feel free to add topics with your name.
 
 From Subversion to Git

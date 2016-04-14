@@ -1,8 +1,3 @@
----
-title: Internet Information Services
-permalink: /Internet_Information_Services/
----
-
 Microsoft's Internet Information Services (IIS) is a very commonly used webserver on Windows. See [wikipedia](/:wikipedia:IIS "wikilink") for more information.
 
 Having trouble getting phpMyAdmin working with IIS? [This link](http://www.tjitjing.com/blog/2006/05/php5-with-iis6-on-windows-server-2003.html) may help (especially the user comments, search for "IUSR").

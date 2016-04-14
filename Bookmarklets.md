@@ -1,8 +1,3 @@
----
-title: Bookmarklets
-permalink: /Bookmarklets/
----
-
 Select Tables
 -------------
 

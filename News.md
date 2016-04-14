@@ -1,8 +1,3 @@
----
-title: News
-permalink: /News/
----
-
 <noinclude> </noinclude>
 
 ### 2010-08-20

@@ -1,8 +1,3 @@
----
-title: Template:ChangedIn
-permalink: /Template:ChangedIn/
----
-
 <noinclude>
 
 Usage

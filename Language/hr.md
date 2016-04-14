@@ -1,8 +1,3 @@
----
-title: Language hr
-permalink: /Language/hr/
----
-
 Dobro došli na hrvatske stranice posvećene programu **phpMyAdmin**.
 
 Sadržaj ovih stranica uskoro će biti dopunjen, ali prvo bih Vas obavijestio o napredovanju i planovima:

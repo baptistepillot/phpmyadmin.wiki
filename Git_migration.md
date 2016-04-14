@@ -1,8 +1,3 @@
----
-title: Git migration
-permalink: /Git_migration/
----
-
 This page describes migration of Git repositories to [github](https://github.com/phpmyadmin).
 
 -   Register github account and send information about username to [Michal](mailto:michal@cihar.com).

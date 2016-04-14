@@ -1,8 +1,3 @@
----
-title: phpMyAdmin 2.10.1
-permalink: /phpMyAdmin_2.10.1/
----
-
 Released April 23rd, 2007.
 
 Release notes

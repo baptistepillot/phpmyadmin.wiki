@@ -1,8 +1,3 @@
----
-title: phpMyAdmin 3.1
-permalink: /phpMyAdmin_3.1/
----
-
 Welcome to the first beta for phpMyAdmin 3.1.0. This version has a new setup mechanism and supports BLOBstreaming and the Swekey hardware authentication.
 
 ### Requirements

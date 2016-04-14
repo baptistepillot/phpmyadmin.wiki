@@ -1,8 +1,3 @@
----
-title: 2013-10 Meeting IRC Log
-permalink: /2013-10_Meeting_IRC_Log/
----
-
 `ruleant:  phpMyAdmin meeting in 5 minutes, agenda can be found here : `[`http://wiki.phpmyadmin.net/pma/2013-10_Meeting`](http://wiki.phpmyadmin.net/pma/2013-10_Meeting)
 `ruleant:  one minute, is everyone here?`
 `mynetx:  Hello there`

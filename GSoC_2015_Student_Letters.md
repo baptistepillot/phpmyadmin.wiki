@@ -1,8 +1,3 @@
----
-title: GSoC 2015 Student Letters
-permalink: /GSoC_2015_Student_Letters/
----
-
 Message to accepted students
 ----------------------------
 

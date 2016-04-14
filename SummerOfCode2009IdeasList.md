@@ -1,8 +1,3 @@
----
-title: SummerOfCode2009IdeasList
-permalink: /SummerOfCode2009IdeasList/
----
-
 List of ideas for Google Summer of Code 2009. This list is not definite, generally any big enough thing from [feature tracker](http://sourceforge.net/tracker/?group_id=23067&atid=377411) can be accepted. Our development efforts aim towards the release of phpMyAdmin 3.2.
 
 Clever spreadsheet import

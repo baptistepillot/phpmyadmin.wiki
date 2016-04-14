@@ -1,8 +1,3 @@
----
-title: 2014-08 Meeting IRC Log
-permalink: /2014-08_Meeting_IRC_Log/
----
-
     (12:06:00) Marc9: Start of team meeting
     (12:06:03) madhuracj: Hello everyone
     (12:06:11) Marc9: Item 1: GSoC 2014 report

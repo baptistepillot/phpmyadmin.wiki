@@ -1,8 +1,3 @@
----
-title: 2016-09 Meeting
-permalink: /2016-09_Meeting/
----
-
 See also [2016-09 Meeting IRC Log](/2016-09_Meeting_IRC_Log "wikilink")
 
 PMA 4.4.x EOL

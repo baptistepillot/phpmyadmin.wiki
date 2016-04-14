@@ -1,8 +1,3 @@
----
-title: FAQ 6.25
-permalink: /FAQ_6.25/
----
-
 How does BLOB streaming work in phpMyAdmin?
 -------------------------------------------
 

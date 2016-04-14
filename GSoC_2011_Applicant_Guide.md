@@ -1,8 +1,3 @@
----
-title: GSoC 2011 Applicant Guide
-permalink: /GSoC_2011_Applicant_Guide/
----
-
 If you want to participate in GSoC 2011 as a student, you should do your best to persuade us that you are the best candidate.
 
 Have time during summer

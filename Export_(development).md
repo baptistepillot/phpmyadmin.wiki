@@ -1,8 +1,3 @@
----
-title: Export (development)
-permalink: /Export_(development)/
----
-
 [E](/Category:Devel "wikilink")
 
 The major difference from the [import plugins](/Import_(development) "wikilink") is that there are several functions which each export some piece of the data. See one of the existing plugins for a working example.

@@ -1,8 +1,3 @@
----
-title: Navigation
-permalink: /Navigation/
----
-
 Navigation
 ----------
 

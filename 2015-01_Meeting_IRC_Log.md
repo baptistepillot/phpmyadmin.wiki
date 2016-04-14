@@ -1,8 +1,3 @@
----
-title: 2015-01 Meeting IRC Log
-permalink: /2015-01_Meeting_IRC_Log/
----
-
     11:02 < ibennetch> Okay, time for the meeting to begin.
     11:02 < Zixtor> Hi all
     11:03 < ibennetch> Hello Zixtor

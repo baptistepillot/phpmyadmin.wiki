@@ -1,8 +1,3 @@
----
-title: Language es
-permalink: /Language/es/
----
-
 **Este es el wiki del [phpMyAdmin](/phpMyAdmin "wikilink")**. Con este wiki el [equipo del phpMyAdmin](https://www.phpmyadmin.net/team/) espera facilitar la contribución y condivisión de los participantes y ayudar en el [proyecto phpMyAdmin](/phpMyAdmin_project "wikilink"). **Siéntete libre de editar o añadir nuevos artículos relacionados con el phpMyAdmin** (nos reservamos el derecho de emprender acciones legales contra spamers). O solamente busca respuestas a tus inquietudes. Este wiki es una fuente para que los usuarios, desarrolladores de documentos y todos tengan un espacio para mejorarlo. Para solicitar orientación utiliza el [Foro de ayuda](http://sourceforge.net/forum/forum.php?forum_id=72909); para reportar un uso inadecuado dirígete al [programa de gestión de errores](http://sourceforge.net/tracker/?group_id=23067&atid=377408).
 
 <div style="width: 44%; margin: 1%; padding: 2%; float: left; background-color: #eeeeee;">

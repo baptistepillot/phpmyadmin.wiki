@@ -1,8 +1,3 @@
----
-title: GSoC 2013 Applicant Guide
-permalink: /GSoC_2013_Applicant_Guide/
----
-
 If you want to participate in GSoC 2013 as a student, you should do your best to persuade us that you are the best candidate.
 
 Hopefully, your involvement will continue after GSoC. Refer to [GSoC 2013 After the Summer](/GSoC_2013_After_the_Summer "wikilink") to see what could happen.

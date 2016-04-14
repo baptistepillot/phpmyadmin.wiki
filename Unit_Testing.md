@@ -1,8 +1,3 @@
----
-title: Unit Testing
-permalink: /Unit_Testing/
----
-
 **This is a first draft...feel free to elaborate.**
 
 phpMyAdmin has two types of unit tests build on [PHPUnit](http://www.phpunit.de/):

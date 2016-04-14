@@ -1,8 +1,3 @@
----
-title: session.save path
-permalink: /session.save_path/
----
-
 Like many other PHP applications [phpMyAdmin](/phpMyAdmin "wikilink") tries to save user related data in a folder on the web server which should be defined in the loaded php.ini (or in httpd.conf or .htaccess if you are using the Apache web server).
 
 If you get:

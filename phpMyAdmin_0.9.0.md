@@ -1,8 +1,3 @@
----
-title: phpMyAdmin 0.9.0
-permalink: /phpMyAdmin_0.9.0/
----
-
 Last release made by [Tobias Ratschiller](/Tobias_Ratschiller "wikilink").
 
 Released September 9, 1998.

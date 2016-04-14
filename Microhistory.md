@@ -1,8 +1,3 @@
----
-title: Microhistory
-permalink: /Microhistory/
----
-
 Microhistory
 ------------
 

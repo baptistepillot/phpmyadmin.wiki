@@ -1,8 +1,3 @@
----
-title: ChangeLog
-permalink: /ChangeLog/
----
-
 When contributing code it is appreciated when a line in the ChangeLog file is included. Although the file itself if mostly self explanatory a few notes below may help to keep it consistent.
 
 The `ChangeLog` file is included in the top-level directory of every version. The most recent version is available in [the git webinterface](https://github.com/phpmyadmin/phpmyadmin/blob/master/ChangeLog); ChangeLog files are rotated yearly and entries from previous years are in the [historical archive](https://github.com/phpmyadmin/history/tree/master/ChangeLogs).

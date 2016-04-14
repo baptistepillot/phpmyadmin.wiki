@@ -1,8 +1,3 @@
----
-title: 2015-09 Meeting
-permalink: /2015-09_Meeting/
----
-
 See also the [2015-09 Meeting IRC Log](/2015-09_Meeting_IRC_Log "wikilink")
 
 Happy birthday phpMyAdmin!

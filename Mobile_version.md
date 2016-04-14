@@ -1,8 +1,3 @@
----
-title: Mobile version
-permalink: /Mobile_version/
----
-
 This page is a discussion area and brainstorming page for the mobile-ready version of phpMyAdmin.
 
 Discussion

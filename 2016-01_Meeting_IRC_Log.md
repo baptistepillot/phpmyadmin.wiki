@@ -1,8 +1,3 @@
----
-title: 2016-01 Meeting IRC Log
-permalink: /2016-01_Meeting_IRC_Log/
----
-
     07:00 < ibennetch> We appear to be waiting for a few members, but I guess we'll begin anyway.
     07:01 < Marc9> Let's wait 5 minutes
     07:01 < ibennetch> Sure thing.

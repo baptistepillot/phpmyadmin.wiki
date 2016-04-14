@@ -1,8 +1,3 @@
----
-title: 2014-02 Meeting IRC Log
-permalink: /2014-02_Meeting_IRC_Log/
----
-
     10:34 -!- You're now known as ibennetch
     10:50 -!- Irssi: #phpmyadmin: Total of 27 nicks [1 ops, 0 halfops, 0 voices, 26 normal]
     10:50 < ibennetch> In about ten minutes the monthly phpMyAdmin developer meeting will begin here.

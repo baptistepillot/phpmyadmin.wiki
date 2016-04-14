@@ -1,8 +1,3 @@
----
-title: License
-permalink: /License/
----
-
 GNU GENERAL PUBLIC LICENSE
 --------------------------
 

@@ -1,8 +1,3 @@
----
-title: Git Security
-permalink: /Git_Security/
----
-
 Warning
 -------
 

@@ -1,8 +1,3 @@
----
-title: Language srlat
-permalink: /Language/srlat/
----
-
 Dobro došli na Srpske stranice posvećene programu phpMyAdmin.
 
 Sadržaj ovih stranica uskoro bi trebalo biti dopunjen, ali prvo bih Vas obavestio o planovima:

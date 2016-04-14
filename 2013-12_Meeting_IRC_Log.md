@@ -1,8 +1,3 @@
----
-title: 2013-12 Meeting IRC Log
-permalink: /2013-12_Meeting_IRC_Log/
----
-
 `ruleant: meeting in 1 minute, see preparation : `[`http://wiki.phpmyadmin.net/pma/2013-12_Meeting`](http://wiki.phpmyadmin.net/pma/2013-12_Meeting)
 `nijel: hi all, everybody ready? :-)`
 `Marc9: I am`

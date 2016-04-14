@@ -1,8 +1,3 @@
----
-title: Conservancy Todo
-permalink: /Conservancy_Todo/
----
-
 This pages contains a set of todo's to join the [Software Freedom Conservancy](http://sfconservancy.org/).
 
 Schedule a meeting with Conservancy

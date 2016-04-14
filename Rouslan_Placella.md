@@ -1,8 +1,3 @@
----
-title: Rouslan Placella
-permalink: /Rouslan_Placella/
----
-
 I am Rouslan Placella, a phpMyAdmin developer since 2011 :)
 
 Contact

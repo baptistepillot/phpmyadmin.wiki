@@ -1,8 +1,3 @@
----
-title: GSoC 2013 Projects
-permalink: /GSoC_2013_Projects/
----
-
 This page lists all Google Summer of Code 2013 projects at phpMyAdmin. You can follow the progress on aggregated feed at <http://planet.phpmyadmin.net/>.
 
 AJAX error reporting

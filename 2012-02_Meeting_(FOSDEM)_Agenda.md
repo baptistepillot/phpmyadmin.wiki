@@ -1,8 +1,3 @@
----
-title: 2012-02 Meeting (FOSDEM) Agenda
-permalink: /2012-02_Meeting_(FOSDEM)_Agenda/
----
-
 Topics to discuss on developer meeting at FOSDEM 2012. Attending developers are welcome to add topics.
 
 Umbrella organization

@@ -1,8 +1,3 @@
----
-title: 2015-01 Meeting (FOSDEM)
-permalink: /2015-01_Meeting_(FOSDEM)/
----
-
 Roadmap to 4.4
 --------------
 

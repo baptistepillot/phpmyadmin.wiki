@@ -1,8 +1,3 @@
----
-title: 2014-03 Meeting
-permalink: /2014-03_Meeting/
----
-
 See also [2014-03 Meeting IRC Log](/2014-03_Meeting_IRC_Log "wikilink")
 
 Separate logic and template

@@ -1,8 +1,3 @@
----
-title: 2014-06 Meeting
-permalink: /2014-06_Meeting/
----
-
 See also the [2014-06 Meeting IRC Log](/2014-06_Meeting_IRC_Log "wikilink").
 
 Revising the README file

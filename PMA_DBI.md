@@ -1,8 +1,3 @@
----
-title: PMA DBI
-permalink: /PMA_DBI/
----
-
 **PMA_DBI** is the databse interface used by [phpMyAdmin](/phpMyAdmin "wikilink"). It is written by the [phpMyAdmin project](/phpMyAdmin_project "wikilink") members and contributors.
 
 It is used for every access to the MySQL Database server.

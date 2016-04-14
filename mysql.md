@@ -1,8 +1,3 @@
----
-title: mysql
-permalink: /mysql/
----
-
 **mysql** is the classic [PHP](/PHP "wikilink") [MySQL](/MySQL "wikilink") extension. Either this or [mysqli](/mysqli "wikilink") is required to run phpMyAdmin.
 
 phpMyAdmin can be configured to use `mysqli` or `mysql` with `[[/Config#extension|$cfg['Server'][$i]['extension']]]`.

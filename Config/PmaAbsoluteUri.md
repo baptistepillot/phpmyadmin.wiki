@@ -1,8 +1,3 @@
----
-title: Config PmaAbsoluteUri
-permalink: /Config/PmaAbsoluteUri/
----
-
 Defines the URL under which phpMyAdmin is accessible from the users browser.
 
 Complete the variable below with the full URL in the style of `<schema>://<server>[:<port>][/<path>]` - like `http://example.com:8080/phpMyAdmin/`

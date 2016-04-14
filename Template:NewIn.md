@@ -1,8 +1,3 @@
----
-title: Template:NewIn
-permalink: /Template:NewIn/
----
-
 <noinclude>
 
 Usage

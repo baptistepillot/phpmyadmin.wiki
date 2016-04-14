@@ -1,8 +1,3 @@
----
-title: Upgrading
-permalink: /Upgrading/
----
-
 This page contains informations you need to upgrade an existing phpMyAdmin installation.
 
 General guidelines

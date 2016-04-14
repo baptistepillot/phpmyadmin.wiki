@@ -1,8 +1,3 @@
----
-title: JS Debugging
-permalink: /JS_Debugging/
----
-
 Setting a breakpoint (Chrome or Firefox+Firebug)
 ------------------------------------------------
 

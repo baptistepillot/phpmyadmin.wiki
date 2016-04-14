@@ -1,8 +1,3 @@
----
-title: Getting Help
-permalink: /Getting_Help/
----
-
 Getting help with phpMyAdmin
 ----------------------------
 

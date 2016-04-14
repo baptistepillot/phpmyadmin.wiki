@@ -1,8 +1,3 @@
----
-title: phpMyAdmin sailboat logo
-permalink: /phpMyAdmin_sailboat_logo/
----
-
 [thumb||phpMyAdmin logo](/image:Pma_logo.png "wikilink")
 
 Logo with sailboat as you can see it on right side was designed during June 2004 by [Michael Keck](/Michael_Keck "wikilink"). Latest changes were made during [LinuxTag](/LinuxTag "wikilink") where team presented [phpMyAdmin](/phpMyAdmin "wikilink") and visitors had there unique chance to see different logo each day :-).

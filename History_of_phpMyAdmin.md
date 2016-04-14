@@ -1,8 +1,3 @@
----
-title: History of phpMyAdmin
-permalink: /History_of_phpMyAdmin/
----
-
 History
 -------
 

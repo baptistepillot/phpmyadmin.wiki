@@ -1,8 +1,3 @@
----
-title: FAQ 1.20
-permalink: /FAQ_1.20/
----
-
 I receive the error "cannot load [MySQL extension](/mysql "wikilink"), please check PHP Configuration".
 -------------------------------------------------------------------------------------------------------
 

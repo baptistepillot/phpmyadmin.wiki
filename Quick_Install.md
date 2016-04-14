@@ -1,8 +1,3 @@
----
-title: Quick Install
-permalink: /Quick_Install/
----
-
 Download
 --------
 

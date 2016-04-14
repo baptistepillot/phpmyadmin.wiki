@@ -1,8 +1,3 @@
----
-title: phpMyAdmin 3.0.0
-permalink: /phpMyAdmin_3.0.0/
----
-
 ### Requirements
 
 PHP 5.2+ (including SPL - [Standard PHP Library](http://www.php.net/~helly/php/ext/spl/), MySQL 5.0.15+ (see also [Requirements](/Requirements "wikilink"))

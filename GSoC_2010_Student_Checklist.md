@@ -1,8 +1,3 @@
----
-title: GSoC 2010 Student Checklist
-permalink: /GSoC_2010_Student_Checklist/
----
-
 If you want to participate in GSoC 2010 as a student, you should do your best to persuade us that you are the best candidate.
 
 1.  Ensure you will have enough time during summer.

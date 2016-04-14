@@ -1,8 +1,3 @@
----
-title: 2016-01 Meeting
-permalink: /2016-01_Meeting/
----
-
 See also the [2016-01 Meeting IRC Log](/2016-01_Meeting_IRC_Log "wikilink")
 
 Proposal to close issues

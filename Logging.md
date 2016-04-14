@@ -1,8 +1,3 @@
----
-title: Logging
-permalink: /Logging/
----
-
 There have been several recent requests for various degrees of logging within phpMyAdmin. While such a feature isn't currently part of phpMyAdmin, this page is a sort of central gathering and discussion point for such a feature.
 
 Everyone seems to want a different type of logging: some want a log of all queries (see the MySQL binlog), some only non-SELECT statements issued from phpMyAdmin, and some only want notification on failed login attempts.

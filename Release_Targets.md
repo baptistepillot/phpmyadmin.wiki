@@ -1,8 +1,3 @@
----
-title: Release Targets
-permalink: /Release_Targets/
----
-
 Within the phpMyAdmin workflow, several branches can be under development simultaneously.
 
 New features should target the **master** branch.

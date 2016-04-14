@@ -1,8 +1,3 @@
----
-title: 2014-01 Meeting
-permalink: /2014-01_Meeting/
----
-
 IRC meeting for January 2014; see also the [2014-01 Meeting IRC Log](/2014-01_Meeting_IRC_Log "wikilink").
 
 Team membership, commit access and so on

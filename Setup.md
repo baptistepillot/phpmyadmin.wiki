@@ -1,8 +1,3 @@
----
-title: Setup
-permalink: /Setup/
----
-
 Instead of manually editing [`config.inc.php`](/config.inc.php "wikilink"), you can use the setup script: [`http://your_server/path_to_your/phpmyadmin/setup/`](http://your_server/path_to_your/phpmyadmin/setup/) `(pma` `2.x:` [`http://your_server/path_to_your/phpmyadmin/scripts/setup.php`](http://your_server/path_to_your/phpmyadmin/scripts/setup.php)).
 
 First you must manually create a folder `config` in the phpMyAdmin directory. This is a security measure. On a Linux/Unix system you can use the following commands:

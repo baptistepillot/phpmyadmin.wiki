@@ -1,8 +1,3 @@
----
-title: 2015-10 Meeting
-permalink: /2015-10_Meeting/
----
-
 See also the [2015-10 Meeting IRC Log](/2015-10_Meeting_IRC_Log "wikilink")
 
 Schedule for 4.5.1

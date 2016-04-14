@@ -1,8 +1,3 @@
----
-title: Apache
-permalink: /Apache/
----
-
 **Apache** means the Apache [HTTP](/HTTP "wikilink") Server by the Apache Foundation.
 
 See [:wikipedia:Apache_HTTP_Server](/:wikipedia:Apache_HTTP_Server "wikilink").

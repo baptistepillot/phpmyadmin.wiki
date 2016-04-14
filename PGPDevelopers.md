@@ -1,8 +1,3 @@
----
-title: PGPDevelopers
-permalink: /PGPDevelopers/
----
-
 How to generate the fingerprint :
 
 `gpg --list-secret-keys --fingerprint`

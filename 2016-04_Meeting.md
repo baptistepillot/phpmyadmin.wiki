@@ -1,8 +1,3 @@
----
-title: 2016-04 Meeting
-permalink: /2016-04_Meeting/
----
-
 See also [2016-04_Meeting_IRC_Log](/2016-04_Meeting_IRC_Log "wikilink")
 
 Supporting Conservancy in general

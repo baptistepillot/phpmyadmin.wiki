@@ -1,8 +1,3 @@
----
-title: GSoC 2014 Student Letters
-permalink: /GSoC_2014_Student_Letters/
----
-
 Message to accepted students
 ----------------------------
 

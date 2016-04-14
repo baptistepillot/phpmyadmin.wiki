@@ -1,8 +1,3 @@
----
-title: Comparing Syncing Merging of Server Databases Tables
-permalink: /Comparing/Syncing/Merging_of_Server/Databases/Tables/
----
-
 Add the possibility to compare and merge changes between two tables.
 
 -   One or more tables

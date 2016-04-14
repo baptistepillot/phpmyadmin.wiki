@@ -1,8 +1,3 @@
----
-title: 2015-06 Meeting IRC Log
-permalink: /2015-06_Meeting_IRC_Log/
----
-
     <Marc9> Item 1: supporting 30K tables in one db
     <madhuracj> Hi everybody
     <Marc9> I would say to that: it's an edge case, we won't support this

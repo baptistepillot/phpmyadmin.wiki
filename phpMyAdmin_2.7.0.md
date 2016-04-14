@@ -1,8 +1,3 @@
----
-title: phpMyAdmin 2.7.0
-permalink: /phpMyAdmin_2.7.0/
----
-
 This release brought improved importing capabilities, simplified configuration, UI cleanup, and much more.
 
 Released December 4, 2005.

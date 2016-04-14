@@ -1,8 +1,3 @@
----
-title: Becoming Team Member
-permalink: /Becoming_Team_Member/
----
-
 We welcome new team members, but we accept only people who have proven to have enough skills to contribute.
 
 If you are interested in joining our team, start with subscribing to the [developer mailing list](https://lists.phpmyadmin.net/mailman/listinfo/developers), where all discussion about the project is going on.

@@ -1,8 +1,3 @@
----
-title: phpMyAdmin 2.6.0
-permalink: /phpMyAdmin_2.6.0/
----
-
 This release brought [character set](/character_set "wikilink") and MySQL 4.1 support.
 
 Released September 27, 2004.

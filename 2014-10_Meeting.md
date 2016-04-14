@@ -1,8 +1,3 @@
----
-title: 2014-10 Meeting
-permalink: /2014-10_Meeting/
----
-
 See also the [2014-10 Meeting IRC Log](/2014-10_Meeting_IRC_Log "wikilink").
 
 Committee membership voting

@@ -1,8 +1,3 @@
----
-title: phpMyAdmin 2.2.5
-permalink: /phpMyAdmin_2.2.5/
----
-
 Released on 23 Mar, 2002.
 
 Release notes

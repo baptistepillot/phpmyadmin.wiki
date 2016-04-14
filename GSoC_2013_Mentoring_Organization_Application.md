@@ -1,8 +1,3 @@
----
-title: GSoC 2013 Mentoring Organization Application
-permalink: /GSoC_2013_Mentoring_Organization_Application/
----
-
 *This is a draft of the application that the phpMyAdmin project will send to Google to apply as a mentoring organization. Students should most likely look at the [applicant guide](/GSoC_2013_Applicant_Guide "wikilink").*
 
 Organization description

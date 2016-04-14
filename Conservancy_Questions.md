@@ -1,8 +1,3 @@
----
-title: Conservancy Questions
-permalink: /Conservancy_Questions/
----
-
 This pages contains a set of open questions for the [Software Freedom Conservancy](http://sfconservancy.org/).
 
 Technical

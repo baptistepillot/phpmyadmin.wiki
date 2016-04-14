@@ -1,8 +1,3 @@
----
-title: GSoC 2009 Student Checklist
-permalink: /GSoC_2009_Student_Checklist/
----
-
 If you want to participate in GSoC 2009 as a student, you should do your best to persuade us that you are the best candidate.
 
 -   Show us some PHP code you've written in the past.

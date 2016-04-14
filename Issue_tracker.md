@@ -1,8 +1,3 @@
----
-title: Issue tracker
-permalink: /Issue_tracker/
----
-
 How to work with issue tracker?
 
 Issue states

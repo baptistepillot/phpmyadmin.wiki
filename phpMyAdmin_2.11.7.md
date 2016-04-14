@@ -1,8 +1,3 @@
----
-title: phpMyAdmin 2.11.7
-permalink: /phpMyAdmin_2.11.7/
----
-
 Note: phpMyAdmin 2.11.7.1 doesn't let you change the language. Fix: Add
 
 `'lang', `

@@ -1,8 +1,3 @@
----
-title: Short links
-permalink: /Short_links/
----
-
 On donated domain phpma.org there are some aliases to provide short links, which you can use on IRC or emails:
 
 -   <http://git.phpma.org/> or <http://g.phpma.org/> - Git repositories

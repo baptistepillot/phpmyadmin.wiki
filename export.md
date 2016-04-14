@@ -1,8 +1,3 @@
----
-title: export
-permalink: /export/
----
-
 [phpMyAdmin](/phpMyAdmin "wikilink") can export into text files (even compressed) on your local disk (or a special the webserver "[SaveDir](/Config#SaveDir "wikilink")" folder) in various commonly used formats:
 
 Export Data Formats

@@ -1,8 +1,3 @@
----
-title: 2014-10 Meeting IRC Log
-permalink: /2014-10_Meeting_IRC_Log/
----
-
     (12:03:20) Marc9: Start of 2014-10 meeting
     (12:03:33) Marc9: Item 1: Committee membership voting
     (12:03:35) madhuracj: Thanks smita and dstorm

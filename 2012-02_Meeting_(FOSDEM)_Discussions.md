@@ -1,8 +1,3 @@
----
-title: 2012-02 Meeting (FOSDEM) Discussions
-permalink: /2012-02_Meeting_(FOSDEM)_Discussions/
----
-
 A summarized report of our team meeting at FOSDEM 2012, additions are welcome.
 
 See [FOSDEM 2012 Discussions](/FOSDEM_2012_Discussions "wikilink") for preparation and more info.

@@ -1,8 +1,3 @@
----
-title: Change tracking
-permalink: /Change_tracking/
----
-
 The change tracking feature is a way to version control MySQL table structure and data.
 
 Since release [3.3.x](/phpMyAdmin_3.3 "wikilink") a tracking mechanism is available. It helps you to track every SQL command which is executed by phpMyAdmin. The mechanism supports logging of data manipulation and data definition statements. After enabling it you can create versions of tables.

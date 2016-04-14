@@ -1,8 +1,3 @@
----
-title: GSoC 2014 Projects
-permalink: /GSoC_2014_Projects/
----
-
 This page lists all Google Summer of Code 2014 projects at phpMyAdmin. You can follow the progress on aggregated feed at <http://planet.phpmyadmin.net/>.
 
 Interface Improvements - Ashutosh

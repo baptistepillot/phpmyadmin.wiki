@@ -1,8 +1,3 @@
----
-title: Atul Pratap Singh
-permalink: /Atul_Pratap_Singh/
----
-
 Hello, I joined phpmyadmin team in 2012. In my free time, I love fixing bugs and implementing features. Also, I am interested in handling javascript and UI related issues. I also took part in GSoC 2012 as a student for phpMyAdmin.
 
 I live in New Delhi, India.

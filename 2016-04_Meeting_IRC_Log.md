@@ -1,8 +1,3 @@
----
-title: 2016-04 Meeting IRC Log
-permalink: /2016-04_Meeting_IRC_Log/
----
-
     07:54 < ibennetch> Hello!
     07:55 < ibennetch> The weekly phpMyAdmin developer meeting will begin in five minutes.
     07:56 < ibennetch> Meeting agenda: https://wiki.phpmyadmin.net/pma/2016-04_Meeting

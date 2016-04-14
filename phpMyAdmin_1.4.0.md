@@ -1,8 +1,3 @@
----
-title: phpMyAdmin 1.4.0
-permalink: /phpMyAdmin_1.4.0/
----
-
 Released January 16, 1999.
 
 Release notes

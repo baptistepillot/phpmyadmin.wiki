@@ -1,8 +1,3 @@
----
-title: GSoC Mentor Summit Topics
-permalink: /GSoC_Mentor_Summit_Topics/
----
-
 Possible topics to discuss on the GSoC Mentor Summit:
 
 GSoC overlaps with academic year

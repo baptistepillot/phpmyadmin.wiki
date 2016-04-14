@@ -1,8 +1,3 @@
----
-title: Theme Contest
-permalink: /Theme_Contest/
----
-
 We decided that it is the right time to change the default theme for phpMyAdmin. There are already [various themes](http://www.phpmyadmin.net/home_page/themes.php), but none of them currently work with phpMyAdmin 3.4 and we would like to give the opportunity to new contributors as well.
 
 Therefore we announce a contest for a new default theme for phpMyAdmin 3.4.

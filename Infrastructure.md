@@ -1,8 +1,3 @@
----
-title: Infrastructure
-permalink: /Infrastructure/
----
-
 This page documents which infrastructure does phpMyAdmin project use and responsible persons.
 
 Sourceforge.net

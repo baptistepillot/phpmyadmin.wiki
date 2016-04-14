@@ -1,8 +1,3 @@
----
-title: GSoC 2011 Student Guide
-permalink: /GSoC_2011_Student_Guide/
----
-
 What to do if you have been accepted as a student for Google Summer of Code 2011?
 
 If you are looking for information about applying to GSoC, please look at [GSoC 2011 Applicant Guide](/GSoC_2011_Applicant_Guide "wikilink").

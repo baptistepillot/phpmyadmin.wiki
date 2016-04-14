@@ -1,8 +1,3 @@
----
-title: GSoC 2014 Student Guide
-permalink: /GSoC_2014_Student_Guide/
----
-
 What to do if you have been accepted as a student for Google Summer of Code 2014?
 
 If you are looking for information about applying to GSoC, please look at [GSoC 2014 Applicant Guide](/GSoC_2014_Applicant_Guide "wikilink").

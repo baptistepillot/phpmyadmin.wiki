@@ -1,8 +1,3 @@
----
-title: Drizzle for developers
-permalink: /Drizzle_for_developers/
----
-
 About Drizzle
 -------------
 

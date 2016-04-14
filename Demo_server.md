@@ -1,8 +1,3 @@
----
-title: Demo server
-permalink: /Demo_server/
----
-
 You can test any action on current [phpMyAdmin](/phpMyAdmin "wikilink") versions on our demo servers.
 
 You have full control over MySQL. Log in as **`root`** without a password (all released themes are available). You can [support this server by donating](/PmaWiki:Site_support#Wiki_and_demo_server_donations "wikilink"). You can play with [MySQL example databases](http://dev.mysql.com/doc/#sampledb) on this server.

@@ -1,8 +1,3 @@
----
-title: Template:Outdated
-permalink: /Template:Outdated/
----
-
 <noinclude>
 
 Usage

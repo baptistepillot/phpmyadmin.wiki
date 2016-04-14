@@ -1,8 +1,3 @@
----
-title: 2014-08 Meeting
-permalink: /2014-08_Meeting/
----
-
 See also the [2014-08 Meeting IRC Log](/2014-08_Meeting_IRC_Log "wikilink").
 
 GSoC 2014 report

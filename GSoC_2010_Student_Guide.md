@@ -1,8 +1,3 @@
----
-title: GSoC 2010 Student Guide
-permalink: /GSoC_2010_Student_Guide/
----
-
 What to do if you have been accepted as a student for Google Summer of Code 2010?
 
 Communicate

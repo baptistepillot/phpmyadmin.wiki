@@ -1,8 +1,3 @@
----
-title: GSoC 2012 Projects
-permalink: /GSoC_2012_Projects/
----
-
 This page lists all Google Summer of Code 2012 projects at phpMyAdmin. You can follow the progress on aggregated feed at <http://planet.phpmyadmin.net/>.
 
 Removal of frames and integration of a new navigation system into phpMyAdmin

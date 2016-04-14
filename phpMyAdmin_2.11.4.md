@@ -1,8 +1,3 @@
----
-title: phpMyAdmin 2.11.4
-permalink: /phpMyAdmin_2.11.4/
----
-
 Fixes for 2.11.4:
 
 -   bug \#1843428 \[GUI\] Space issue with DROP/DELETE/ALTER TABLE

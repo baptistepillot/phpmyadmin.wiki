@@ -1,8 +1,3 @@
----
-title: Git
-permalink: /Git/
----
-
 This is just a short guide to Git usage; at the bottom of the page you can find links to more documentation.
 
 Before starting

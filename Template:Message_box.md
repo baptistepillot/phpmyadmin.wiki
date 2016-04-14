@@ -1,8 +1,3 @@
----
-title: Template:Message box
-permalink: /Template:Message_box/
----
-
 <includeonly>
 
 <center>

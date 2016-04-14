@@ -1,8 +1,3 @@
----
-title: 2014-04 Meeting
-permalink: /2014-04_Meeting/
----
-
 LinuxTag is getting closer so we should plan some things for that.
 
 See also the [2014-04 Meeting IRC Log](/2014-04_Meeting_IRC_Log "wikilink").

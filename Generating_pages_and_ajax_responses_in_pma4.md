@@ -1,8 +1,3 @@
----
-title: Generating pages and ajax responses in pma4
-permalink: /Generating_pages_and_ajax_responses_in_pma4/
----
-
 phpMyAdmin 4.0 comes with a new framework for generating both pages and ajax responses.
 
 The basics

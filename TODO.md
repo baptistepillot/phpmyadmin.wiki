@@ -1,8 +1,3 @@
----
-title: TODO
-permalink: /TODO/
----
-
 List of things which should be updated on this wiki:
 
 -   Template NewIn needs better formatting, it looks currently bad in pages like [Open Document](/Open_Document "wikilink").

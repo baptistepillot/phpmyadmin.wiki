@@ -1,8 +1,3 @@
----
-title: Debian
-permalink: /Debian/
----
-
 Packaging
 ---------
 

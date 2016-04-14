@@ -1,8 +1,3 @@
----
-title: phpMyAdmin 3.1.2
-permalink: /phpMyAdmin_3.1.2/
----
-
 ### Fixes for 3.1.2
 
 -   bug \#1253252 \[display\] Can't NULL a column with relation defined

@@ -1,8 +1,3 @@
----
-title: FAQ 6.15
-permalink: /FAQ_6.15/
----
-
 I want to add a BLOB field and put an index on it, but MySQL says "BLOB column '...' used in key specification without a key length".
 -------------------------------------------------------------------------------------------------------------------------------------
 

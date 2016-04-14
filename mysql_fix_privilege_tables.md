@@ -1,8 +1,3 @@
----
-title: mysql fix privilege tables
-permalink: /mysql_fix_privilege_tables/
----
-
 **mysql_upgrade** and **mysql_fix_privilege_tables** are two names for a script provided by MySQL AB within the MySQL installation. It is used to updated the privilege tables (tables inside the \`mysql\` database). Older MySQL versions used the name *mysql_fix_privilege_tables* and newer installations use *mysql_upgrade*; you should use the appropriate version that came with your new MySQL upgrade.
 
 It should be executed with every update of MySQL server.

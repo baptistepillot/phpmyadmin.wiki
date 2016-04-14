@@ -1,8 +1,3 @@
----
-title: 2013-08 Meeting (DebConf13)
-permalink: /2013-08_Meeting_(DebConf13)/
----
-
 Topics to discuss on developer meeting at Debconf 2013. Attending developers are welcome to add topics.
 
 Umbrella organization

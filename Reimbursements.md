@@ -1,8 +1,3 @@
----
-title: Reimbursements
-permalink: /Reimbursements/
----
-
 If you seek to be reimbursed for Conservancy Project expenses, please send the following, in a self contained email (with attachments as necessary), to your Project Leadership Committee address (phpMyAdmin@sfconservancy.org) for Project approval:
 
 Description

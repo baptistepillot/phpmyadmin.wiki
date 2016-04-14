@@ -1,8 +1,3 @@
----
-title: phpMyAdmin 2.6.1
-permalink: /phpMyAdmin_2.6.1/
----
-
 Released January 23rd, 2005.
 
 Release notes

@@ -1,8 +1,3 @@
----
-title: Welcome to phpMyAdmin Wiki
-permalink: /Welcome_to_phpMyAdmin_Wiki/
----
-
 **This is the [phpMyAdmin](/phpMyAdmin "wikilink") wiki**. With this wiki the [phpMyAdmin team](https://www.phpmyadmin.net/team/) hopes to make it easier to let contributors add their knowledge and help to the [phpMyAdmin project](/phpMyAdmin_project "wikilink"). **Feel free to edit or add new articles related to phpMyAdmin** (we reserve the right to take legal actions against spammers). Or just search for answers to your questions. This wiki is a source of documentation for users and developers alike; everybody is welcome to improve it. To ask for help please see the options available at the [support landing page](https://www.phpmyadmin.net/support/), to report a bug (or feature request) with phpMyAdmin use the [issue tracker](https://github.com/phpmyadmin/phpmyadmin/issues) (after looking there for already known or fixed issues).
 
 <div style="width: 44%; margin: 1%; padding: 2%; float: left; background-color: #eeeeee;">

@@ -1,8 +1,3 @@
----
-title: phpMyAdmin 2.8.0
-permalink: /phpMyAdmin_2.8.0/
----
-
 Released March 6, 2006.
 
 Release notes

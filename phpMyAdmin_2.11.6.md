@@ -1,8 +1,3 @@
----
-title: phpMyAdmin 2.11.6
-permalink: /phpMyAdmin_2.11.6/
----
-
 Fixes for 2.11.6.x:
 
 -   bug \#1903724 \[interface\] Displaying of very large queries in error message

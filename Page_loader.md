@@ -1,8 +1,3 @@
----
-title: Page loader
-permalink: /Page_loader/
----
-
 Generic ajax page loader
 ------------------------
 

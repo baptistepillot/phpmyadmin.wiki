@@ -1,8 +1,3 @@
----
-title: Garbled data
-permalink: /Garbled_data/
----
-
 If phpMyAdmin displays your data coming from your application showing "funny" characters, e.g., "Ã¤" instead of "ä" you suffer from a bad MySQL and/or application communication setup in the first place. (see <http://dev.mysql.com/doc/refman/5.0/en/charset-connection.html> look for "client_connection" and/or "set names"), even if your application displays the chars correct - this is not a phpMyAdmin problem, believe us, it is your application setup.
 
 Problem 1: double encoding

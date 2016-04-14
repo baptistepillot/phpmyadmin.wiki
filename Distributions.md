@@ -1,8 +1,3 @@
----
-title: Distributions
-permalink: /Distributions/
----
-
 Software packages including phpMyAdmin
 --------------------------------------
 

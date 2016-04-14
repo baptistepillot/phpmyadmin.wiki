@@ -1,8 +1,3 @@
----
-title: Microsoft Internet Explorer
-permalink: /Microsoft_Internet_Explorer/
----
-
 **Microsoft Internet Explorer** is the Internet browser from Microsoft Corporation. See [:wikipedia:Internet Explorer](/:wikipedia:Internet_Explorer "wikilink").
 
 Related articles

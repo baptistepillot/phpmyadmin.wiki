@@ -1,8 +1,3 @@
----
-title: third party programs
-permalink: /third_party_programs/
----
-
 None of these projects is officially endorsed by the phpMyAdmin project, but you may find them useful. If you require technical support with one of them, see their web page since the phpMyAdmin project can not support them.
 
 Installation

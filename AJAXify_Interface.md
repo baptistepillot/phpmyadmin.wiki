@@ -1,8 +1,3 @@
----
-title: AJAXify Interface
-permalink: /AJAXify_Interface/
----
-
 A list of tasks and discussion for enhancing phpMyAdmin with AJAX. Partially implemented with the Google Summer of Code 2010 project **AJAXify the phpMyAdmin Interface**.
 
 JavaScript Functions that can be refactored with jQuery code

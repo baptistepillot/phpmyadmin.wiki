@@ -1,8 +1,3 @@
----
-title: 2013-11 Meeting IRC Log
-permalink: /2013-11_Meeting_IRC_Log/
----
-
 `ruleant:  16:00 UTC, everybody here?`
 `roccivic:  Evening, gentleman`
 `nijel:  Hi everybody`

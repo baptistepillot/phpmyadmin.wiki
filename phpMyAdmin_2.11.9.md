@@ -1,8 +1,3 @@
----
-title: phpMyAdmin 2.11.9
-permalink: /phpMyAdmin_2.11.9/
----
-
 Requirements for 2.11.x:
 ------------------------
 

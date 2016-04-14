@@ -1,8 +1,3 @@
----
-title: 2015-11 Meeting
-permalink: /2015-11_Meeting/
----
-
 See also the [2015-11 Meeting IRC Log](/2015-11_Meeting_IRC_Log "wikilink")
 
 Dividing the work between developers

@@ -1,8 +1,3 @@
----
-title: Gettext for translators
-permalink: /Gettext_for_translators/
----
-
 Editing translations
 --------------------
 

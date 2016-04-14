@@ -1,8 +1,3 @@
----
-title: mcrypt
-permalink: /mcrypt/
----
-
 if you get the error message:
 
 "Cannot load mcrypt extension. Please check your PHP configuration"

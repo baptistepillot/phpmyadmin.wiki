@@ -1,8 +1,3 @@
----
-title: CodeSniffer
-permalink: /CodeSniffer/
----
-
 This is just a short guide to the PHP_CodeSniffer usage. At the bottom of the page you can find links to more documentation.
 
 Introduction

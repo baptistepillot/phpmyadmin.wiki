@@ -1,8 +1,3 @@
----
-title: Releasing themes
-permalink: /Releasing_themes/
----
-
 This page describes the steps needed for releasing themes.
 
 Accepting themes

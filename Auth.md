@@ -1,8 +1,3 @@
----
-title: Auth
-permalink: /Auth/
----
-
 Basics
 ------
 

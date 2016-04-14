@@ -1,8 +1,3 @@
----
-title: Proposed tutorials
-permalink: /Proposed_tutorials/
----
-
 Put here descriptions and suggestions of video tutorials we should do.
 
 User management

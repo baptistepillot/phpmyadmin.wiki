@@ -1,8 +1,3 @@
----
-title: 2015-03 Meeting IRC Log
-permalink: /2015-03_Meeting_IRC_Log/
----
-
     Marc9:  Hi nijel
     nijel:  Hi Marc9
     Marc9:  Who wants to run the thing?

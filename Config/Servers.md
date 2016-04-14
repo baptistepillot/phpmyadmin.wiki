@@ -1,8 +1,3 @@
----
-title: Config Servers
-permalink: /Config/Servers/
----
-
 The $cfg\['Servers'\] array starts with $cfg\['Servers'\]\[1\]. Do not use $cfg\['Servers'\]\[0\]. If you want more than one server, just copy following section (including $i incrementation) serveral times. There is no need to define full server array, just define values you need to change.
 
 ### host

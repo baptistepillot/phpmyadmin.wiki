@@ -1,8 +1,3 @@
----
-title: UI plugins
-permalink: /UI_plugins/
----
-
 Why UI plugins? Users want various additional actions like WYSIWIG editor, graphical table editor,...
 
 Needed interface

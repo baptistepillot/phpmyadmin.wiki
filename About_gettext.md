@@ -1,8 +1,3 @@
----
-title: About gettext
-permalink: /About_gettext/
----
-
 About Gettext
 -------------
 

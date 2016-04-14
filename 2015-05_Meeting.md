@@ -1,8 +1,3 @@
----
-title: 2015-05 Meeting
-permalink: /2015-05_Meeting/
----
-
 See also the [2015-05 Meeting IRC Log](/2015-05_Meeting_IRC_Log "wikilink")
 
 RFE Improve caching

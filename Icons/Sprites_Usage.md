@@ -1,8 +1,3 @@
----
-title: Icons Sprites Usage
-permalink: /Icons/Sprites_Usage/
----
-
 Icons/Sprites usage
 -------------------
 

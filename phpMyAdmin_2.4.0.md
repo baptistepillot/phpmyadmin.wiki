@@ -1,8 +1,3 @@
----
-title: phpMyAdmin 2.4.0
-permalink: /phpMyAdmin_2.4.0/
----
-
 Released February 23, 2003.
 
 Release notes

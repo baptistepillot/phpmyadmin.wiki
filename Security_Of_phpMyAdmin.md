@@ -1,8 +1,3 @@
----
-title: Security Of phpMyAdmin
-permalink: /Security_Of_phpMyAdmin/
----
-
 A web application like phpMyAdmin can be vulnerable to a number of attacks. Even though the team does it's best to code securely things happen...we're human.
 
 On this page we try to differentiate between the different threats. And explain how phpMyAdmin sees these.

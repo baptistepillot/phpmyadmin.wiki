@@ -1,8 +1,3 @@
----
-title: Continuous Integration
-permalink: /Continuous_Integration/
----
-
 ci.phpmyadmin
 -------------
 

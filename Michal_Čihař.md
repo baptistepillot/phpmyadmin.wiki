@@ -1,8 +1,3 @@
----
-title: Michal Čihař
-permalink: /Michal_Čihař/
----
-
 Michal Čihař was born and still lives in [Prague](http://www.praha.eu/), [Czech Republic](http://www.czech.cz/). He is contributing to various pieces of free software. He manages [Gammu and Wammu](http://wammu.eu/) related projects, is one of leaders of the [phpMyAdmin](http://www.phpmyadmin.net/) project and wrote [Weblate](http://weblate.org/) for online translation. He is also a [Debian](http://www.debian.org) developer and maintains dozen of packages for Debian distribution.
 
 For living he currently works for [SUSE LINUX, s.r.o.](http://www.suse.cz) where he mostly works on [enterprise products](https://www.suse.com/products/server/).

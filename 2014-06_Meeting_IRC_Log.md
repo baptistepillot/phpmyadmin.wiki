@@ -1,8 +1,3 @@
----
-title: 2014-06 Meeting IRC Log
-permalink: /2014-06_Meeting_IRC_Log/
----
-
     12:00 < ibennetch> Greetings everyone,
     12:00 < dstorm> good morning / afternoon / evening everyone. I don't know in which time zones you all are. :-)
     12:00 < ibennetch> Let us dive right in with the first point about README.

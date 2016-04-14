@@ -1,8 +1,3 @@
----
-title: TestingEnvironment
-permalink: /TestingEnvironment/
----
-
 This page will contain info on setting up a test environment.
 
 ### Prerequisites.

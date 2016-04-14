@@ -1,8 +1,3 @@
----
-title: phpMyAdmin 2.8.2.4
-permalink: /phpMyAdmin_2.8.2.4/
----
-
 Changes since [phpMyAdmin 2.8.2.2](/phpMyAdmin_2.8.2.2 "wikilink"):
 
 -   cookie login on IIS with IE6

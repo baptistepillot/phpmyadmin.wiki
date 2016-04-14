@@ -1,8 +1,3 @@
----
-title: phpMyAdmin 2.11.8
-permalink: /phpMyAdmin_2.11.8/
----
-
 2.11.8.1
 
 -   bug \#2027102, small fix for a notice about "lang"

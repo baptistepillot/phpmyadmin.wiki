@@ -1,8 +1,3 @@
----
-title: User Guide
-permalink: /User_Guide/
----
-
 Here users can post their own tutorials and information about using phpMyAdmin's features.
 
 Printed Book

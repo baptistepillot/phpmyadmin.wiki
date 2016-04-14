@@ -1,8 +1,3 @@
----
-title: primary key
-permalink: /primary_key/
----
-
 A **primary key** is an [index](/index "wikilink") over one or more fields in a table with unique values for each single row in this table.
 
 Every table should have a **primary key** for easier accessing/identifying data in this table.

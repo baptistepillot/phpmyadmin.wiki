@@ -1,8 +1,3 @@
----
-title: 2014-05 Meeting (LinuxTag)
-permalink: /2014-05_Meeting_(LinuxTag)/
----
-
 Team meeting at LinuxTag 2014. We'll meet just after the conference in the hotel restaurant.
 
 Project funds

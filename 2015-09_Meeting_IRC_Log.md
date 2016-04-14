@@ -1,8 +1,3 @@
----
-title: 2015-09 Meeting IRC Log
-permalink: /2015-09_Meeting_IRC_Log/
----
-
     07:59 < ibennetch> The monthly developer meeting will begin in about a minute; the meeting will be logged and posted to the wiki.
     07:59 < ibennetch> I can run the meeting if you'd like.
     08:00 -!- madhuracj [~kvirc@39.147.240.220.dynamic.dsl.comindico.com.au] has joined #phpmyadmin

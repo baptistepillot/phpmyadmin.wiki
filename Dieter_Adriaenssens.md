@@ -1,8 +1,3 @@
----
-title: Dieter Adriaenssens
-permalink: /Dieter_Adriaenssens/
----
-
 My name is Dieter Adriaenssens. I live in Ghent, Belgium, where I work as a sysadmin at the local university.
 
 In 2004, I took my first steps with PHP and MySQL when I was webmaster of my students' organisation. Back then, I started working on a small object oriented [framework](http://sourceforge.net/projects/formaid/), written in PHP, that made my life easier when creating webforms.

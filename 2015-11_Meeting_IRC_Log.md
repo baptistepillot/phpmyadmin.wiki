@@ -1,8 +1,3 @@
----
-title: 2015-11 Meeting IRC Log
-permalink: /2015-11_Meeting_IRC_Log/
----
-
     <Marc9> Start of meeting
     <Marc9> 1. Dividing the work
     <Marc9> Is there something to discuss here

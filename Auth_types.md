@@ -1,8 +1,3 @@
----
-title: Auth types
-permalink: /Auth_types/
----
-
 Overview
 --------
 

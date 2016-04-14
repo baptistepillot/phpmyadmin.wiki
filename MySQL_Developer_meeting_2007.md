@@ -1,8 +1,3 @@
----
-title: MySQL Developer meeting 2007
-permalink: /MySQL_Developer_meeting_2007/
----
-
 MySQL has held a developer meeting
 
 I arrived Thursday and Goerg introduced me to Ulf Wendel (MySQL Connector Project Manager), Colin Charles (MySQL Community Relations Manager) and Lukas Smith (php.net).

@@ -1,8 +1,3 @@
----
-title: phpMyAdmin 2.2.0
-permalink: /phpMyAdmin_2.2.0/
----
-
 First release backed by core of current team and after adoption by [Tobias Ratschiller](/Tobias_Ratschiller "wikilink").
 
 Released August 31, 2001.

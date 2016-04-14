@@ -1,8 +1,3 @@
----
-title: themes
-permalink: /themes/
----
-
 [phpMyAdmin](/phpMyAdmin "wikilink") look can be customised using themes, see [FAQ 2.7](/FAQ_2.7 "wikilink") how to use them.
 
 Here is a little tutorial how to set up themes per server. I'm not sure if this is the right way to go but works for me. As an Example take an phpMyAdmin Installation that has three server configured in config.inc.php

@@ -1,8 +1,3 @@
----
-title: phpMyAdmin 2.9.0-beta1
-permalink: /phpMyAdmin_2.9.0-beta1/
----
-
 Released August 24, 2006.
 
 Release notes

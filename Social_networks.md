@@ -1,8 +1,3 @@
----
-title: Social networks
-permalink: /Social_networks/
----
-
 Our presence on social networks. If team member wants to get access to given social network, please get in touch with one of listed admins.
 
 Google+

@@ -1,8 +1,3 @@
----
-title: 2014-01 Meeting IRC Log
-permalink: /2014-01_Meeting_IRC_Log/
----
-
     (11:00:48) Marc9: Meeting starts, welcome to everyone
     (11:01:02) Marc9: Item 1, team membership
     (11:01:50) Marc9: I am in favor of Michal's proposal; at first I was not sure about commit access,

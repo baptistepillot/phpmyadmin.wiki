@@ -1,8 +1,3 @@
----
-title: Jenkins Setup
-permalink: /Jenkins_Setup/
----
-
 Install Jenkins
 ---------------
 

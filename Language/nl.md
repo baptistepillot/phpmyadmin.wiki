@@ -1,8 +1,3 @@
----
-title: Language nl
-permalink: /Language/nl/
----
-
 Dutch language / Nederlands
 ---------------------------
 

@@ -1,8 +1,3 @@
----
-title: errno: 13
-permalink: /errno:_13/
----
-
 errno: 13
 ---------
 

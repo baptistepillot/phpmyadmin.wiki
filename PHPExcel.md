@@ -1,8 +1,3 @@
----
-title: PHPExcel
-permalink: /PHPExcel/
----
-
 -   **path :** libraries/PHPExcel/
 -   [website](http://phpexcel.codeplex.com/)
 

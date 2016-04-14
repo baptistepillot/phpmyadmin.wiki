@@ -1,8 +1,3 @@
----
-title: 2015-07 Meeting
-permalink: /2015-07_Meeting/
----
-
 See also the [2015-07 Meeting IRC Log](/2015-07_Meeting_IRC_Log "wikilink")
 
 RFE Human readable/writable URLs

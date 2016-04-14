@@ -1,8 +1,3 @@
----
-title: control user
-permalink: /control_user/
----
-
 The controluser is a special MySQL user configured with limited permissions and needed by [phpMyAdmin](/phpMyAdmin "wikilink") in these situations:
 
 -   to use any of the [phpMyAdmin configuration storage](/pmadb "wikilink") features (such as bookmarking queries, change tracking, and more),

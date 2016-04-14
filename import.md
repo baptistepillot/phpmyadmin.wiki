@@ -1,8 +1,3 @@
----
-title: import
-permalink: /import/
----
-
 To import data, go to the "Import" tab in phpMyAdmin. To import data into a specific database or table, open the database or table before going to the "Import" tab.
 
 Import formats

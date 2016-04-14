@@ -1,8 +1,3 @@
----
-title: Multiserver
-permalink: /Multiserver/
----
-
 Here an example [`config.inc.php`](/config.inc.php "wikilink") for use with multiple servers:
 
 `<?php `

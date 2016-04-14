@@ -1,8 +1,3 @@
----
-title: phpMyAdmin 2.11.8-rc1
-permalink: /phpMyAdmin_2.11.8-rc1/
----
-
 Fixes for 2.11.8.x:
 
 -   patch \#1987593 \[interface\] Table list pagination in navi

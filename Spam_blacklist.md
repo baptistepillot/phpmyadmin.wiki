@@ -1,8 +1,3 @@
----
-title: Spam blacklist
-permalink: /Spam_blacklist/
----
-
 `#` ` `
 
 

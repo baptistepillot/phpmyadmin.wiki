@@ -1,8 +1,3 @@
----
-title: GSoC 2012 Ideas List
-permalink: /GSoC_2012_Ideas_List/
----
-
 List of ideas for Google Summer of Code 2012. Our development efforts aim towards the release of phpMyAdmin 4.0.
 
 For details about participating to Summer of Code for the phpMyAdmin project, please refer to our [GSoC 2012 Applicant Guide](/GSoC_2012_Applicant_Guide "wikilink").

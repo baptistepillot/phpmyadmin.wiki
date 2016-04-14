@@ -1,8 +1,3 @@
----
-title: 2014-02 Meeting
-permalink: /2014-02_Meeting/
----
-
 IRC meeting for February 2014. See also the [2014-02 Meeting IRC Log](/2014-02_Meeting_IRC_Log "wikilink").
 
 Separate logic and template

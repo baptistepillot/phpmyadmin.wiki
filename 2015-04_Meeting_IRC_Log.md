@@ -1,8 +1,3 @@
----
-title: 2015-04 Meeting IRC Log
-permalink: /2015-04_Meeting_IRC_Log/
----
-
     12:00 < ibennetch> Welcome to the monthly meeting for phpMyAdmin developers. The log will soon be posted to the wiki at wiki.phpmyadmin.net
     12:00 -!- udan11 [~udan11@188.247.227.245] has quit [Remote host closed the connection]
     12:00 -!- udan11_ is now known as udan11

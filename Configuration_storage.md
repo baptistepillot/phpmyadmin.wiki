@@ -1,8 +1,3 @@
----
-title: Configuration storage
-permalink: /Configuration_storage/
----
-
 `pmadb` refers to the **phpMyAdmin configuration storage**, formerly called the Linked Tables Infrastructure. It is a database that is used internally by phpMyAdmin for additional features (such as bookmarking queries and change tracking).
 
 The setting is left empty by default, meaning it is disabled. However, all of the example files use the name `phpmyadmin` for the default name; in older versions, it was `pmadb`. Enabling this setting will give you features like [bookmarks](/bookmark "wikilink"), [comments](/comment "wikilink"), [SQL history](/SQL_history "wikilink"), [relations](/relation "wikilink"), [PDF schema](/PDF_schema "wikilink"), and [MIME transformations](/MIME_transformation "wikilink"). Comments and relation view are implemented natively in the newer versions of MySQL, so phpMyAdmin will use the MySQL features when available. The tables used can be located in your own database, or in a central database for a multi-user installation where a control user would make changes to it.

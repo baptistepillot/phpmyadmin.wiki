@@ -1,8 +1,3 @@
----
-title: blank page
-permalink: /blank_page/
----
-
 Certain web browsers will display a blank page instead of the HTTP status code (for instance, an error code 500). Try a different browser or check your web server error logs.
 
 Blank page when using new version (2.9.2)

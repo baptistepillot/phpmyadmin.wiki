@@ -1,8 +1,3 @@
----
-title: phpMyAdmin 2.11.3
-permalink: /phpMyAdmin_2.11.3/
----
-
 Fixes for 2.11.3.x:
 
 -   patch \#1818389 to remove a notice (failed to flush buffer), thanks to Bertrand

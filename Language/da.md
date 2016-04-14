@@ -1,8 +1,3 @@
----
-title: Language da
-permalink: /Language/da/
----
-
 Danish language / Dansk sprog
 -----------------------------
 

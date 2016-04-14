@@ -1,8 +1,3 @@
----
-title: Remove frames
-permalink: /Remove_frames/
----
-
 This page is a concept, a rough idea. It is a proposal of how the page loading could work without html frames, ready for discussion.
 
 Background

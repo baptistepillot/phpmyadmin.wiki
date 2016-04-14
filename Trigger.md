@@ -1,8 +1,3 @@
----
-title: Trigger
-permalink: /Trigger/
----
-
 Starting with version 5.0, MySQL supports the use of triggers. A trigger is code which is automatically executed in response to certain events. Here is an example of how to use a trigger on a table to insert data into a secondary table.
 
 Objective: When a new member record is added to the members table, add a corresponding record to the member_since table with a current timestamp.

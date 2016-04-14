@@ -1,8 +1,3 @@
----
-title: Template:MissingTranslator
-permalink: /Template:MissingTranslator/
----
-
 <noinclude>
 
 Usage

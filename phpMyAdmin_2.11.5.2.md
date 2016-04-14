@@ -1,8 +1,3 @@
----
-title: phpMyAdmin 2.11.5.2
-permalink: /phpMyAdmin_2.11.5.2/
----
-
 Fixes for 2.11.5.x:
 
 -   bug \#1862661 \[GUI\] Warn about rename deleting databases

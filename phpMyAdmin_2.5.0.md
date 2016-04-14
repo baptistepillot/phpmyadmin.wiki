@@ -1,8 +1,3 @@
----
-title: phpMyAdmin 2.5.0
-permalink: /phpMyAdmin_2.5.0/
----
-
 Released November 5, 2003.
 
 Release notes
