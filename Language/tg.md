@@ -1,1 +1,0 @@
-I could translate phpMyAdmin from English into Tajik

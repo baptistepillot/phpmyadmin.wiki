@@ -1,1 +1,0 @@
-Swedish translation maintained by [Björn T. Hallberg](/User:Bjornth "wikilink").

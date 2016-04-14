@@ -1,1 +1,0 @@
-Maintained by [Michal Čihař](/Michal_Čihař "wikilink"). Feel free to contact him for improvements.

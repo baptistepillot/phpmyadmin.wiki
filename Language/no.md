@@ -1,1 +1,0 @@
-Norwegian (Bokmål) translation maintained by [Sven-Erik](/User:Sven-erik "wikilink").
