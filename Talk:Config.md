@@ -1,18 +1,3 @@
-
-$cfg\['blowfish_secret'\]
---------------------------
-
-does anybody know why $cfg\['blowfish_secret'\] should not be longer than 46 characters? --[[windkiel|User:Jwind]] 21:26, 28 December 2006 (CET)
-
-
-I found this while experimenting with mcrypt_encrypt(). --[[Lem9|User:Lem9]] 19:49, 8 February 2007 (CET)
-
-<!-- -->
-
-
-
-yes, i can confirm (did my own experiments meanwhile ;) --[[windkiel|User:Jwind]] 02:45, 9 February 2007 (CET)
-
 wiki - documentation - config.default.php
 -----------------------------------------
 
