@@ -1,4 +1,4 @@
-[[phpMyAdmin|phpMyAdmin]] is [[Open Source|:wikipedia:Open_source_software]], so you're invited to contribute to it. Many great features have been written by other people and you too can help to make phpMyAdmin a useful tool.
+[[phpMyAdmin|phpMyAdmin]] is [Open Source](https://en.wikipedia.org/wiki/Open-source_software), so you're invited to contribute to it. Many great features have been written by other people and you too can help to make phpMyAdmin a useful tool.
 
 If you're planning to contribute source, please read the following information:
 
