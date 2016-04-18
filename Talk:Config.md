@@ -1,8 +1,3 @@
-Order
------
-
-$cfg\['Order'\] = 'SMART' is now default in pma 3.4 and is not behaving strange anymore --[[Rubo77|User:Rubo77]] 12:14, 30 September 2010 (CEST)
-
 Substantial confusion between layers of user types and authentication methods
 -----------------------------------------------------------------------------
 
