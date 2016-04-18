@@ -1,5 +1,3 @@
-<noinclude> </noinclude>
-
 ### 2010-08-20
 
 [[phpMyAdmin 3.3.5.1|phpMyAdmin_3.3]] and [[phpMyAdmin 2.11.10.1|phpMyAdmin_2.11.10]] released (security fix [PMASA-2010-5](https://www.phpmyadmin.net/security/PMASA-2016-13/)).
@@ -392,6 +390,5 @@ Added information about past releases, you can see them in [[:Category:Releases|
 
 ### 2006-08-11
 
-phpMyAdmin Wiki opened. </noinclude>
+phpMyAdmin Wiki opened.
 
-<includeonly> [[... all News|News]] __NOTOC__ </includeonly>

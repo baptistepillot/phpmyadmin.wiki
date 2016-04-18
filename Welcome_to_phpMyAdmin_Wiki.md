@@ -53,4 +53,4 @@ Help us improve phpMyAdmin!
 -   [Create a new and astonishing GUI layout](https://github.com/phpmyadmin/themes/pulls)
 
 </div>
-__NOTOC__ __NOEDITSECTION__ [[Category:phpMyAdmin wiki|Category:phpMyAdmin_wiki]]
+[[Category:phpMyAdmin wiki|Category:phpMyAdmin_wiki]]
