@@ -2,6 +2,6 @@ MySQL and [[phpMyAdmin|phpMyAdmin]] allow the optional configuration of SSL to s
 
 phpMyAdmin also allows forcing SSL for connections between the client (your web browser) and the web server. Doing so requires your webserver to be properly configured for serving https connections. Set [`$cfg['ForceSSL']` `=` `true;`](http://docs.phpmyadmin.net/en/latest/config.html#cfg_ForceSSL) to enable to this option.
 
-See also the wikipedia description what [[SSL|:wikipedia:Secure_Sockets_Layer]] is.
+See also the wikipedia description what [[SSL|https://en.wikipedia.org/wiki/Secure_Sockets_Layer]] is.
 
 [[Category:Configuration|Category:Configuration]]

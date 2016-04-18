@@ -41,7 +41,7 @@ In [[`config.inc.php`|config.inc.php]] do not fill in values for `[[/Config#user
 signon
 ------
 
-auth_type `signon` is a feature to allow phpMyAdmin to integrate with [[Single Sign-on|:wikipedia:Single_sign_on]] (SSO) systems. Administrators can configure their phpMyAdmin installations to get a MySQL username and password from an existing SSO session, allowing the user sign in once to a control panel, for example, and then switching between applications such as phpMyAdmin without the need to log in again.
+auth_type `signon` is a feature to allow phpMyAdmin to integrate with [[Single Sign-on|https://en.wikipedia.org/wiki/Single_sign_on]] (SSO) systems. Administrators can configure their phpMyAdmin installations to get a MySQL username and password from an existing SSO session, allowing the user sign in once to a control panel, for example, and then switching between applications such as phpMyAdmin without the need to log in again.
 
 If you want to provide fallback solution when user is not logged in in SSO, you can create additional [[cookie|auth_types#cookie]] authenticated server in configuration and use [[SignonURL|Config#SignonURL]] for redirecting to second server (URL will look like http://host/server/index.php?server=2).
 

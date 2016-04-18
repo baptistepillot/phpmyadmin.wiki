@@ -11,7 +11,7 @@ Technical kinds of vulnerability
 
 The most common threat is [[XSS|XSS]]
 
-General description: [[:wikipedia:Cross-site_scripting|:wikipedia:Cross-site_scripting]]
+General description: [[Cross-site_scripting|https://en.wikipedia.org/wiki/Cross-site_scripting]]
 
 When phpMyAdmin shows a piece of user data, e.g. something inside a user's database, all html special chars have to be escaped. When this escaping is missing somewhere a malicious user might fill a database with specially crafted content to trick an other user of that database into executing something. This could for example be a piece of JavaScript code that would do any number of nasty things.
 
@@ -19,7 +19,7 @@ phpMyAdmin tries to escape all userdata before it is rendered into html for the 
 
 ### SQL injection
 
-General description: [[:wikipedia:Sql_injection|:wikipedia:Sql_injection]]
+General description: [[SQL injection|https://en.wikipedia.org/wiki/Sql_injection]]
 
 As the whole purpose of phpMyAdmin is to preform sql queries, this is not our first concern. SQL injection is sensitive to us though when it concerns the mysql control connection. This controlconnection can have additional privileges which the logged in user does not poses. E.g. access the [[Configuration storage|Configuration_storage]].
 
@@ -27,7 +27,7 @@ User data that is included in (administrative) queries should always be run thro
 
 ### CSRF - Cross site request forgery
 
-General description: [[:wikipedia:Cross-site_request_forgery|:wikipedia:Cross-site_request_forgery]]
+General description: [[Cross-site request forgery|https://en.wikipedia.org/wiki/Cross-site_request_forgery]]
 
 An attacker would trick a phpMyAdmin user into clicking on a link to provoke some action in phpMyAdmin. This link could either be sent via email or some random website. If successful this the attacker would be able to perform some action with the users privileges.
 
