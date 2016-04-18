@@ -1,29 +1,4 @@
 
-$cfg\['ThemePath'\]
--------------------
-
-Here a leading slash is interpreted:
-
-a.) from Theme.class.php as filesystem root
-
-b.) in the resulting html as image path relativ to document root
-
-An absolute path for $cfg\['ThemePath'\] like **/htdocs/myThemes** lead to the following Apache log entries:
-
-`[error] [client 127.0.0.1] File does not exist: /htdocs/phpMyAdmin/htdocs `
-`127.0.0.1 "GET /htdocs/myThemes/original/img/logo_right.png ..404..`
-`127.0.0.1 "GET /phpMyAdmin//htdocs/myThemes/original/img/s_notice.png ..404..`
-
-------------------------------------------------------------------------
-
-**../myThemes** results in links like&lt;img class="icon" src="../myThemes/original/img/b_home.png" ...,
-
-which are disliked by some MS products.
-
-So only folders inside phpmyadmin should be used!
-
---[[windkiel|User:Jwind]] 03:02, 10 February 2007 (CET)
-
 $cfg\['blowfish_secret'\]
 --------------------------
 
