@@ -5,7 +5,7 @@ Chart display
 
 Since phpMyAdmin version 3.4.0, you can easily generate charts from a SQL query by clicking the "Display chart" link in the "Query results operations" area:
 
-[[<File:query_result_operations.png>|File:query_result_operations.png]]
+![query_result_operations.png](../images/query_result_operations.png)
 
 A window layer "Display chart" is shown in which you can customize the chart with the following options.
 
@@ -16,7 +16,7 @@ A window layer "Display chart" is shown in which you can customize the chart wit
 -   X-axis and Y-axis labels: Allows specifying labels for axes.
 -   Start row and number of rows: Allows generating charts only for a specified number of rows of the results set.
 
-[[<File:chart.png>|File:chart.png]]
+![chart.png](../images/chart.png)
 
 Chart implementation
 --------------------
@@ -47,7 +47,7 @@ And the result of this query is:
 
 Choosing expense as the X-axis and amount in series:
 
-[[<File:pie_chart.png>|File:pie_chart.png]]
+![pie_chart.png](../images/pie_chart.png)
 
 ### Bar and column chart
 
@@ -76,7 +76,7 @@ And the result of this query is:
 
 Choosing title as the X-axis and rental_rate and replacement_cost as series:
 
-[[<File:bar_chart.png>|File:bar_chart.png]] [[<File:column_chart.png>|File:column_chart.png]]
+![column_chart.png](../images/column_chart.png)
 
 ### Scatter chart
 
@@ -84,7 +84,7 @@ Scatter charts are useful in identifying the movement of one or more variable(s)
 
 Using the same data set from bar and column charts section and choosing replacement_cost as the X-axis and rental_rate in series:
 
-[[<File:scatter_chart.png>|File:scatter_chart.png]]
+![scatter_chart.png](../images/scatter_chart.png)
 
 ### Line, spline and timeline charts
 
@@ -109,7 +109,9 @@ And the result of this query is:
 | 2006-01-15 | 1560    | 600  |
 | 2006-01-17 | 3457    | 1565 |
 
-[[<File:line_chart.png>|File:line_chart.png]] [[<File:spline_chart.png>|File:spline_chart.png]] [[<File:timeline_chart.png>|File:timeline_chart.png]]
+![line_chart.png](../images/line_chart.png) 
+![spline_chart.png](../images/spline_chart.png) 
+![timeline_chart.png](../images/timeline_chart.png)
 
 History
 -------

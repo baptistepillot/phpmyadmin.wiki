@@ -11,7 +11,7 @@ To create a new user, click the *Add a new user* link near the bottom of the *Pr
 
 ### Editing an existing user
 
-To edit an existing user, simply click the pencil icon ([[Image:Edit_user_priv.png|Image:Edit_user_priv.png]]) to the right of that user in the *Privileges* page. You can then edit their global- and database-specific privileges, change their password, or even copy those privileges to a new user.
+To edit an existing user, simply click the pencil icon (![Edit icon](image/Edit_user_priv.png)) to the right of that user in the *Privileges* page. You can then edit their global- and database-specific privileges, change their password, or even copy those privileges to a new user.
 
 ### Deleting a user
 

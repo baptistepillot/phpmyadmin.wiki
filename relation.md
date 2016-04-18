@@ -14,7 +14,8 @@ In order to get it working, you first have to properly create the [[pmadb|pmadb]
 
 ### Relation view example
 
-[[thumb|right|File:pma-relations-relation-view-link.png]] [[thumb|right|File:pma-relations-relation-link.png]]
+![pma-relations-relation-view-link.png](../images/pma-relations-relation-view-link.png)
+![pma-relations-relation-link.png](../images/pma-relations-relation-link.png)
 
 Let's say you have categories and links and one category can contain several links. Your table structure would be something like this:
 
@@ -28,9 +29,9 @@ Open the relation view (below the table structure) page for the `link` table and
 
 If you now browse the link table, the `category_id` field will be a clickable hyperlink to the proper category record. But all you see is just the `category_id`, not the name of the category.
 
-[[thumb|right|File:pma-relations-relation-name.png]] To fix this, open the relation view of the `category` table and in the drop down at the bottom, select "name". If you now browse the link table again and hover the mouse over the `category_id` hyperlink, the value from the related category will be shown as tooltip.
+![pma-relations-relation-name.png](../images/pma-relations-relation-name.png) To fix this, open the relation view of the `category` table and in the drop down at the bottom, select "name". If you now browse the link table again and hover the mouse over the `category_id` hyperlink, the value from the related category will be shown as tooltip.
 
-[[<File:pma-relations-links.png>|File:pma-relations-links.png]]
+![pma-relations-links.png](../images/pma-relations-links.png)
 
 Designer
 --------
