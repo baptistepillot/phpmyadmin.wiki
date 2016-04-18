@@ -1,7 +1,3 @@
----
-title: Talk:bookmark
-permalink: /Talk:bookmark/
----
 
 Uppercase?
 ----------

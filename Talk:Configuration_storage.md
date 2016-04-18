@@ -1,7 +1,3 @@
----
-title: Talk:Configuration storage
-permalink: /Talk:Configuration_storage/
----
 
 someone @ 85.210.9.134 asked: /Sheesh/, why is this not there by default? Why is it not /everywhere/ by default?)
 

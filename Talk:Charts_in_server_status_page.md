@@ -1,7 +1,3 @@
----
-title: Talk:Charts in server status page
-permalink: /Talk:Charts_in_server_status_page/
----
 
 Hello Owen, do you have in mind a graph for just the current stats or also historical data? And if historical data, how would the automated collection be done? --2008-04-07 18:41 Marc Delisle
 

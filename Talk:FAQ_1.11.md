@@ -1,7 +1,3 @@
----
-title: Talk:FAQ 1.11
-permalink: /Talk:FAQ_1.11/
----
 
 query box
 ---------

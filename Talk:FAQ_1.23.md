@@ -1,7 +1,3 @@
----
-title: Talk:FAQ 1.23
-permalink: /Talk:FAQ_1.23/
----
 
 From [MySQL 5.0 Reference Manual](http://dev.mysql.com/doc/refman/5.0/en/name-case-sensitivity.html):
 

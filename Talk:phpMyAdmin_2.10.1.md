@@ -1,7 +1,3 @@
----
-title: Talk:phpMyAdmin 2.10.1
-permalink: /Talk:phpMyAdmin_2.10.1/
----
 
 maybe someone knows a better location (FAQ?) for this matter --[windkiel](/User:Jwind "wikilink") 23:22, 18 May 2007 (CEST)
 

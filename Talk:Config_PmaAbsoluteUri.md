@@ -1,7 +1,3 @@
----
-title: Talk:Config PmaAbsoluteUri
-permalink: /Talk:Config/PmaAbsoluteUri/
----
 
 Broken?
 -------

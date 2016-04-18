@@ -1,7 +1,3 @@
----
-title: Talk:Upgrading
-permalink: /Talk:Upgrading/
----
 
 Specific Steps - Windows Example
 --------------------------------

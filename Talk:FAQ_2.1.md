@@ -1,7 +1,3 @@
----
-title: Talk:FAQ 2.1
-permalink: /Talk:FAQ_2.1/
----
 
 outdated?
 ---------

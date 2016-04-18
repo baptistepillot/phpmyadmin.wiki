@@ -1,7 +1,3 @@
----
-title: Talk:Glossary
-permalink: /Talk:Glossary/
----
 
 Interwiki links
 ---------------

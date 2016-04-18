@@ -1,7 +1,3 @@
----
-title: Talk:FAQ 1.20
-permalink: /Talk:FAQ_1.20/
----
 
 ext. path in php.ini
 --------------------

@@ -1,7 +1,3 @@
----
-title: Talk:control user
-permalink: /Talk:control_user/
----
 
 what requires a controluser
 ---------------------------

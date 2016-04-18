@@ -1,7 +1,3 @@
----
-title: Talk:History of phpMyAdmin
-permalink: /Talk:History_of_phpMyAdmin/
----
 
 Idea is to make a table where You can get fast info on main features in every release and MOST IMPORTANT: crossmatrix of which PMA version runs on which platform (min/max php and MySQL versions).
 

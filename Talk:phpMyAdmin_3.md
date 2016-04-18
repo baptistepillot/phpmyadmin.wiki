@@ -1,7 +1,3 @@
----
-title: Talk:phpMyAdmin 3
-permalink: /Talk:phpMyAdmin_3/
----
 
 Templatesystem: Savant
 ----------------------

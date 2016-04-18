@@ -1,7 +1,3 @@
----
-title: Talk:script mysql fix privilege tables
-permalink: /Talk:script_mysql_fix_privilege_tables/
----
 
 since the wiki is not supposed to be a bug tracker or help forum, should we delete this page? --[windkiel](/User:Jwind "wikilink") 19:33, 7 March 2007 (CET)
 

@@ -1,7 +1,3 @@
----
-title: Talk:Config Servers
-permalink: /Talk:Config/Servers/
----
 
 Default Configs
 ---------------

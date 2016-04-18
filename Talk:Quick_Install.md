@@ -1,7 +1,3 @@
----
-title: Talk:Quick Install
-permalink: /Talk:Quick_Install/
----
 
 Please use the help forum in the future: <http://sourceforge.net/forum/forum.php?forum_id=72909>.
 

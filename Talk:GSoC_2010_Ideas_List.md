@@ -1,7 +1,3 @@
----
-title: Talk:GSoC 2010 Ideas List
-permalink: /Talk:GSoC_2010_Ideas_List/
----
 
 Documentation rewriting
 -----------------------

@@ -1,7 +1,3 @@
----
-title: Talk:FAQ 1.7
-permalink: /Talk:FAQ_1.7/
----
 
 GZip , BZip
 -----------

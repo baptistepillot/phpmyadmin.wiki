@@ -1,7 +1,3 @@
----
-title: Talk:FAQ 2.3
-permalink: /Talk:FAQ_2.3/
----
 
 Error Message 2002
 ------------------

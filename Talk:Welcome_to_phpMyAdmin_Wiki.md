@@ -1,7 +1,3 @@
----
-title: Talk:Welcome to phpMyAdmin Wiki
-permalink: /Talk:Welcome_to_phpMyAdmin_Wiki/
----
 
 [Where to ask for help](/Getting_Help "wikilink")
 -------------------------------------------------

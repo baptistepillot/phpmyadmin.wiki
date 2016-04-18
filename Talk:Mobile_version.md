@@ -1,7 +1,3 @@
----
-title: Talk:Mobile version
-permalink: /Talk:Mobile_version/
----
 
 That was in 2013. Does these planes now have been dropped? -- [Me](/User:Me "wikilink") ([talk](/User_talk:Me "wikilink")) 14:34, 7 March 2016 (CET)
 

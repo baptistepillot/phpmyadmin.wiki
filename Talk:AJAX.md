@@ -1,7 +1,3 @@
----
-title: Talk:AJAX
-permalink: /Talk:AJAX/
----
 
 Marc started using mootools - not a too bad decision (IMHO ;) Is this the official route to go for future use now? --[windkiel](/User:Jwind "wikilink") 16:35, 17 January 2008 (CET)
 

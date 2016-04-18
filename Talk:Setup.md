@@ -1,7 +1,3 @@
----
-title: Talk:Setup
-permalink: /Talk:Setup/
----
 
 [Edit on 10:01, 11 June 2007 by 71.239.72.124](http://wiki.cihar.com/wiki/index.php?title=Setup&curid=1444&diff=3827&oldid=3697)
 --------------------------------------------------------------------------------------------------------------------------------

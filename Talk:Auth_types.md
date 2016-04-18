@@ -1,7 +1,3 @@
----
-title: Talk:Auth types
-permalink: /Talk:Auth_types/
----
 
 Limited Autologin
 -----------------

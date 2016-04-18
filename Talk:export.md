@@ -1,7 +1,3 @@
----
-title: Talk:export
-permalink: /Talk:export/
----
 
 When exporting table data, where is the exported file saved?
 

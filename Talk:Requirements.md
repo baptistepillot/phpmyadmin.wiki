@@ -1,7 +1,3 @@
----
-title: Talk:Requirements
-permalink: /Talk:Requirements/
----
 
 Cookie problems: symptoms see <http://sourceforge.net/forum/message.php?msg_id=4241805> (session.cookie_secure has to be Off). Some other ppl also had similar problems with misconfigured fastcgi servers. Shouldn't there be some check and warning if a cookie value cannot be successfully retrieved by php? --[windkiel](/User:Jwind "wikilink") 01:09, 4 April 2007 (CEST)
 

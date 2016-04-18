@@ -1,7 +1,3 @@
----
-title: Talk:Distributions
-permalink: /Talk:Distributions/
----
 
 the XAMPP(lite) phpMyAdmin version not only contains a weird config.inc.php file but also some orphaned files from older versions, e.g.,
 

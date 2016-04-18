@@ -1,7 +1,3 @@
----
-title: Talk:relation
-permalink: /Talk:relation/
----
 
 does anybody know whether it is possible to export the diagram produced with designer to visio? I'd like to share something more then a screenshot, but don't know how..
 

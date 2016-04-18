@@ -1,7 +1,3 @@
----
-title: Talk:Getting Help
-permalink: /Talk:Getting_Help/
----
 
 IRC
 ---

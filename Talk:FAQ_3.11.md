@@ -1,7 +1,3 @@
----
-title: Talk:FAQ 3.11
-permalink: /Talk:FAQ_3.11/
----
 
 Would be great to explain what this trick is and why it's not exact in InnoDB tables.
 

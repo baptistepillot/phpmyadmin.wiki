@@ -1,7 +1,3 @@
----
-title: Talk:config.sample.inc.php
-permalink: /Talk:config.sample.inc.php/
----
 
 shouldn't $cfg\['Servers'\]\[$i\]\['controluser'\] better be empty as set in config.default and as discussed in [Talk:controluser](/Talk:controluser "wikilink") or at least ='pma' instead of 'pmausr' like in scripts/create_tables... : "GRANT SELECT, ... ON \`phpmyadmin\`.\* TO 'pma'@localhost;" ? --[windkiel](/User:Jwind "wikilink") 00:57, 3 November 2006 (CET)
 

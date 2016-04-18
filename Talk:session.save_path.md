@@ -1,7 +1,3 @@
----
-title: Talk:session.save path
-permalink: /Talk:session.save_path/
----
 
 missing code
 ------------

@@ -1,7 +1,3 @@
----
-title: Talk:FAQ 6.14
-permalink: /Talk:FAQ_6.14/
----
 
 Net_DIME in Beta?
 ------------------

@@ -1,7 +1,3 @@
----
-title: Talk:import
-permalink: /Talk:import/
----
 
 CVS import support seems to have been dropped in phpMyAdmin 2.10. Is this correct?
 

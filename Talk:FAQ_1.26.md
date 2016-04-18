@@ -1,7 +1,3 @@
----
-title: Talk:FAQ 1.26
-permalink: /Talk:FAQ_1.26/
----
 
 what about apache?
 ------------------

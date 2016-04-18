@@ -1,7 +1,3 @@
----
-title: Talk:SummerOfCode2008Application
-permalink: /Talk:SummerOfCode2008Application/
----
 
 MySQL Support
 -------------

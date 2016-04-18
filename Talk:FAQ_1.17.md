@@ -1,7 +1,3 @@
----
-title: Talk:FAQ 1.17
-permalink: /Talk:FAQ_1.17/
----
 
 Broken Link
 

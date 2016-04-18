@@ -1,7 +1,3 @@
----
-title: Talk:Config
-permalink: /Talk:Config/
----
 
 $cfg\['ThemePath'\]
 -------------------

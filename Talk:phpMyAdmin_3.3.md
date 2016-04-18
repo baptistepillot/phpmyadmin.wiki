@@ -1,7 +1,3 @@
----
-title: Talk:phpMyAdmin 3.3
-permalink: /Talk:phpMyAdmin_3.3/
----
 
 anonymus: THERE REALLY NEEDS TO BE SOME DISCUSSION AS TO WHAT THESE NEW FEATURES ENTAIL
 

@@ -1,7 +1,3 @@
----
-title: Talk:FAQ 1.39
-permalink: /Talk:FAQ_1.39/
----
 
 The title's terrible and I'd welcome any help cleaning it up ;)
 

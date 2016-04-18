@@ -1,7 +1,3 @@
----
-title: Talk:Config script
-permalink: /Talk:Config_script/
----
 
 target path
 -----------

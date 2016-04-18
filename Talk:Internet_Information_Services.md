@@ -1,7 +1,3 @@
----
-title: Talk:Internet Information Services
-permalink: /Talk:Internet_Information_Services/
----
 
 Running phpMyAdmin on Apache 2 on a Windows Visat laptop.
 

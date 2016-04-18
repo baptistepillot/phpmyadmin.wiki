@@ -1,7 +1,3 @@
----
-title: Talk:FAQ
-permalink: /Talk:FAQ/
----
 
 just linking?
 -------------
