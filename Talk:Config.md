@@ -1,11 +1,3 @@
-$cfg\['MaxExactCount'\]
------------------------
-
-there should be a hint to this page, to claryfy the sense of this option: <http://wiki.phpmyadmin.net/pma/FAQ_3.11> --[[Rubo77|User:Rubo77]] 17:01, 20 March 2010 (CET)
-
-
-link added, thx --[[windkiel|User:Jwind]] 17:55, 21 March 2010 (CET)
-
 Order
 -----
 
