@@ -1,21 +1,3 @@
-$cfg\['Servers'\]\[$i\]\['hide_db'\]
--------------------------------------
-
-The quotes are missing around the (very useful) multi-database example for $cfg\['Servers'\]\[$i\]\['hide_db'\]:
-
-`$cfg['Servers'][$i]['hide_db']       = (information_schema|phpmyadmin|mysql);`
-
-should be
-
-`$cfg['Servers'][$i]['hide_db']       = '(information_schema|phpmyadmin|mysql)';`
-
-instead.
-
-I can't be bothered to register, but I hope someone else will fix this. [[145.117.36.33|User:145.117.36.33]] 14:49, 16 August 2007 (CEST)
-
-
-done, thx for reporting. --[[windkiel|User:Jwind]] 18:03, 16 August 2007 (CEST)
-
 $cfg\['MaxExactCount'\]
 -----------------------
 
