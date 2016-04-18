@@ -1,17 +1,17 @@
 List of things which should be updated on this wiki:
 
--   Template NewIn needs better formatting, it looks currently bad in pages like [Open Document](/Open_Document "wikilink").
--   Improve [stub pages](/:Category:Stub "wikilink")
--   Fill in [wanted pages](/Special:Wantedpages "wikilink")
--   [Short pages](/Special:Shortpages "wikilink") might also need some improvement
--   [Orphaned pages](/Special:Lonelypages "wikilink") might need some links
+-   Template NewIn needs better formatting, it looks currently bad in pages like [[Open Document|Open_Document]].
+-   Improve [[stub pages|:Category:Stub]]
+-   Fill in [[wanted pages|Special:Wantedpages]]
+-   [[Short pages|Special:Shortpages]] might also need some improvement
+-   [[Orphaned pages|Special:Lonelypages]] might need some links
 
 <!-- -->
 
--   To practice using MediaWiki, use the [sandbox](/sandbox "wikilink")
+-   To practice using MediaWiki, use the [[sandbox|sandbox]]
 
 <!-- -->
 
--   To change/update the links in **Help us improve phpMyAdmin!** on the wiki Homepage [Welcome to phpMyAdmin Wiki](/Welcome_to_phpMyAdmin_Wiki "wikilink"). They are still linked to the old tracker on [1](http://www.sourceforge.net).
+-   To change/update the links in **Help us improve phpMyAdmin!** on the wiki Homepage [[Welcome to phpMyAdmin Wiki|Welcome_to_phpMyAdmin_Wiki]]. They are still linked to the old tracker on [1](http://www.sourceforge.net).
 
-[Category:NeedHelp](/Category:NeedHelp "wikilink") [Category:phpMyAdmin wiki](/Category:phpMyAdmin_wiki "wikilink")
+[[Category:NeedHelp|Category:NeedHelp]] [[Category:phpMyAdmin wiki|Category:phpMyAdmin_wiki]]

@@ -1,7 +1,7 @@
 (Feature removed starting with version 4.0)
 
-[phpMyAdmin](/phpMyAdmin "wikilink") is capable of importing relation information from [docSQL](/docSQL "wikilink").
+[[phpMyAdmin|phpMyAdmin]] is capable of importing relation information from [[docSQL|docSQL]].
 
-See [Config\#docSQLDir](/Config#docSQLDir "wikilink").
+See [[Config\#docSQLDir|Config#docSQLDir]].
 
-[Category:Feature](/Category:Feature "wikilink")
+[[Category:Feature|Category:Feature]]

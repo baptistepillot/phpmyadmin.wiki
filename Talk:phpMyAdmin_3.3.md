@@ -10,12 +10,12 @@ I know there have been improvements, but don't know what specifically.
 
 ### changes tracking
 
-[Change tracking](/Change_tracking "wikilink"). You can now version-track changes to databases or tables using phpMyadmin. Once the [pmadb](/pmadb "wikilink") has been configured, there's a menu tab for it.
+[[Change tracking|Change_tracking]]. You can now version-track changes to databases or tables using phpMyadmin. Once the [[pmadb|pmadb]] has been configured, there's a menu tab for it.
 
 ### synchronizing structure and data between servers
 
-You can now version-track changes to databases or tables using phpMyAdmin and synchronize those changes to another server. [How do I synchronize two databases?](/FAQ_9.1 "wikilink") Once the [pmadb](/pmadb "wikilink") has been configured, there's a menu tab for it.
+You can now version-track changes to databases or tables using phpMyAdmin and synchronize those changes to another server. [[How do I synchronize two databases?|FAQ_9.1]] Once the [[pmadb|pmadb]] has been configured, there's a menu tab for it.
 
 ### replication support
 
-phpMyAdmin now displays information about and allows some control over replication master and slave servers. See [:rfe:1315734](/:rfe:1315734 "wikilink"). Once the [pmadb](/pmadb "wikilink") has been configured, there's a menu tab for it.
+phpMyAdmin now displays information about and allows some control over replication master and slave servers. See [[:rfe:1315734|:rfe:1315734]]. Once the [[pmadb|pmadb]] has been configured, there's a menu tab for it.

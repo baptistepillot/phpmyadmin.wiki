@@ -2,6 +2,6 @@ Starting with version 3.4, phpMyAdmin is using [jQuery](http://jquery.com/) as t
 
 [jQueryUI](http://jqueryui.com/) has been implemented in some parts.
 
-The initial discussion area for potential areas to "Ajaxify" was [:rfe:2131880](/:rfe:2131880 "wikilink"); however the implementation details are at [AJAXify Interface](/AJAXify_Interface "wikilink").
+The initial discussion area for potential areas to "Ajaxify" was [[:rfe:2131880|:rfe:2131880]]; however the implementation details are at [[AJAXify Interface|AJAXify_Interface]].
 
-[Category:Devel](/Category:Devel "wikilink") [Category:AJAX](/Category:AJAX "wikilink")
+[[Category:Devel|Category:Devel]] [[Category:AJAX|Category:AJAX]]

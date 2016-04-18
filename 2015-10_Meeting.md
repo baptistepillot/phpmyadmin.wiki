@@ -1,4 +1,4 @@
-See also the [2015-10 Meeting IRC Log](/2015-10_Meeting_IRC_Log "wikilink")
+See also the [[2015-10 Meeting IRC Log|2015-10_Meeting_IRC_Log]]
 
 Schedule for 4.5.1
 ------------------
@@ -85,4 +85,4 @@ Proposal to close some issues
 -   6369 will close as it's out of the project scope
 -   6353 will close as we have limited control over this
 
-[Category:Meetings](/Category:Meetings "wikilink")
+[[Category:Meetings|Category:Meetings]]

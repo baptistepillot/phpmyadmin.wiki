@@ -1,4 +1,4 @@
-Last release made by [Tobias Ratschiller](/Tobias_Ratschiller "wikilink").
+Last release made by [[Tobias Ratschiller|Tobias_Ratschiller]].
 
 Released June 8, 2000.
 
@@ -22,4 +22,4 @@ Release notes
 
 (downloadable from <http://www.oldversion.com/program.php?n=phpmyadmin> or <http://www.oldapps.com/phpMyAdmin.htm> , requires register_globals On)
 
-[Category:History](/Category:History "wikilink") [Category:Releases](/Category:Releases "wikilink")
+[[Category:History|Category:History]] [[Category:Releases|Category:Releases]]

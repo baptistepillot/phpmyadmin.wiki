@@ -27,4 +27,4 @@ Release notes
 -   patch \#1730171 Dead message strLanguageFileNotFound, thanks to Victor Volkov
 -   patch \#1731280 Avoid negative exponent in gmp_pow(), thanks to anosek
 
-[Category:History](/Category:History "wikilink") [Category:Releases](/Category:Releases "wikilink") [Category:News](/Category:News "wikilink")
+[[Category:History|Category:History]] [[Category:Releases|Category:Releases]] [[Category:News|Category:News]]

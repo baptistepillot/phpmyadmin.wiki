@@ -1,4 +1,4 @@
-IRC meeting for October 2013, there is also [2013-10 Meeting IRC Log](/2013-10_Meeting_IRC_Log "wikilink").
+IRC meeting for October 2013, there is also [[2013-10 Meeting IRC Log|2013-10_Meeting_IRC_Log]].
 
 Conservancy
 -----------
@@ -55,7 +55,7 @@ Please discuss this topic with or without me. I assume you know what I am referr
 
 ### Meeting
 
-This could be a GSoC 2014 project. But first we need to find out how we would make pma more mobile friendly : reduced feature set?, responsive CSS, ... Discussion on developer's mailing list and on the [Mobile version](/Mobile_version "wikilink") wiki page.
+This could be a GSoC 2014 project. But first we need to find out how we would make pma more mobile friendly : reduced feature set?, responsive CSS, ... Discussion on developer's mailing list and on the [[Mobile version|Mobile_version]] wiki page.
 
 Auto-updater
 ------------
@@ -96,8 +96,8 @@ Feedback from this year's GSoC? Anything that needs to be talked about at the me
 
 -   Overall a good year. Student activity a bit low at the moment, but we'll get in touch with them and ask them to solve bugs.
 -   Preparing for GSoC 2014 :
-    -   improve [GSoC 2013 After the Summer](/GSoC_2013_After_the_Summer "wikilink") page : add testimonials from previous students
-    -   [GSoC 2014 Ideas List](/GSoC_2014_Ideas_List "wikilink")
+    -   improve [[GSoC 2013 After the Summer|GSoC_2013_After_the_Summer]] page : add testimonials from previous students
+    -   [[GSoC 2014 Ideas List|GSoC_2014_Ideas_List]]
 
 serverfault.com
 ---------------
@@ -174,4 +174,4 @@ Filing a TM application will cost the project $275 in fees (per class). Conserva
     -   international trademarks
     -   how to get phpmyadmin.org and phpmyadmin.com (what would it cost in legal fees + chance of obtaining the domain name)
 
-[Category:Meetings](/Category:Meetings "wikilink")
+[[Category:Meetings|Category:Meetings]]

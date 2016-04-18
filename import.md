@@ -3,7 +3,7 @@ To import data, go to the "Import" tab in phpMyAdmin. To import data into a spec
 Import formats
 --------------
 
-[phpMyAdmin](/phpMyAdmin "wikilink") can import from several various commonly used formats.
+[[phpMyAdmin|phpMyAdmin]] can import from several various commonly used formats.
 
 ### CSV
 
@@ -15,7 +15,7 @@ It is now possible to import a CSV file at the server or database level. Instead
 
 ### CSV using LOAD DATA
 
-Similar to [CSV](/#CSV "wikilink"), only using the internal [MySQL](/MySQL "wikilink") parser and not the [phpMyAdmin](/phpMyAdmin "wikilink") one.
+Similar to [[CSV|#CSV]], only using the internal [[MySQL|MySQL]] parser and not the [[phpMyAdmin|phpMyAdmin]] one.
 
 ### DocSQL
 
@@ -33,11 +33,11 @@ MediaWiki files, which can be exported by phpMyAdmin (version 4.0 or later), can
 
 ### Microsoft Excel 97-2003 Workbook (XLS) - removed
 
-This export option was removed due to license issues with the PHPExcel library. You can still use the [CSV for Microsoft Excel](/#CSV_for_Microsoft_Excel "wikilink") export format.
+This export option was removed due to license issues with the PHPExcel library. You can still use the [[CSV for Microsoft Excel|#CSV_for_Microsoft_Excel]] export format.
 
 ### Microsoft Excel 2007 Workbook (XLSX) - removed
 
-This export option was removed due to license issues with the PHPExcel library. You can still use the [CSV for Microsoft Excel](/#CSV_for_Microsoft_Excel "wikilink") export format.
+This export option was removed due to license issues with the PHPExcel library. You can still use the [[CSV for Microsoft Excel|#CSV_for_Microsoft_Excel]] export format.
 
 ### OpenDocument Spreadsheet (ODS)
 
@@ -47,7 +47,7 @@ NOTE: Formulas and calculations will NOT be evaluated, rather, their value from 
 
 ### SQL
 
-[SQL](/SQL "wikilink") can be used to make any manipulation on data, it is also useful for restoring backed up data.
+[[SQL|SQL]] can be used to make any manipulation on data, it is also useful for restoring backed up data.
 
 ### XML
 
@@ -70,6 +70,6 @@ Can be used with valid SQL dumps.
 
 You can specify an upload directory on your web server where phpMyAdmin is installed, after uploading your file into this directory you can select this file in the import dialog of phpMyAdmin.
 
-see [$cfg\['UploadDir'](/Config#UploadDir "wikilink")\]
+see [[$cfg\['UploadDir'|Config#UploadDir]]\]
 
-[Category:Feature](/Category:Feature "wikilink")
+[[Category:Feature|Category:Feature]]

@@ -29,13 +29,13 @@ HEY you removed my comment! :-(
 <!-- -->
 
 
-restore my comment: i know, and this is only in the Windows version of XAMPP, i already contacted them about this, they will fix this --[Sebastian Mendel](/User:Cybot "wikilink") 15:10, 10 October 2007 (CEST)
+restore my comment: i know, and this is only in the Windows version of XAMPP, i already contacted them about this, they will fix this --[[Sebastian Mendel|User:Cybot]] 15:10, 10 October 2007 (CEST)
 
 <!-- -->
 
 
 
-removed what from where? --[Jürgen Wind](/User:Jwind "wikilink") 18:54, 10 October 2007 (CEST)
+removed what from where? --[[Jürgen Wind|User:Jwind]] 18:54, 10 October 2007 (CEST)
 
 <!-- -->
 

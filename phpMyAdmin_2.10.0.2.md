@@ -15,4 +15,4 @@ The "Month Of PHP Bugs" reveals some PHP vulnerabilities. MOPB-02-2007 (PHP Exec
 
 -   <http://www.php-security.org/>
 
-[Category:History](/Category:History "wikilink") [Category:Releases](/Category:Releases "wikilink") [Category:News](/Category:News "wikilink")
+[[Category:History|Category:History]] [[Category:Releases|Category:Releases]] [[Category:News|Category:News]]

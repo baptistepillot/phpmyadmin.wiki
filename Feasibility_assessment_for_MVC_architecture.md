@@ -111,4 +111,4 @@ Further progress and limitations
 
 So far, this document takes just an overview of the broad patterns which can be followed and it lacks thorough study of our codebase with all its intricacies, which will surely pose roadblocks to smooth application of methods considered here. And indeed, as we set on to do things in practice, we will keep knowing the limitations that are hidden for now and we will know how to remove them. So further improvements/opinions and research are very welcome. Same is the case with further work towards isolating Models.
 
-[Category:Devel](/Category:Devel "wikilink")
+[[Category:Devel|Category:Devel]]

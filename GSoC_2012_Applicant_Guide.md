@@ -12,9 +12,9 @@ Get involved with phpMyAdmin
 
 We accept only people who have already made some contribution to phpMyAdmin and are actively discussing details of the proposal on the [phpmyadmin-devel](https://lists.sourceforge.net/mailman/listinfo/phpmyadmin-devel) mailing list. So you should get in touch with us as soon as possible, look at existing bug reports or feature requests and try to fix/implement some of them.
 
-The best way to show us you are prepared is to publish your git tree (see [Git](/Git "wikilink")) with some changes fixing bugs or implementing some improvements. This needs to be done by Wednesday, April 10th so that we can use this as one of options to evaluate proposals.
+The best way to show us you are prepared is to publish your git tree (see [[Git|Git]]) with some changes fixing bugs or implementing some improvements. This needs to be done by Wednesday, April 10th so that we can use this as one of options to evaluate proposals.
 
-More details about developing phpMyAdmin are available at <http://www.phpmyadmin.net/home_page/improve.php>. See also [Tasks for junior developers](/Tasks_for_junior_developers "wikilink").
+More details about developing phpMyAdmin are available at <http://www.phpmyadmin.net/home_page/improve.php>. See also [[Tasks for junior developers|Tasks_for_junior_developers]].
 
 Be familiar with the GSoC timeline
 ----------------------------------
@@ -29,13 +29,13 @@ Official GSoC information is available at <http://www.google-melange.com/>. The 
 Write a good proposal
 ---------------------
 
-The proposal represents yourself, so take care and write a good one. Use our [template](/GSoC_2012_Student_Application_Template "wikilink") (it should be automatically used in [Google Summer of Code site](http://google-melange.com/)), fill in all fields and describe the project as much as you can.
+The proposal represents yourself, so take care and write a good one. Use our [[template|GSoC_2012_Student_Application_Template]] (it should be automatically used in [Google Summer of Code site](http://google-melange.com/)), fill in all fields and describe the project as much as you can.
 
 Choosing a good title and summary also helps a lot, as it makes your proposal easily recognizable among others.
 
 The schedule and list of deliverables is also crucial, because it will be used for your evaluation during the project. If you fail to properly list those, your mentor might expect you to do more work and you will not pass the evaluation.
 
-Don't be afraid of submitting multiple quality proposals, the most exposed ideas from our [ideas list](/GSoC_2012_Ideas_List "wikilink") usually receive several proposals and we choose only one. So having a backup proposal is a good idea.
+Don't be afraid of submitting multiple quality proposals, the most exposed ideas from our [[ideas list|GSoC_2012_Ideas_List]] usually receive several proposals and we choose only one. So having a backup proposal is a good idea.
 
 Submit early and monitor comments to your proposal
 --------------------------------------------------
@@ -45,14 +45,14 @@ If you submit your complete proposal early, you can benefit from comments which 
 Learn technologies we use
 -------------------------
 
-We use [Git](/Git "wikilink") for managing source code and SourceForge.net trackers for tracking bugs/feature requests/patches. You're expected to use these during summer project, so you should know how to use them.
+We use [[Git|Git]] for managing source code and SourceForge.net trackers for tracking bugs/feature requests/patches. You're expected to use these during summer project, so you should know how to use them.
 
 Links
 -----
 
--   [GSoC 2012 Student Guide](/GSoC_2012_Student_Guide "wikilink") - what you will have to do if you are accepted
--   [GSoC 2012 Ideas List](/GSoC_2012_Ideas_List "wikilink") - ideas you might use to propose a project
+-   [[GSoC 2012 Student Guide|GSoC_2012_Student_Guide]] - what you will have to do if you are accepted
+-   [[GSoC 2012 Ideas List|GSoC_2012_Ideas_List]] - ideas you might use to propose a project
 -   [Summer of Code site](http://www.google-melange.com/gsoc/homepage/google/gsoc2012)
 -   [The DOs and DON’Ts of Google Summer of Code: Student Edition](http://feedproxy.google.com/~r/GoogleOpenSourceBlog/~3/Nl7KY-WMO10/dos-and-donts-of-google-summer-of-code.html) - Some tips for students who want to take part in GSoC
 
-[Category:Google Summer of Code 2012](/Category:Google_Summer_of_Code_2012 "wikilink")
+[[Category:Google Summer of Code 2012|Category:Google_Summer_of_Code_2012]]

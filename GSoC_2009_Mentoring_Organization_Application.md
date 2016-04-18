@@ -85,4 +85,4 @@ The backup organization administrator will be Marc Delisle (Google account marc@
 
 marc@phpmyadmin.net, google@sebastianmendel.de, michal@cihar.com
 
-[Category:Google Summer of Code 2009](/Category:Google_Summer_of_Code_2009 "wikilink")
+[[Category:Google Summer of Code 2009|Category:Google_Summer_of_Code_2009]]

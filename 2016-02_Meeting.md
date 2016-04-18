@@ -1,4 +1,4 @@
-See also [2016-02 Meeting IRC Log](/2016-02_Meeting_IRC_Log "wikilink")
+See also [[2016-02 Meeting IRC Log|2016-02_Meeting_IRC_Log]]
 
 Vote on membership changes
 --------------------------
@@ -56,4 +56,4 @@ These issues are proposed for discussion/closing:
 
 This appears to be something not easy to fix, we'll document it as a known issue.
 
-[Category:Meetings](/Category:Meetings "wikilink")
+[[Category:Meetings|Category:Meetings]]

@@ -1,4 +1,4 @@
-*This is a draft of the application that the phpMyAdmin project will send to Google to apply as a mentoring organization. Students should most likely look at the [applicant guide](/GSoC_2016_Applicant_Guide "wikilink").*
+*This is a draft of the application that the phpMyAdmin project will send to Google to apply as a mentoring organization. Students should most likely look at the [[applicant guide|GSoC_2016_Applicant_Guide]].*
 
 Tagline \[80 chars\]
 --------------------
@@ -57,4 +57,4 @@ Tags
 -   mailing list
 -   google
 
-[Category:Google Summer of Code 2016](/Category:Google_Summer_of_Code_2016 "wikilink")
+[[Category:Google Summer of Code 2016|Category:Google_Summer_of_Code_2016]]

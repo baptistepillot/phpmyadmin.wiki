@@ -185,4 +185,4 @@ These are the keys that can be accessed via this module; they are defined in 'li
 -   text_dir
 -   token
 
-[Category:Devel](/Category:Devel "wikilink")
+[[Category:Devel|Category:Devel]]

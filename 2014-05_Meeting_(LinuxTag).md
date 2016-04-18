@@ -132,7 +132,7 @@ Yes, we're happy. No complaints, no concerns, and at this time we feel this was 
 MVC
 ---
 
-Chanaka has prepared some diagram and ideas on what it would take to switch the codebase to a template or [MVC style](/MVC_design_plan "wikilink") system.
+Chanaka has prepared some diagram and ideas on what it would take to switch the codebase to a template or [[MVC style|MVC_design_plan]] system.
 
 If we do this, development will need to occur in master with regular updates to keep the code from getting out of sync.
 
@@ -151,4 +151,4 @@ Possibly add a feedback module to phpMyAdmin similar to Firefox's user experienc
 
 We'll do some further thought and discussion.
 
-[Category:Meetings](/Category:Meetings "wikilink")
+[[Category:Meetings|Category:Meetings]]

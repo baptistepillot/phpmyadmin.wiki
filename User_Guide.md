@@ -3,7 +3,7 @@ Here users can post their own tutorials and information about using phpMyAdmin's
 Printed Book
 ------------
 
-The definitive guide to using phpMyAdmin is the book *Mastering phpMyAdmin for Effective MySQL Management* by [Marc Delisle](/Marc_Delisle "wikilink"). You can get information on that book and other officially endorsed books at the [phpMyAdmin site](http://www.phpmyadmin.net/home_page/docs.php?books).
+The definitive guide to using phpMyAdmin is the book *Mastering phpMyAdmin for Effective MySQL Management* by [[Marc Delisle|Marc_Delisle]]. You can get information on that book and other officially endorsed books at the [phpMyAdmin site](http://www.phpmyadmin.net/home_page/docs.php?books).
 
 Transformations
 ---------------
@@ -13,11 +13,11 @@ Transformations are a phpMyAdmin feature that allow the manipulation of data sto
 User Management and Authentication
 ----------------------------------
 
-Please refer to the [user management](/user_management "wikilink") page.
+Please refer to the [[user management|user_management]] page.
 
 Other sources of information
 ----------------------------
 
-Third party tutorials are listed in [separate page](/Articles "wikilink").
+Third party tutorials are listed in [[separate page|Articles]].
 
-[Category:Using phpMyAdmin](/Category:Using_phpMyAdmin "wikilink")
+[[Category:Using phpMyAdmin|Category:Using_phpMyAdmin]]

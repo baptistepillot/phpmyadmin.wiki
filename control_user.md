@@ -1,15 +1,15 @@
-The controluser is a special MySQL user configured with limited permissions and needed by [phpMyAdmin](/phpMyAdmin "wikilink") in these situations:
+The controluser is a special MySQL user configured with limited permissions and needed by [[phpMyAdmin|phpMyAdmin]] in these situations:
 
--   to use any of the [phpMyAdmin configuration storage](/pmadb "wikilink") features (such as bookmarking queries, change tracking, and more),
--   to use [auth_types](/auth_types "wikilink") [cookie](/auth_types#cookie "wikilink") and [http](/auth_types#http "wikilink") with MySQL versions 4.1.2 or older,
--   to use [auth_types](/auth_types "wikilink") [cookie](/auth_types#cookie "wikilink") and [http](/auth_types#http "wikilink") if the MySQL server is running with the `--skip-show-databases` flag.
+-   to use any of the [[phpMyAdmin configuration storage|pmadb]] features (such as bookmarking queries, change tracking, and more),
+-   to use [[auth_types|auth_types]] [[cookie|auth_types#cookie]] and [[http|auth_types#http]] with MySQL versions 4.1.2 or older,
+-   to use [[auth_types|auth_types]] [[cookie|auth_types#cookie]] and [[http|auth_types#http]] if the MySQL server is running with the `--skip-show-databases` flag.
 
-The controluser is created with a few [SQL](/SQL "wikilink") statements (explained below) and the appropriate values must be placed in `./`[`config.inc.php`](/config.inc.php "wikilink") for the [controluser](/Config#controluser "wikilink") and [controlpass](/Config#controlpass "wikilink") directives.
+The controluser is created with a few [[SQL|SQL]] statements (explained below) and the appropriate values must be placed in `./`[[`config.inc.php`|config.inc.php]] for the [[controluser|Config#controluser]] and [[controlpass|Config#controlpass]] directives.
 
 Creating a controluser
 ----------------------
 
-The following example assumes you want to use *pma* as the controluser and *pmapass* as the controlpass, but this is only an example: **use something else in your file**! Input these statements from the phpMyAdmin SQL [Query window](/Query_window "wikilink") or mysql command–line client. Of course you have to replace *localhost* with the webserver's host if it's not the same as the MySQL server's one.
+The following example assumes you want to use *pma* as the controluser and *pmapass* as the controlpass, but this is only an example: **use something else in your file**! Input these statements from the phpMyAdmin SQL [[Query window|Query_window]] or mysql command–line client. Of course you have to replace *localhost* with the webserver's host if it's not the same as the MySQL server's one.
 
 ### MySQL version 4.0.2 or newer
 
@@ -51,11 +51,11 @@ Of course, the above queries only work if your MySQL version supports the GRANT 
 
 ### To use pmadb features
 
-If you want to use advanced ([phpMyAdmin configuration storage](/pmadb "wikilink")) features, run this line after the above statements:
+If you want to use advanced ([[phpMyAdmin configuration storage|pmadb]]) features, run this line after the above statements:
 
     GRANT SELECT, INSERT, UPDATE, DELETE ON phpmyadmin.* TO 'pma'@'localhost';
 
-Use your pmadb database name instead of *phpmyadmin* if needed. This of course requires that your phpMyAdmin configuration storage be set up, see the [pmadb](/pmadb "wikilink") section for directions on how to do so. You may find a script like create_user.php useful. Note: this script allows the control user account to be used from any host. You may want to restrict this to localhost or the machine you run phpmyadmin on. Replace the % in each sql command.
+Use your pmadb database name instead of *phpmyadmin* if needed. This of course requires that your phpMyAdmin configuration storage be set up, see the [[pmadb|pmadb]] section for directions on how to do so. You may find a script like create_user.php useful. Note: this script allows the control user account to be used from any host. You may want to restrict this to localhost or the machine you run phpmyadmin on. Replace the % in each sql command.
 
     <source lang="php">
     <?php
@@ -88,7 +88,7 @@ Use your pmadb database name instead of *phpmyadmin* if needed. This of course r
 Edit config.inc.php
 -------------------
 
-Now edit `./`[`config.inc.php`](/config.inc.php "wikilink") and add the following two lines (somewhere near the other directives like `auth_type` is good):
+Now edit `./`[[`config.inc.php`|config.inc.php]] and add the following two lines (somewhere near the other directives like `auth_type` is good):
 
 `$cfg['Servers'][$i]['controluser']   = 'pma';`
 `  //Use here whatever username was created above`
@@ -96,4 +96,4 @@ Now edit `./`[`config.inc.php`](/config.inc.php "wikilink") and add the followin
 `$cfg['Servers'][$i]['controlpass']   = 'pmapass';`
 `  //use here the password to match that user`
 
-[Category:Configuration](/Category:Configuration "wikilink")
+[[Category:Configuration|Category:Configuration]]

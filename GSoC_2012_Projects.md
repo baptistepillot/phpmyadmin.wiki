@@ -7,7 +7,7 @@ The primary goal of this project is to change the layout of phpMyAdmin from a fr
 
 Student: **Rouslan Placella**
 
-Mentor: [User:Ruleant](/User:Ruleant "wikilink")
+Mentor: [[User:Ruleant|User:Ruleant]]
 
 Blog: <http://roccivic.blogspot.com/>
 
@@ -24,7 +24,7 @@ My project presents two approaches of creating an object-oriented plugin system.
 
 Student: '''Alex Marin '''
 
-Mentor: [User:Nijel](/User:Nijel "wikilink")
+Mentor: [[User:Nijel|User:Nijel]]
 
 Blog: <http://alexukf.wordpress.com>
 
@@ -37,7 +37,7 @@ Refactoring Insert/edit, Operations, Privilege and Structure sections in phpMyAd
 
 Student: **Thilina Buddika Abeyrathna**
 
-Mentor: [User:Lem9](/User:Lem9 "wikilink")
+Mentor: [[User:Lem9|User:Lem9]]
 
 Blog: <http://thilinaa.wordpress.com>
 
@@ -52,7 +52,7 @@ With this proposal I am proposing to automate the testing in PMA. It will be ver
 
 Student: **Yasitha Pandithawatta**
 
-Mentor: [User:Nijel](/User:Nijel "wikilink")
+Mentor: [[User:Nijel|User:Nijel]]
 
 Blog: <http://code-mix.blogspot.com/>
 
@@ -67,7 +67,7 @@ This GSoC project aims at restructuring the complex and complicated programming 
 
 Student: '''Atul Pratap Singh '''
 
-Mentor: [User:Lem9](/User:Lem9 "wikilink")
+Mentor: [[User:Lem9|User:Lem9]]
 
 Blog: <http://blog.atulsisodia.in/>
 
@@ -82,7 +82,7 @@ In current code base of PMA, the code for displaying query results is not much r
 
 Student: '''Chanaka Indrajith '''
 
-Mentor: [User:Nijel](/User:Nijel "wikilink")
+Mentor: [[User:Nijel|User:Nijel]]
 
 Blog: <http://chanakaindrajith.blogspot.com/>
 
@@ -90,4 +90,4 @@ Git: <https://github.com/Chanaka/phpmyadmin>
 
 Proposal: <http://www.google-melange.com/gsoc/proposal/review/google/gsoc2012/chanaka777/1>
 
-[Category:Google Summer of Code 2012](/Category:Google_Summer_of_Code_2012 "wikilink")
+[[Category:Google Summer of Code 2012|Category:Google_Summer_of_Code_2012]]

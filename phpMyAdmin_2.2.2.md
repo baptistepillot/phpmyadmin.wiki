@@ -19,4 +19,4 @@ Release notes
 -   started the work to handle right to left writting and added Arabic translation
 -   some languages were updated
 
-[Category:Releases](/Category:Releases "wikilink") [Category:History](/Category:History "wikilink")
+[[Category:Releases|Category:Releases]] [[Category:History|Category:History]]

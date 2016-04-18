@@ -1,4 +1,4 @@
-IRC meeting for September 2013, there is also [2013-09 Meeting IRC Log](/2013-09_Meeting_IRC_Log "wikilink").
+IRC meeting for September 2013, there is also [[2013-09 Meeting IRC Log|2013-09_Meeting_IRC_Log]].
 
 Conservancy
 -----------
@@ -19,7 +19,7 @@ Server
 
 ### Agenda
 
-Currently phpMyAdmin server is shared with Michal's stuff as well. This hardware was partially funded by the project in the past. Now Michal got new hardware for other projects and can move phpMyAdmin bits to that as well, but maybe it would be better to have separate server for phpMyAdmin related stuff (see [Infrastructure](/Infrastructure "wikilink") for more details what is there).
+Currently phpMyAdmin server is shared with Michal's stuff as well. This hardware was partially funded by the project in the past. Now Michal got new hardware for other projects and can move phpMyAdmin bits to that as well, but maybe it would be better to have separate server for phpMyAdmin related stuff (see [[Infrastructure|Infrastructure]] for more details what is there).
 
 The old server is about 4 years old, but it would work fine in case we won't add any intensive workloads (like running Selenium tests).
 
@@ -46,7 +46,7 @@ Infrastructure
 
 ### Agenda
 
-Who wants to participate in [Infrastructure](/Infrastructure "wikilink") maintenance? The most important thing is that there would be backup for me in case I'm not available.
+Who wants to participate in [[Infrastructure|Infrastructure]] maintenance? The most important thing is that there would be backup for me in case I'm not available.
 
 [Nijel](https://github.com/Nijel) 11:48, 21 August 2013 (CEST)
 
@@ -89,7 +89,7 @@ Marc suggests that at the beginning of October 2013, we release 4.1.0-alpha1. Lo
 Mobile-readiness
 ----------------
 
-Moved to [2013-10 Meeting](/2013-10_Meeting "wikilink").
+Moved to [[2013-10 Meeting|2013-10_Meeting]].
 
 Move to Stackoverflow
 ---------------------
@@ -118,6 +118,6 @@ The page should be fixed now.
 Auto-updater
 ------------
 
-Moved to [2013-10 Meeting](/2013-10_Meeting "wikilink").
+Moved to [[2013-10 Meeting|2013-10_Meeting]].
 
-[Category:Meetings](/Category:Meetings "wikilink")
+[[Category:Meetings|Category:Meetings]]

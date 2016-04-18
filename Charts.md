@@ -1,11 +1,11 @@
-This page is applicable only for phpMyAdmin versions &gt;= 4.0. For earlier version please refer to [Charts (Prior to version 4.0)](/Charts_(Prior_to_version_4.0) "wikilink")
+This page is applicable only for phpMyAdmin versions &gt;= 4.0. For earlier version please refer to [[Charts (Prior to version 4.0)|Charts_(Prior_to_version_4.0)]]
 
 Chart display
 -------------
 
 Since phpMyAdmin version 3.4.0, you can easily generate charts from a SQL query by clicking the "Display chart" link in the "Query results operations" area:
 
-[<File:query_result_operations.png>](/File:query_result_operations.png "wikilink")
+[[<File:query_result_operations.png>|File:query_result_operations.png]]
 
 A window layer "Display chart" is shown in which you can customize the chart with the following options.
 
@@ -16,7 +16,7 @@ A window layer "Display chart" is shown in which you can customize the chart wit
 -   X-axis and Y-axis labels: Allows specifying labels for axes.
 -   Start row and number of rows: Allows generating charts only for a specified number of rows of the results set.
 
-[<File:chart.png>](/File:chart.png "wikilink")
+[[<File:chart.png>|File:chart.png]]
 
 Chart implementation
 --------------------
@@ -47,7 +47,7 @@ And the result of this query is:
 
 Choosing expense as the X-axis and amount in series:
 
-[<File:pie_chart.png>](/File:pie_chart.png "wikilink")
+[[<File:pie_chart.png>|File:pie_chart.png]]
 
 ### Bar and column chart
 
@@ -76,7 +76,7 @@ And the result of this query is:
 
 Choosing title as the X-axis and rental_rate and replacement_cost as series:
 
-[<File:bar_chart.png>](/File:bar_chart.png "wikilink") [<File:column_chart.png>](/File:column_chart.png "wikilink")
+[[<File:bar_chart.png>|File:bar_chart.png]] [[<File:column_chart.png>|File:column_chart.png]]
 
 ### Scatter chart
 
@@ -84,7 +84,7 @@ Scatter charts are useful in identifying the movement of one or more variable(s)
 
 Using the same data set from bar and column charts section and choosing replacement_cost as the X-axis and rental_rate in series:
 
-[<File:scatter_chart.png>](/File:scatter_chart.png "wikilink")
+[[<File:scatter_chart.png>|File:scatter_chart.png]]
 
 ### Line, spline and timeline charts
 
@@ -109,11 +109,11 @@ And the result of this query is:
 | 2006-01-15 | 1560    | 600  |
 | 2006-01-17 | 3457    | 1565 |
 
-[<File:line_chart.png>](/File:line_chart.png "wikilink") [<File:spline_chart.png>](/File:spline_chart.png "wikilink") [<File:timeline_chart.png>](/File:timeline_chart.png "wikilink")
+[[<File:line_chart.png>|File:line_chart.png]] [[<File:spline_chart.png>|File:spline_chart.png]] [[<File:timeline_chart.png>|File:timeline_chart.png]]
 
 History
 -------
 
 The charts implementation was started by Martynas Mickevicius during the Google Summer of Code 2010. Some of these formats were discussed in his [blog post](http://blog.2m.lt/2010/06/query-results-chart.html). That blog post is no longer accurate and is superseded by this wiki article.''
 
-[C](/Category:Devel "wikilink")
+[[C|Category:Devel]]

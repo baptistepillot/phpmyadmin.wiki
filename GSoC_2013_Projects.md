@@ -7,9 +7,9 @@ A javascript client side that provides error reports for the javascript code. An
 
 Student: **Mohamed Ashraf**
 
-Mentor: [User:Roccivic](/User:Roccivic "wikilink")
+Mentor: [[User:Roccivic|User:Roccivic]]
 
-Co-mentor: [User:Ruleant](/User:Ruleant "wikilink")
+Co-mentor: [[User:Ruleant|User:Ruleant]]
 
 Blog: <http://m0hamedashraf.wordpress.com/>
 
@@ -50,7 +50,7 @@ Libraries to be covered by unit tests by Adam:
 
 Student: **Adam Kang**
 
-Mentor: [User:Nijel](/User:Nijel "wikilink")
+Mentor: [[User:Nijel|User:Nijel]]
 
 Blog: <http://adamgsoc.blogspot.com/>
 
@@ -75,9 +75,9 @@ Libraries to be covered by unit tests by Ayush:
 
 Student: **Ayush Chaudhary**
 
-Mentor: [User:Madhuracj](/User:Madhuracj "wikilink")
+Mentor: [[User:Madhuracj|User:Madhuracj]]
 
-Co-mentor: [User:Nijel](/User:Nijel "wikilink")
+Co-mentor: [[User:Nijel|User:Nijel]]
 
 Blog: <http://www.ayushchd.com/gsoc2013/>
 
@@ -92,7 +92,7 @@ phpMyAdmin is quite a matured project with more than 14 years of history behind 
 
 Student: **Kasun Chathuranga**
 
-Mentor: [User:Ibennetch](/User:Ibennetch "wikilink")
+Mentor: [[User:Ibennetch|User:Ibennetch]]
 
 Blog: <http://kasunstechblog.blogspot.com/>
 
@@ -107,7 +107,7 @@ While reading some server view source code of PMA, I found that the source code 
 
 Student: **Bin Zu**
 
-Mentor: [User:Lem9](/User:Lem9 "wikilink")
+Mentor: [[User:Lem9|User:Lem9]]
 
 Blog: <http://xmujay.wordpress.com/>
 
@@ -164,7 +164,7 @@ The goal of this project is to refactor the SQL executor and Column's structure 
 
 Student: **Supun Nakandala**
 
-Mentor: [User:Lem9](/User:Lem9 "wikilink")
+Mentor: [[User:Lem9|User:Lem9]]
 
 Blog: <http://scnakandala.blogspot.com/>
 
@@ -172,4 +172,4 @@ Git: <https://github.com/scnakandala/phpmyadmin.git>
 
 Proposal: <https://www.google-melange.com/gsoc/proposal/review/google/gsoc2013/scnakandala/1>
 
-[Category:Google Summer of Code 2013](/Category:Google_Summer_of_Code_2013 "wikilink")
+[[Category:Google Summer of Code 2013|Category:Google_Summer_of_Code_2013]]

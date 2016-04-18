@@ -1,6 +1,6 @@
 The change tracking feature is a way to version control MySQL table structure and data.
 
-Since release [3.3.x](/phpMyAdmin_3.3 "wikilink") a tracking mechanism is available. It helps you to track every SQL command which is executed by phpMyAdmin. The mechanism supports logging of data manipulation and data definition statements. After enabling it you can create versions of tables.
+Since release [[3.3.x|phpMyAdmin_3.3]] a tracking mechanism is available. It helps you to track every SQL command which is executed by phpMyAdmin. The mechanism supports logging of data manipulation and data definition statements. After enabling it you can create versions of tables.
 
 The creation of a version has two effects:
 
@@ -14,7 +14,7 @@ Configuration
 
 To allow the usage of this functionality:
 
--   set up [phpMyAdmin configuration storage](/pmadb "wikilink")
+-   set up [[phpMyAdmin configuration storage|pmadb]]
 -   put the table name in `[[/Config#tracking|$cfg['Servers'][$i]['tracking']]]` (default: `pma__tracking`)
 
 tracking_version_auto_create

@@ -29,7 +29,7 @@ On <http://www.phpmyadmin.net/home_page/team.php> we have listed some roles for 
 
 ### Meeting
 
-The only needed clarification concerned Chirayu. We also talked about a future direction: moving to [MVC](/MVC_design_plan "wikilink"). This seemed important for the majority of the present members, but there is no clear plan about how to move the codebase there. What is clear is that it should be done in a separate branch.
+The only needed clarification concerned Chirayu. We also talked about a future direction: moving to [[MVC|MVC_design_plan]]. This seemed important for the majority of the present members, but there is no clear plan about how to move the codebase there. What is clear is that it should be done in a separate branch.
 
 Clean up the requested features tracker
 ---------------------------------------
@@ -42,4 +42,4 @@ Which features to accept, which to reject, and assigning some order of what is m
 
 We did not have time for this but suggested to discuss a few feature requests at each IRC meeting.
 
-[Category:Meetings](/Category:Meetings "wikilink")
+[[Category:Meetings|Category:Meetings]]

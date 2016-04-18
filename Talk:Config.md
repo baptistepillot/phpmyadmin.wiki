@@ -22,21 +22,21 @@ which are disliked by some MS products.
 
 So only folders inside phpmyadmin should be used!
 
---[windkiel](/User:Jwind "wikilink") 03:02, 10 February 2007 (CET)
+--[[windkiel|User:Jwind]] 03:02, 10 February 2007 (CET)
 
 $cfg\['blowfish_secret'\]
 --------------------------
 
-does anybody know why $cfg\['blowfish_secret'\] should not be longer than 46 characters? --[windkiel](/User:Jwind "wikilink") 21:26, 28 December 2006 (CET)
+does anybody know why $cfg\['blowfish_secret'\] should not be longer than 46 characters? --[[windkiel|User:Jwind]] 21:26, 28 December 2006 (CET)
 
 
-I found this while experimenting with mcrypt_encrypt(). --[Lem9](/User:Lem9 "wikilink") 19:49, 8 February 2007 (CET)
+I found this while experimenting with mcrypt_encrypt(). --[[Lem9|User:Lem9]] 19:49, 8 February 2007 (CET)
 
 <!-- -->
 
 
 
-yes, i can confirm (did my own experiments meanwhile ;) --[windkiel](/User:Jwind "wikilink") 02:45, 9 February 2007 (CET)
+yes, i can confirm (did my own experiments meanwhile ;) --[[windkiel|User:Jwind]] 02:45, 9 February 2007 (CET)
 
 wiki - documentation - config.default.php
 -----------------------------------------
@@ -55,7 +55,7 @@ Docs, wiki (\#Config) and maybe libraries/config.default.php should be auto gene
 `) ENGINE=MyISAM DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci `
 ` COMMENT='for auto generating docs&wiki(#Config)';`
 
-(or some such - cut&paste sucks ;) --[windkiel](/User:Jwind "wikilink") 12:05, 11 February 2007 (CET)
+(or some such - cut&paste sucks ;) --[[windkiel|User:Jwind]] 12:05, 11 February 2007 (CET)
 
 
 But this wouldn't work the other way around? What if a user improved the section in the wiki, how should the changes go back into the master database? --Shi-debu 11 February 2007
@@ -64,7 +64,7 @@ But this wouldn't work the other way around? What if a user improved the section
 
 
 
-My idea has been to use shell scripting combined with a special wiki category to create Documentation.html from the wiki every release. Either multiple-page documentation or a single page such as the current Documentation.html could be created this way based on how the shell script is written. --[Ibennetch](/User:Ibennetch "wikilink") 04:22, 13 February 2007 (CET)
+My idea has been to use shell scripting combined with a special wiki category to create Documentation.html from the wiki every release. Either multiple-page documentation or a single page such as the current Documentation.html could be created this way based on how the shell script is written. --[[Ibennetch|User:Ibennetch]] 04:22, 13 February 2007 (CET)
 
 $cfg\['Servers'\]\[$i\]\['hide_db'\]
 -------------------------------------
@@ -79,23 +79,23 @@ should be
 
 instead.
 
-I can't be bothered to register, but I hope someone else will fix this. [145.117.36.33](/User:145.117.36.33 "wikilink") 14:49, 16 August 2007 (CEST)
+I can't be bothered to register, but I hope someone else will fix this. [[145.117.36.33|User:145.117.36.33]] 14:49, 16 August 2007 (CEST)
 
 
-done, thx for reporting. --[windkiel](/User:Jwind "wikilink") 18:03, 16 August 2007 (CEST)
+done, thx for reporting. --[[windkiel|User:Jwind]] 18:03, 16 August 2007 (CEST)
 
 $cfg\['MaxExactCount'\]
 -----------------------
 
-there should be a hint to this page, to claryfy the sense of this option: <http://wiki.phpmyadmin.net/pma/FAQ_3.11> --[Rubo77](/User:Rubo77 "wikilink") 17:01, 20 March 2010 (CET)
+there should be a hint to this page, to claryfy the sense of this option: <http://wiki.phpmyadmin.net/pma/FAQ_3.11> --[[Rubo77|User:Rubo77]] 17:01, 20 March 2010 (CET)
 
 
-link added, thx --[windkiel](/User:Jwind "wikilink") 17:55, 21 March 2010 (CET)
+link added, thx --[[windkiel|User:Jwind]] 17:55, 21 March 2010 (CET)
 
 Order
 -----
 
-$cfg\['Order'\] = 'SMART' is now default in pma 3.4 and is not behaving strange anymore --[Rubo77](/User:Rubo77 "wikilink") 12:14, 30 September 2010 (CEST)
+$cfg\['Order'\] = 'SMART' is now default in pma 3.4 and is not behaving strange anymore --[[Rubo77|User:Rubo77]] 12:14, 30 September 2010 (CEST)
 
 Substantial confusion between layers of user types and authentication methods
 -----------------------------------------------------------------------------
@@ -168,10 +168,10 @@ In the context of all of these root/control/designer/database user names and pas
 
 Neither the documentation nor the wiki provides necessary clarity to sufficiently distinguish between all possible credible definitions of root, either by literal name or implied 'control'.
 
-I simply ask for the documentation not to assume namespace conventions that represent rotations of means of 'root' from superuser to 'one who is not a superuser.' [Cascokid](/User:Cascokid "wikilink") 04:47, 20 August 2007 (CEST)
+I simply ask for the documentation not to assume namespace conventions that represent rotations of means of 'root' from superuser to 'one who is not a superuser.' [[Cascokid|User:Cascokid]] 04:47, 20 August 2007 (CEST)
 
 
-You say you've read the wiki, but your posting doesn't back that up. For example, the purpose of the controluser and situations where you'd need one is clearly explained in [controluser](/controluser "wikilink"). [SignonURL](/Config#SignonURL "wikilink") and [LogoutURL](/Config#SignonURL "wikilink") both explain that they're for the signon auth method; I admit there could be a link there to [auth_types](/auth_types "wikilink"), but that shouldn't be too hard to find. The fact that you're even trying to set up a signon auth_type shows you haven't read [Quick Install](/Quick_Install "wikilink"). I'm not trying to be rude -- and I know the documentation could use some improvement, but a lot of your questions are easily answered by looking at the relevant wiki pages. I will take your comments in to consideration and try to improve some of the areas you've mentioned and please don't run away. Read [Quick Install](/Quick_Install "wikilink") and try to copy and paste the simple cookie example. Hopefully we can get it running for you. Good luck --[Ibennetch](/User:Ibennetch "wikilink") 16:45, 24 August 2007 (CEST)
+You say you've read the wiki, but your posting doesn't back that up. For example, the purpose of the controluser and situations where you'd need one is clearly explained in [[controluser|controluser]]. [[SignonURL|Config#SignonURL]] and [[LogoutURL|Config#SignonURL]] both explain that they're for the signon auth method; I admit there could be a link there to [[auth_types|auth_types]], but that shouldn't be too hard to find. The fact that you're even trying to set up a signon auth_type shows you haven't read [[Quick Install|Quick_Install]]. I'm not trying to be rude -- and I know the documentation could use some improvement, but a lot of your questions are easily answered by looking at the relevant wiki pages. I will take your comments in to consideration and try to improve some of the areas you've mentioned and please don't run away. Read [[Quick Install|Quick_Install]] and try to copy and paste the simple cookie example. Hopefully we can get it running for you. Good luck --[[Ibennetch|User:Ibennetch]] 16:45, 24 August 2007 (CEST)
 
 First-time Viewing of this page
 -------------------------------
@@ -184,7 +184,7 @@ Now at the top you do have this line: This should have the default values, but i
 
 I'm not sure whether this is just a translation issue or whether there's something else happening, but it's not clear whether this means that the configuration options are to be found inside libraries/config.default.php. Under any circumstance, may I suggest being a little more explicit about it.
 
-Keep up the great work! [0:0:0:FFFF:70:55:240:92](/Special:Contributions/0:0:0:FFFF:70:55:240:92 "wikilink") 22:28, 4 February 2010 (CET)
+Keep up the great work! [[0:0:0:FFFF:70:55:240:92|Special:Contributions/0:0:0:FFFF:70:55:240:92]] 22:28, 4 February 2010 (CET)
 
 
 I do have that problem too. phpMyAdmin has an awful lot of configuration files, which one do you talk about here? I have the problem with editing mediawiki blob data (because mediawiki stores almost everything in blob) and can't find the "$cfg\['ProtectBinary'\] = True " in none of the config files I've searched. Try to make your articles more Newbie-friendly - it won't hurt the Pros... - Anonymous, 13:48, 9 January 2012 (CET)
@@ -193,5 +193,5 @@ I do have that problem too. phpMyAdmin has an awful lot of configuration files, 
 
 
 
-There's only one configuration file, [config.inc.php](/config.inc.php "wikilink") but I'll modify the first paragraph of the Config page to make the location more clear. Thanks for the suggestion. Does this help? --[Ibennetch](/User:Ibennetch "wikilink") 18:10, 11 January 2012 (CET)
+There's only one configuration file, [[config.inc.php|config.inc.php]] but I'll modify the first paragraph of the Config page to make the location more clear. Thanks for the suggestion. Does this help? --[[Ibennetch|User:Ibennetch]] 18:10, 11 January 2012 (CET)
 

@@ -10,4 +10,4 @@ On donated domain phpma.org there are some aliases to provide short links, which
 -   <http://lists.phpma.org/> or <http://l.phpma.org/> - Mailing lists
 -   <http://translate.phpma.org/> or <http://t.phpma.org/> - Translation server
 
-If you have more ideas, please contact [User:Nijel](/User:Nijel "wikilink").
+If you have more ideas, please contact [[User:Nijel|User:Nijel]].

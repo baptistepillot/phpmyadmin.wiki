@@ -20,4 +20,4 @@ Possible frameworks:
 | Symfony       | MIT License |                      |                                 |
 | Yii           | New BSD     |                      |                                 |
 
-[Category:Devel](/Category:Devel "wikilink")
+[[Category:Devel|Category:Devel]]

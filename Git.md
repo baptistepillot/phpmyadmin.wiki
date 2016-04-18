@@ -387,4 +387,4 @@ Other documentation
 
 There are also several free books available if you want to read more, I'd recommend <http://progit.org/>
 
-[G](/Category:Devel "wikilink")
+[[G|Category:Devel]]

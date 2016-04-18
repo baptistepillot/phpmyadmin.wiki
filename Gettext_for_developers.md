@@ -15,7 +15,7 @@ There are some widely spread mistakes which you should avoid:
 Gettext in phpMyAdmin
 ---------------------
 
-Because of problems with native gettext implementation (see [below](/#Why_not_to_use_native_Gettext_in_PHP "wikilink")) phpMyAdmin uses an embedded copy of the [php-gettext](https://launchpad.net/php-gettext/) library.
+Because of problems with native gettext implementation (see [[below|#Why_not_to_use_native_Gettext_in_PHP]]) phpMyAdmin uses an embedded copy of the [php-gettext](https://launchpad.net/php-gettext/) library.
 
 In contrast to standard gettext, all calls have an extra underscore at the beginning. So the most important function for you is `__()` (yes, two underscores), which returns the translated version of a string (this is same as [function gettext in PHP](http://cz.php.net/manual/en/function.gettext.php)). For example:
 
@@ -94,9 +94,9 @@ In case you want to fix typo in English (which won't affect translations), it is
 Adding a new message
 --------------------
 
-To add a new message, you simply need to put it into the code (see above section for examples). For making the message appear in the .po files, you need to refresh them as described [below](/#Generating_.mo_files "wikilink").
+To add a new message, you simply need to put it into the code (see above section for examples). For making the message appear in the .po files, you need to refresh them as described [[below|#Generating_.mo_files]].
 
-Adding new messages is only allowed in the development branch (master) (see [above](/#master "wikilink"))
+Adding new messages is only allowed in the development branch (master) (see [[above|#master]])
 
 Messages from JavaScript
 ------------------------
@@ -128,7 +128,7 @@ This can be done with this command :
 Merging different branches
 --------------------------
 
-See [Git\#Merging_translations](/Git#Merging_translations "wikilink").
+See [[Git\#Merging_translations|Git#Merging_translations]].
 
 Why not to use native Gettext in PHP
 ------------------------------------
@@ -142,4 +142,4 @@ Gettext does not deal with file changes while it is running. As it was designed 
 
 Also changing the translation files causes PHP to crash, what is something we don't want to cause.
 
-[Category:Devel](/Category:Devel "wikilink") [Category:Translating](/Category:Translating "wikilink")
+[[Category:Devel|Category:Devel]] [[Category:Translating|Category:Translating]]

@@ -48,14 +48,14 @@ Object Oriented Programming (OOP) in phpMyAdmin is present in some places, and i
 
 ### Refactoring table browsing
 
-Currently code for displaying query results is not much reusable. It should be converted in class which would allow it's use in all places in phpMyAdmin. For example Processes or Binary log currently use separate code which should not be needed. More details are at [GSoC 2011 Ideas List\#Displaying query results](/GSoC_2011_Ideas_List#Displaying_query_results "wikilink").
+Currently code for displaying query results is not much reusable. It should be converted in class which would allow it's use in all places in phpMyAdmin. For example Processes or Binary log currently use separate code which should not be needed. More details are at [[GSoC 2011 Ideas List\#Displaying query results|GSoC_2011_Ideas_List#Displaying_query_results]].
 
 --[Nijel](https://github.com/Nijel) 09:52, 25 January 2012 (CET)
 
 Keysigning
 ----------
 
-We should be able to send encrypted information to each other. To ensure this we will do small keysigning party. Everybody should come with printed out fingerprint of his PGP key and ID, or put your fingerprint here : [PGPDevelopers](/PGPDevelopers "wikilink")
+We should be able to send encrypted information to each other. To ensure this we will do small keysigning party. Everybody should come with printed out fingerprint of his PGP key and ID, or put your fingerprint here : [[PGPDevelopers|PGPDevelopers]]
 
 People with new (or not much signed) keys can also attend <http://fosdem.org/2012/keysigning>
 
@@ -98,4 +98,4 @@ The last few weeks I noticed a lot of malicious changes (spam, wrong information
 
 --[Ruleant](https://github.com/Ruleant) 9:27, 31 January 2012 (CET)
 
-[Category:Meetings](/Category:Meetings "wikilink")
+[[Category:Meetings|Category:Meetings]]

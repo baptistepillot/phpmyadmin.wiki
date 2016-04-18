@@ -75,4 +75,4 @@ Release notes
 -   Wrong treatment of MySQL error 1060
 -   Problem in bookmark logic when using MySQLi
 
-[Category:History](/Category:History "wikilink") [Category:Releases](/Category:Releases "wikilink")
+[[Category:History|Category:History]] [[Category:Releases|Category:Releases]]

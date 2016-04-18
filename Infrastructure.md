@@ -42,4 +42,4 @@ Gandi
 
 -   DNS and domain name
 
-[Category:Devel](/Category:Devel "wikilink")
+[[Category:Devel|Category:Devel]]

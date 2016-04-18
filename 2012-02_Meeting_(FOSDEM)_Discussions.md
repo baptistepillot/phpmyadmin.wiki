@@ -1,6 +1,6 @@
 A summarized report of our team meeting at FOSDEM 2012, additions are welcome.
 
-See [FOSDEM 2012 Discussions](/FOSDEM_2012_Discussions "wikilink") for preparation and more info.
+See [[FOSDEM 2012 Discussions|FOSDEM_2012_Discussions]] for preparation and more info.
 
 Umbrella organization
 ---------------------
@@ -58,7 +58,7 @@ Extending the number of unit tests is necessary. It can be a GSoC project.
 Key signing
 -----------
 
-To be able to share sensitive infomation, we need a secure channel. Developer keys are at [PGPDevelopers](/PGPDevelopers "wikilink").
+To be able to share sensitive infomation, we need a secure channel. Developer keys are at [[PGPDevelopers|PGPDevelopers]].
 
 Move to github
 --------------
@@ -90,4 +90,4 @@ Wiki : readonly
 
 Because of the continuous spamming, the wiki will be made readonly for the general public, with write access for developers and active enthusiasts.
 
-[Category:Meetings](/Category:Meetings "wikilink")
+[[Category:Meetings|Category:Meetings]]

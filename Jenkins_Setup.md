@@ -39,7 +39,7 @@ Dont forget to install required packages to get code from Git repo and build wit
 Testing Environment
 -------------------
 
-Make sure that you have configured [TestingEnvironment](/TestingEnvironment "wikilink") correctly.
+Make sure that you have configured [[TestingEnvironment|TestingEnvironment]] correctly.
 
 -   You can quick check this by verifying phpUnit version
 
@@ -139,4 +139,4 @@ Jenkins Jobs
 
 You can define Jenkins jobs in the Jenkins interface.
 
-[Category:Devel](/Category:Devel "wikilink")
+[[Category:Devel|Category:Devel]]

@@ -6,4 +6,4 @@ either use auth_type "http" instead of "cookie"
 
 or
 
-install the php mcrypt extension as described in [mcrypt](/:php:mcrypt "wikilink") (-&gt;setup and -&gt;installation)
+install the php mcrypt extension as described in [[mcrypt|:php:mcrypt]] (-&gt;setup and -&gt;installation)

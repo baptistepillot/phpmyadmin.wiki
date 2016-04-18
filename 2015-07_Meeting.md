@@ -1,4 +1,4 @@
-See also the [2015-07 Meeting IRC Log](/2015-07_Meeting_IRC_Log "wikilink")
+See also the [[2015-07 Meeting IRC Log|2015-07_Meeting_IRC_Log]]
 
 RFE Human readable/writable URLs
 --------------------------------
@@ -13,7 +13,7 @@ RFE Human readable/writable URLs
 
 We will implement the HTML5 history API. Regarding eliminating the token there are concerns about avoiding CSRF. For now, nijel proposes making GET requests read-only, and using the token only for POST requests.
 
-See also [FAQ_4.8](/FAQ_4.8 "wikilink") and <https://sourceforge.net/p/phpmyadmin/feature-requests/1684/>
+See also [[FAQ_4.8|FAQ_4.8]] and <https://sourceforge.net/p/phpmyadmin/feature-requests/1684/>
 
 RFE Cross-tabulation / pivot table
 ----------------------------------
@@ -101,4 +101,4 @@ RFE Ctrl+Enter submit for textarea in Table Insert form
 
 It's accepted that CTRL-Enter makes sense, and we'll look in to whether this can be applied globally or must be done to each form.
 
-[Category:Meetings](/Category:Meetings "wikilink")
+[[Category:Meetings|Category:Meetings]]

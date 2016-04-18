@@ -7,7 +7,7 @@ This project aims at improving the phpMyAdmin's error reporting server in terms 
 
 Student: **Smita Kumari**
 
-Mentor: [User:Nijel](/User:Nijel "wikilink")
+Mentor: [[User:Nijel|User:Nijel]]
 
 Blog: <http://smita786.blogspot.com/>
 
@@ -22,7 +22,7 @@ The purpose of this project is to write a replacement for the current SQL parsin
 
 Student: **Dan Ungureanu**
 
-Mentor: [User:Lem9](/User:Lem9 "wikilink")
+Mentor: [[User:Lem9|User:Lem9]]
 
 Blog: <http://dan.ungureanu.tk/gsoc-2015/>
 
@@ -37,7 +37,7 @@ The project is about implementing several feature requests. Majority of these fe
 
 Student: **Nisarg Jhaveri**
 
-Mentor: [User:Lem9](/User:Lem9 "wikilink")
+Mentor: [[User:Lem9|User:Lem9]]
 
 Blog: <http://nisargjhaveri.com/blog/>
 
@@ -52,7 +52,7 @@ The project aims at improving the phpMyAdmin code base by refactoring existing f
 
 Student: **Zhang Hao**
 
-Mentor: [User:zixtor](/User:zixtor "wikilink")
+Mentor: [[User:zixtor|User:zixtor]]
 
 Blog: <http://jasondaurus.wordpress.com/>
 
@@ -69,7 +69,7 @@ Every project over a period of time has to come up with new features that may he
 
 Student: **Deven Bansod**
 
-Mentor: [User:Ibennetch](/User:Ibennetch "wikilink")
+Mentor: [[User:Ibennetch|User:Ibennetch]]
 
 Blog: <http://devenbansod.wordpress.com/>
 
@@ -79,4 +79,4 @@ Proposal: <http://www.google-melange.com/gsoc/proposal/review/org/google/gsoc201
 
 Alternate link to proposal: <https://devenbansod.wordpress.com/2015/04/28/project-details-feature-request-enhancements/>
 
-[Category:Google Summer of Code 2015](/Category:Google_Summer_of_Code_2015 "wikilink")
+[[Category:Google Summer of Code 2015|Category:Google_Summer_of_Code_2015]]

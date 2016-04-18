@@ -1,4 +1,4 @@
-[I](/Category:Devel "wikilink")
+[[I|Category:Devel]]
 
 General Information
 -------------------
@@ -34,7 +34,7 @@ This function analyzes a table of data to determine the best-fit MySQL data type
 
 This function creates the necessary SQL statements to accomplish the import with the desired options. It is used in the execution stage.
 
-For definitions of what's passed to these functions, please see [this usage example](/#Import_Module_with_Type-Detection_Template "wikilink").
+For definitions of what's passed to these functions, please see [[this usage example|#Import_Module_with_Type-Detection_Template]].
 
 #### Import Stages
 

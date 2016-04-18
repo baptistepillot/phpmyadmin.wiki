@@ -7,7 +7,7 @@ OpenGIS data types are supported in MySQL since version 4.1. It’s high time th
 
 Student: **Madhura Jayaratne**
 
-Mentor: [User:Nijel](/User:Nijel "wikilink")
+Mentor: [[User:Nijel|User:Nijel]]
 
 Blog: <http://madhuracj.blogspot.com/>
 
@@ -24,7 +24,7 @@ This project aims to provide a tool for visualizing data in a relational table a
 
 Student: **Ammar Yasir**
 
-Mentor: [User:Lem9](/User:Lem9 "wikilink")
+Mentor: [[User:Lem9|User:Lem9]]
 
 Blog: <http://ammaryasirr.blogspot.com/>
 
@@ -41,7 +41,7 @@ This project is intended to improve the convenience of users when using phpMyAdm
 
 Student: **Aris Feryanto**
 
-Mentor: [User:Lem9](/User:Lem9 "wikilink")
+Mentor: [[User:Lem9|User:Lem9]]
 
 Blog: <http://arispma.wordpress.com/>
 
@@ -58,7 +58,7 @@ Implementing support for Drizzle in phpMyAdmin, which will allow users to utiliz
 
 Student: **Piotr Przybylski**
 
-Mentor: [User:Ruleant](/User:Ruleant "wikilink")
+Mentor: [[User:Ruleant|User:Ruleant]]
 
 Blog: <http://crackpl.eu/blog/>
 
@@ -75,7 +75,7 @@ With this proposal I’m proposing to improve the usability of some identified i
 
 Student: **Thilanka Kaushalya**
 
-Mentor: [User:Lem9](/User:Lem9 "wikilink")
+Mentor: [[User:Lem9|User:Lem9]]
 
 Blog: <http://coders-view.blogspot.com/>
 
@@ -92,7 +92,7 @@ The goal of this project is make advanced features provided by MySQL easier to u
 
 Student: **Rouslan Placella**
 
-Mentor: [User:Nijel](/User:Nijel "wikilink")
+Mentor: [[User:Nijel|User:Nijel]]
 
 Blog: <http://roccivic.blogspot.com/>
 
@@ -109,7 +109,7 @@ The project aims to enhance the status page of PMA by the following features: Li
 
 Student: **Tyron Madlener**
 
-Mentor: [User:Nijel](/User:Nijel "wikilink")
+Mentor: [[User:Nijel|User:Nijel]]
 
 Blog: <http://tyronx.blogspot.com/>
 
@@ -126,7 +126,7 @@ phpMyAdmin Automated Testing
 
 Student: **Zarubin Stas**
 
-Mentor: [User:Helmo](/User:Helmo "wikilink")
+Mentor: [[User:Helmo|User:Helmo]]
 
 Blog: <http://zsv.org.ua/>
 
@@ -136,4 +136,4 @@ Proposal: <http://www.google-melange.com/gsoc/proposal/review/google/gsoc2011/za
 
 Demo: <http://demo.phpmyadmin.net/gsoc-zarubin>
 
-[Category:Google Summer of Code 2011](/Category:Google_Summer_of_Code_2011 "wikilink")
+[[Category:Google Summer of Code 2011|Category:Google_Summer_of_Code_2011]]

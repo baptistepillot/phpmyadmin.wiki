@@ -31,8 +31,8 @@ If you want to participate in GSoC 2010 as a student, you should do your best to
 Links
 -----
 
--   [GSoC 2010 Student Guide](/GSoC_2010_Student_Guide "wikilink") - what you will have to do if you are accepted
--   [GSoC 2010 Ideas List](/GSoC_2010_Ideas_List "wikilink") - what are ideas which you might use
+-   [[GSoC 2010 Student Guide|GSoC_2010_Student_Guide]] - what you will have to do if you are accepted
+-   [[GSoC 2010 Ideas List|GSoC_2010_Ideas_List]] - what are ideas which you might use
 -   [Summer of Code site](http://socghop.appspot.com/)
 
-[Category:Google Summer of Code 2010](/Category:Google_Summer_of_Code_2010 "wikilink")
+[[Category:Google Summer of Code 2010|Category:Google_Summer_of_Code_2010]]

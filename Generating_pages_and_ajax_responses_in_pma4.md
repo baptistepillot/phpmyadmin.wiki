@@ -25,7 +25,7 @@ The old way. *This is deprecated and should not be used with any new code*:
 
 After calling either of the above scripts (and having been successfully authenticated), you can expect to receive a full page in your browser, including a header and a footer and the words "Hello world" as the content.
 
-[frame|none](/File:hello_world.png "wikilink")
+[[frame|none|File:hello_world.png]]
 
 If the request parameters contain an "ajax_request" with a value that evaluates to true, you will receive a JSON encoded response. For the above example it would be:
 
@@ -215,4 +215,4 @@ Like for the header, first we fetch the footer object:
 ` // See above section on scripts`
 ` $footer->getScripts();`
 
-[Category: Devel](/Category:_Devel "wikilink")
+[[Category: Devel|Category:_Devel]]

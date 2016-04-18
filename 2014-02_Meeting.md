@@ -1,4 +1,4 @@
-IRC meeting for February 2014. See also the [2014-02 Meeting IRC Log](/2014-02_Meeting_IRC_Log "wikilink").
+IRC meeting for February 2014. See also the [[2014-02 Meeting IRC Log|2014-02_Meeting_IRC_Log]].
 
 Separate logic and template
 ---------------------------
@@ -9,7 +9,7 @@ Currently the program logic and the visual output are mixed together, so the scr
 
 ### Meeting
 
-After some discussion about whether the benefits of implementing an [MVC design plan](/MVC_design_plan "wikilink") outweigh the workload of transitioning the code base, it is agreed that Chanaka will work on a proposal and begin designing what this may look like. No one objects to the idea outright, however there is concern about whether we can gradually switch over and how much work it will create. We will probably revisit this discussion during the [2014-03 Meeting](/2014-03_Meeting "wikilink") after reviewing his proposal.
+After some discussion about whether the benefits of implementing an [[MVC design plan|MVC_design_plan]] outweigh the workload of transitioning the code base, it is agreed that Chanaka will work on a proposal and begin designing what this may look like. No one objects to the idea outright, however there is concern about whether we can gradually switch over and how much work it will create. We will probably revisit this discussion during the [[2014-03 Meeting|2014-03_Meeting]] after reviewing his proposal.
 
 Committee membership voting
 ---------------------------
@@ -67,4 +67,4 @@ We agree that the hotel is acceptable however the contract is for one room more 
 
 We will ask for a booth at LinuxTag and work out more details if/when we are approved.
 
-[Category:Meetings](/Category:Meetings "wikilink")
+[[Category:Meetings|Category:Meetings]]

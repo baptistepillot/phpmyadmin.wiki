@@ -1,4 +1,4 @@
-[phpMyAdmin](/phpMyAdmin "wikilink") look can be customised using themes, see [FAQ 2.7](/FAQ_2.7 "wikilink") how to use them.
+[[phpMyAdmin|phpMyAdmin]] look can be customised using themes, see [[FAQ 2.7|FAQ_2.7]] how to use them.
 
 Here is a little tutorial how to set up themes per server. I'm not sure if this is the right way to go but works for me. As an Example take an phpMyAdmin Installation that has three server configured in config.inc.php
 
@@ -20,7 +20,7 @@ Here is a little tutorial how to set up themes per server. I'm not sure if this 
     # Needed for server base theme
     $cfg['ThemePerServer'] = true;
 
-All that is need to get to see the themes is to create the themes directory see [FAQ 2.7](/FAQ_2.7 "wikilink") or read on. I just copied themes/original and made some changes to the background color
+All that is need to get to see the themes is to create the themes directory see [[FAQ 2.7|FAQ_2.7]] or read on. I just copied themes/original and made some changes to the background color
 
 `cd themes`
 `cp ./original ./big_green`
@@ -29,4 +29,4 @@ All that is need to get to see the themes is to create the themes directory see 
 
 Now delete the cookies in your browser and login to phpMyAdmin
 
-[Category:Feature](/Category:Feature "wikilink")
+[[Category:Feature|Category:Feature]]

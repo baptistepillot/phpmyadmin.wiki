@@ -58,4 +58,4 @@ Major server version. For old Drizzle versions it makes little sense as release 
 -   Drizzle: 7
 -   Drizzle (prior to 7.1.33): 2011
 
-[Category:Devel](/Category:Devel "wikilink")
+[[Category:Devel|Category:Devel]]

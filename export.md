@@ -1,4 +1,4 @@
-[phpMyAdmin](/phpMyAdmin "wikilink") can export into text files (even compressed) on your local disk (or a special the webserver "[SaveDir](/Config#SaveDir "wikilink")" folder) in various commonly used formats:
+[[phpMyAdmin|phpMyAdmin]] can export into text files (even compressed) on your local disk (or a special the webserver "[[SaveDir|Config#SaveDir]]" folder) in various commonly used formats:
 
 Export Data Formats
 ===================
@@ -16,17 +16,17 @@ Comma separated values format which is often used by spreadsheets or various oth
 CSV for Microsoft Excel
 -----------------------
 
-This is just preconfigured version of [CSV](/#CSV "wikilink") export which can be imported into most english versions of Microsoft Excel. Some localised versions (like "Danish") are expecting ";" instead of "," as field separator.
+This is just preconfigured version of [[CSV|#CSV]] export which can be imported into most english versions of Microsoft Excel. Some localised versions (like "Danish") are expecting ";" instead of "," as field separator.
 
 Microsoft Excel 97-2003 (XLS) - removed
 ---------------------------------------
 
-This export option was removed due to license issues with the PHPExcel library. You can still use the [CSV for Microsoft Excel](/#CSV_for_Microsoft_Excel "wikilink") export format.
+This export option was removed due to license issues with the PHPExcel library. You can still use the [[CSV for Microsoft Excel|#CSV_for_Microsoft_Excel]] export format.
 
 Microsoft Excel 2007 (XLSX) - removed
 -------------------------------------
 
-This export option was removed due to license issues with the PHPExcel library. You can still use the [CSV for Microsoft Excel](/#CSV_for_Microsoft_Excel "wikilink") export format.
+This export option was removed due to license issues with the PHPExcel library. You can still use the [[CSV for Microsoft Excel|#CSV_for_Microsoft_Excel]] export format.
 
 Microsoft Word 2000
 -------------------
@@ -36,7 +36,7 @@ If you're using Microsoft Word 2000 or newer (or compatible such as OpenOffice.o
 JSON
 ----
 
-JSON (JavaScript Object Notation) is a lightweight data-interchange format. It is easy for humans to read and write and it is easy for machines to parse and generate. It is based on a subset of the JavaScript Programming Language, [<http://www.ecma-international.org/publications/files/ECMA-ST/Ecma-262.pdf> Standard ECMA-262 3rd Edition - December 1999](/http://www.ecma-international.org/publications/files/ECMA-ST/Ecma-262.pdf_Standard_ECMA-262_3rd_Edition_-_December_1999 "wikilink").
+JSON (JavaScript Object Notation) is a lightweight data-interchange format. It is easy for humans to read and write and it is easy for machines to parse and generate. It is based on a subset of the JavaScript Programming Language, [[<http://www.ecma-international.org/publications/files/ECMA-ST/Ecma-262.pdf> Standard ECMA-262 3rd Edition - December 1999|http://www.ecma-international.org/publications/files/ECMA-ST/Ecma-262.pdf_Standard_ECMA-262_3rd_Edition_-_December_1999]].
 
 LaTeX
 -----
@@ -45,7 +45,7 @@ If you want to embed table data or structure in LaTeX, this is right choice for 
 
 LaTeX is a typesetting system that is very suitable for producing scientific and mathematical documents of high typographical quality. It is also suitable for producing all sorts of other documents, from simple letters to complete books. LaTeX uses TeX as its formatting engine. Learn more about TeX and LaTeX on [the Comprehensive TeX Archive Network](http://www.ctan.org/) (also see the [short description](http://www.ctan.org/what_is_tex.html) of TeX).
 
-The output needs to be embedded into a LaTeX document before it can be rendered. See an [example LaTeX document](/example_LaTeX_document "wikilink").
+The output needs to be embedded into a LaTeX document before it can be rendered. See an [[example LaTeX document|example_LaTeX_document]].
 
 MediaWiki
 ---------
@@ -55,7 +55,7 @@ Both tables and databases can be exported in the MediaWiki format, which is used
 OpenDocument Spreadsheet
 ------------------------
 
-Open standard for spreadsheet data, which is being widely adopted. Many recent spreadsheet programs, such as LibreOffice, OpenOffice or Google Docs can handle this format. Additionally, some versions of Microsoft Excel can be adapted to use the OpenDocument Formats through helpers like [<http://odf-converter.sourceforge.net/>](/http://odf-converter.sourceforge.net/ "wikilink").
+Open standard for spreadsheet data, which is being widely adopted. Many recent spreadsheet programs, such as LibreOffice, OpenOffice or Google Docs can handle this format. Additionally, some versions of Microsoft Excel can be adapted to use the OpenDocument Formats through helpers like [[<http://odf-converter.sourceforge.net/>|http://odf-converter.sourceforge.net/]].
 
 OpenDocument Text
 -----------------
@@ -75,7 +75,7 @@ You can generate a php file which will declare a multidimensional array with the
 SQL
 ---
 
-Export in [SQL](/SQL "wikilink") can be used to restore your database, thus it is useful for backing up.
+Export in [[SQL|SQL]] can be used to restore your database, thus it is useful for backing up.
 
 The option 'Maximal length of created query' seems to be undocumented. But experiments has shown that it splits large extended INSERTS so each one is no bigger than the given number of bytes (or characters?). Thus when importing the file, for large tables you avoid the error "Got a packet bigger than 'max_allowed_packet' bytes". See <http://dev.mysql.com/doc/refman/5.0/en/packet-too-large.html>
 
@@ -103,4 +103,4 @@ Data Options
 
 **Extended inserts** combines multiple rows of data into a single INSERT query. This will significantly decrease filesize for large SQL dumps, increases the INSERT speed when imported, and is generally recommended.
 
-[Source](http://www.scriptalicious.com/blog/2009/04/complete-inserts-or-extended-inserts-in-phpmyadmin/) [Category:Feature](/Category:Feature "wikilink")
+[Source](http://www.scriptalicious.com/blog/2009/04/complete-inserts-or-extended-inserts-in-phpmyadmin/) [[Category:Feature|Category:Feature]]

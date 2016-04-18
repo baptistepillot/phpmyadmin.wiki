@@ -55,4 +55,4 @@ To overcome this issue, it is possible to add metadata to links to indicate whet
 `    <!-- Forces the microhistory to just update its record for the current page -->`
 `    <a rel="samepage" href="http://www.example.com/pma/server_engines.php?engine=MyISAM"></a>`
 
-[Category:Devel](/Category:Devel "wikilink")
+[[Category:Devel|Category:Devel]]

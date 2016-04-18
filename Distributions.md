@@ -35,7 +35,7 @@ NAMP, DAMP and OAMP are for NetBSD, DragonFly BSD and OpenBSD
 
 A complete Apache/MySQL/PHP stack for Windows, Linux, MAC and Sun. Shipping an original phpMyAdmin version with pre-configured config.inc.php.
 
-The Windows version currently uses an old config.default.php (r10035, even with a left over "do not edit" warning) for config.inc.php. Better use the method described in [config.inc.php](/config.inc.php "wikilink").
+The Windows version currently uses an old config.default.php (r10035, even with a left over "do not edit" warning) for config.inc.php. Better use the method described in [[config.inc.php|config.inc.php]].
 
 -   <http://apachefriends.org/>
 

@@ -1,4 +1,4 @@
-First release backed by core of current team and after adoption by [Tobias Ratschiller](/Tobias_Ratschiller "wikilink").
+First release backed by core of current team and after adoption by [[Tobias Ratschiller|Tobias_Ratschiller]].
 
 Released August 31, 2001.
 
@@ -6,15 +6,15 @@ Release notes
 -------------
 
 -   Security fixes
--   New languages: [Thai](/Language/th "wikilink"), [Swedish](/Language/sv "wikilink"), [Galician](/Language/gl "wikilink"), [Romanian](/Language/ro "wikilink"), [Slovak](/Language/sk "wikilink"), [Japanese](/Language/ja "wikilink"), [Korean](/Language/ko "wikilink")
+-   New languages: [[Thai|Language/th]], [[Swedish|Language/sv]], [[Galician|Language/gl]], [[Romanian|Language/ro]], [[Slovak|Language/sk]], [[Japanese|Language/ja]], [[Korean|Language/ko]]
 -   Dynamic multiple language support, with automatic browser language detection
 -   Improved documentation
--   Better file [import](/import "wikilink")/[export](/export "wikilink") possibilities
--   [PEAR](/PEAR "wikilink"), [CSS](/CSS "wikilink") 2 and [XHTML](/XHTML "wikilink") 1.0 compliant (as far as possible)
--   [User](/user_administration "wikilink") and Database administration page
--   [gzip](/gzip "wikilink") and [HTTP compression](/HTTP_compression "wikilink") support
--   Removed necessity of [magic_quotes_gpc](/:php:get_magic_quotes_gpc "wikilink") (autodetection)
--   [bookmarks](/bookmark "wikilink") (SQL queries) feature
+-   Better file [[import|import]]/[[export|export]] possibilities
+-   [[PEAR|PEAR]], [[CSS|CSS]] 2 and [[XHTML|XHTML]] 1.0 compliant (as far as possible)
+-   [[User|user_administration]] and Database administration page
+-   [[gzip|gzip]] and [[HTTP compression|HTTP_compression]] support
+-   Removed necessity of [[magic_quotes_gpc|:php:get_magic_quotes_gpc]] (autodetection)
+-   [[bookmarks|bookmark]] (SQL queries) feature
 -   Database usage statistics
 -   Javascript compatibility improvements
 -   Table maintenance features (repair, check, optimize)
@@ -26,4 +26,4 @@ Release notes
 
 (downloadable from <http://www.oldversion.com/program.php?n=phpmyadmin> or <http://www.oldapps.com/phpMyAdmin.htm> , requires register_globals On)
 
-[Category:History](/Category:History "wikilink") [Category:Releases](/Category:Releases "wikilink")
+[[Category:History|Category:History]] [[Category:Releases|Category:Releases]]

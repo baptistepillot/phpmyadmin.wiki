@@ -3,7 +3,7 @@ This page is a concept, a rough idea. It is a proposal of how the page loading c
 Background
 ----------
 
-Until phpMyAdmin 3, html frames were used to seperate the navigation pane from the main pane. Removing frames is on the roadmap for [phpMyAdmin 4](/phpMyAdmin_4 "wikilink").
+Until phpMyAdmin 3, html frames were used to seperate the navigation pane from the main pane. Removing frames is on the roadmap for [[phpMyAdmin 4|phpMyAdmin_4]].
 
 Definitions
 -----------
@@ -118,4 +118,4 @@ The output of this function/page can be inserted/replaced by Javascript in the c
 
 If the subsection stays the same, the data could be refreshed using AJAX. F.e. when browsing a table and the next 30 rows are called. No need to reload all the html. An AJAX call to get the next 30 rows and update the current page is sufficient.
 
-[Category:Devel](/Category:Devel "wikilink")
+[[Category:Devel|Category:Devel]]

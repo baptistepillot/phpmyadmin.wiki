@@ -1,4 +1,4 @@
-IRC meeting for December 2013, there is also [2013-12 Meeting IRC Log](/2013-12_Meeting_IRC_Log "wikilink").
+IRC meeting for December 2013, there is also [[2013-12 Meeting IRC Log|2013-12_Meeting_IRC_Log]].
 
 Direct access to db/table
 -------------------------
@@ -177,4 +177,4 @@ We discussed the subject, with no real decision. It's unclear whether we have th
 
 The difficult subject of who earns an invitation will have to be discussed.
 
-[Category:Meetings](/Category:Meetings "wikilink")
+[[Category:Meetings|Category:Meetings]]

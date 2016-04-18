@@ -12,10 +12,10 @@ This *has* to have been fixed by now, right? I see no point to leaving it on the
 Subpages
 --------
 
-I am not sure about this. [Config/PmaAbsoluteUri](/Config/PmaAbsoluteUri "wikilink") as title? or real subpages? or own namespace [Configuration:PmaAbsoluteUri](/Configuration:PmaAbsoluteUri "wikilink") (and possible with subpages in this namespace [Configuration:Servers/host](/Configuration:Servers/host "wikilink"))? or just [PmaAbsoluteUri](/PmaAbsoluteUri "wikilink").
+I am not sure about this. [[Config/PmaAbsoluteUri|Config/PmaAbsoluteUri]] as title? or real subpages? or own namespace [[Configuration:PmaAbsoluteUri|Configuration:PmaAbsoluteUri]] (and possible with subpages in this namespace [[Configuration:Servers/host|Configuration:Servers/host]])? or just [[PmaAbsoluteUri|PmaAbsoluteUri]].
 
-The main problem is how they get listet in [:Category:Configuration](/:Category:Configuration "wikilink").
+The main problem is how they get listet in [[:Category:Configuration|:Category:Configuration]].
 
 I think i would prefer real subpages, with or without own namespace for config.
 
---[Sebastian Mendel](/User:Cybot "wikilink") 10:27, 24 October 2007 (CEST)
+--[[Sebastian Mendel|User:Cybot]] 10:27, 24 October 2007 (CEST)

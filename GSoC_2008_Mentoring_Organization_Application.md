@@ -77,4 +77,4 @@ Mentor will introduce a student to the community and the project (if it's not al
 
 We believe that students who will successfully complete their GSoC project will find it reasonable to continue their activity in such a well known project to enhance their programming skills and possibly also to build their resume. Additionally, the sense of community involvement developed during the project will help the students stick with the phpMyAdmin project.
 
-[Category:Google Summer of Code 2008](/Category:Google_Summer_of_Code_2008 "wikilink")
+[[Category:Google Summer of Code 2008|Category:Google_Summer_of_Code_2008]]

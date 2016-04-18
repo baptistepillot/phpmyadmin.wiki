@@ -1,4 +1,4 @@
-See also [2016-09 Meeting IRC Log](/2016-09_Meeting_IRC_Log "wikilink")
+See also [[2016-09 Meeting IRC Log|2016-09_Meeting_IRC_Log]]
 
 PMA 4.4.x EOL
 -------------
@@ -9,4 +9,4 @@ phpMyAdmin 4.4.x is only supported for security updates through October 1, 2016.
 
 ### Meeting
 
-[Category:Meetings](/Category:Meetings "wikilink")
+[[Category:Meetings|Category:Meetings]]

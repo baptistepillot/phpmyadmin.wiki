@@ -52,4 +52,4 @@ Links
 
 There is a method PMA_Util::getDocuLink for getting link to documentation. It checks if it is locally available and if not, it generates link to Read the Docs.
 
-[Category:Devel](/Category:Devel "wikilink") [Category:Documentation](/Category:Documentation "wikilink")
+[[Category:Devel|Category:Devel]] [[Category:Documentation|Category:Documentation]]

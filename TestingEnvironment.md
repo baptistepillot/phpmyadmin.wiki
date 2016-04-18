@@ -64,6 +64,6 @@ If you successfully configured your testing environment, you can start running t
 
 `$ phpunit -c phpunit.xml.dist`
 
-Currently Unit Tests under heavy development. Details can be found on the [UnitTesting](/UnitTesting "wikilink") page.
+Currently Unit Tests under heavy development. Details can be found on the [[UnitTesting|UnitTesting]] page.
 
-[Testing environment](/Category:Devel "wikilink")
+[[Testing environment|Category:Devel]]

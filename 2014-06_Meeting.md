@@ -1,4 +1,4 @@
-See also the [2014-06 Meeting IRC Log](/2014-06_Meeting_IRC_Log "wikilink").
+See also the [[2014-06 Meeting IRC Log|2014-06_Meeting_IRC_Log]].
 
 Revising the README file
 ------------------------
@@ -49,4 +49,4 @@ There are some issues with a patch merged for <https://sourceforge.net/p/phpmyad
 
 We'll report more bugs and problems in the tracker. This feature will exist for now and we'll try to get it fixed to "release-ready" status by 4.3-alpha, or revert it.
 
-[Category:Meetings](/Category:Meetings "wikilink")
+[[Category:Meetings|Category:Meetings]]

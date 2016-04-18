@@ -1,4 +1,4 @@
-See also the [2014-10 Meeting IRC Log](/2014-10_Meeting_IRC_Log "wikilink").
+See also the [[2014-10 Meeting IRC Log|2014-10_Meeting_IRC_Log]].
 
 Committee membership voting
 ---------------------------
@@ -70,4 +70,4 @@ Madhura would like to receive team's suggestions on which work need to be priori
 -   In the next coming weeks, a special effort will be done to clear the two issues that block releasing 4.3.0-alpha1
 -   Be prepared for a possible bug rush after 4.3.0-alpha or -beta are released
 
-[Category:Meetings](/Category:Meetings "wikilink")
+[[Category:Meetings|Category:Meetings]]

@@ -1,15 +1,15 @@
-This page is applicable only for phpMyAdmin versions &lt; 4.0. For newer version please refer to [Charts](/Charts "wikilink")
+This page is applicable only for phpMyAdmin versions &lt; 4.0. For newer version please refer to [[Charts|Charts]]
 
 Chart display
 -------------
 
 Since phpMyAdmin version 3.4.0, you can easily generate charts from a SQL query by clicking the "Display chart" link in the "Query results operations" area:
 
-[<File:query_result_operations.png>](/File:query_result_operations.png "wikilink")
+[[<File:query_result_operations.png>|File:query_result_operations.png]]
 
 A window layer "Display chart" is shown in which you can select the chart type and configure the titles of the chart and axises.
 
-[<File:display> chart.png](/File:display_chart.png "wikilink")
+[[<File:display> chart.png|File:display_chart.png]]
 
 Chart implementation
 --------------------
@@ -75,7 +75,7 @@ First of all a result table of one column and many rows will be drawn as simple 
 `SELECT  569 UNION`
 `SELECT  282`
 
-[right](/File:one_column.png "wikilink")
+[[right|File:one_column.png]]
 
 And the result of this query and the chart is:
 
@@ -96,7 +96,7 @@ Two column query result table will also generate the same chart as above, but no
 `SELECT  282, '2010-02' UNION`
 `SELECT 2960, '2010-03'`
 
-[right](/File:two_columns.png "wikilink")
+[[right|File:two_columns.png]]
 
 The result of this query and the chart will look like this:
 
@@ -127,7 +127,7 @@ Additional, third, column can be used to specify different series that data belo
 
 The result table and the chart for this query will be something in the lines of this:
 
-[right](/File:three_columns.png "wikilink")
+[[right|File:three_columns.png]]
 
 | Amount | Month   | Operator |
 |--------|---------|----------|
@@ -160,7 +160,7 @@ When having three rows one can just swap some columns and get a different groupi
 
 And the result table and chart will look like:
 
-[right](/File:three_columns_swap.png "wikilink")
+[[right|File:three_columns_swap.png]]
 
 | Amount | Operator | Month   |
 |--------|----------|---------|
@@ -180,4 +180,4 @@ History
 
 The charts implementation was started by Martynas Mickevičius during the Google Summer of Code 2010. Some of these formats were discussed in his [blog post](http://blog.2m.lt/2010/06/query-results-chart.html). That blog post is no longer accurate and is superseded by this wiki article.''
 
-[C](/Category:Devel "wikilink")
+[[C|Category:Devel]]

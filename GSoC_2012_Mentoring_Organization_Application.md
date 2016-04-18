@@ -1,4 +1,4 @@
-*This is a draft of the application that the phpMyAdmin project will send to Google to apply as a mentoring organization. Students should most likely look at the [applicant guide](/GSoC_2012_Applicant_Guide "wikilink").*
+*This is a draft of the application that the phpMyAdmin project will send to Google to apply as a mentoring organization. Students should most likely look at the [[applicant guide|GSoC_2012_Applicant_Guide]].*
 
 Describe your organization.
 ---------------------------
@@ -49,7 +49,7 @@ Channel \#phpmyadmin on FreeNode
 Does your organization have an application template you would like to see students use? If so, please provide it now.
 ---------------------------------------------------------------------------------------------------------------------
 
-See [GSoC 2012 Student Application Template](/GSoC_2012_Student_Application_Template "wikilink").
+See [[GSoC 2012 Student Application Template|GSoC_2012_Student_Application_Template]].
 
 Who will be your backup organization administrator?
 ---------------------------------------------------
@@ -90,4 +90,4 @@ Are you an established or larger organization who would like to vouch for a new 
 
 N/A
 
-[Category:Google Summer of Code 2012](/Category:Google_Summer_of_Code_2012 "wikilink")
+[[Category:Google Summer of Code 2012|Category:Google_Summer_of_Code_2012]]

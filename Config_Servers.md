@@ -51,7 +51,7 @@ How to connect to MySQL server (`tcp` or `socket`).
 
 ### extension
 
-The PHP MySQL extension to use ([`mysql`](/mysql "wikilink") or [`mysqli`](/mysqli "wikilink")).
+The PHP MySQL extension to use ([[`mysql`|mysql]] or [[`mysqli`|mysqli]]).
 
 `$cfg['Servers'][$i]['extension'] = 'mysqli';`
 
@@ -65,7 +65,7 @@ Use compressed protocol for the MySQL connection (requires PHP &gt;= 4.3.0)
 
 ### controluser
 
-MySQL control user settings (this user must have read-only access to the "mysql/user" and "mysql/db" tables). The [controluser](/controluser "wikilink") is also used for all relational features ([pmadb](/pmadb "wikilink")).
+MySQL control user settings (this user must have read-only access to the "mysql/user" and "mysql/db" tables). The [[controluser|controluser]] is also used for all relational features ([[pmadb|pmadb]]).
 
 `$cfg['Servers'][$i]['controluser'] = root;`
 
@@ -83,7 +83,7 @@ Permits to use an alternate port to connect to the host that holds the configura
 
 ### auth_type
 
-Authentication method used to authenticate users (`config`, `http`, `signon`, or `cookie`), see [authentication methods](/auth_types "wikilink").
+Authentication method used to authenticate users (`config`, `http`, `signon`, or `cookie`), see [[authentication methods|auth_types]].
 
 `$cfg['Servers'][$i]['auth_type'] = 'config';`
 
@@ -91,7 +91,7 @@ Authentication method used to authenticate users (`config`, `http`, `signon`, or
 
 ### auth_http_realm
 
-When using [auth_type](/auth_type "wikilink") = 'http', this field allows to define a custom HTTP Basic Auth Realm which will be displayed to the user. If not explicitly specified in your configuration, a string combined of "phpMyAdmin " and either $cfg\['Servers'\]\[$i\]\['verbose'\] or $cfg\['Servers'\]\[$i\]\['host'\] will be used.
+When using [[auth_type|auth_type]] = 'http', this field allows to define a custom HTTP Basic Auth Realm which will be displayed to the user. If not explicitly specified in your configuration, a string combined of "phpMyAdmin " and either $cfg\['Servers'\]\[$i\]\['verbose'\] or $cfg\['Servers'\]\[$i\]\['host'\] will be used.
 
 `$cfg_['Servers'][$i]['auth_http_realm'] = '';`
 
@@ -121,7 +121,7 @@ Allow attempt to log in without password when a login with password fails. This 
 
 ### only_db
 
-If set to a db-name, only this db is displayed in left frame. It may also be an array of db-names, where sorting order is relevant. For example: `$cfg['Servers'][$i]['only_db']` `=` `array('db1',` `'db2');`. This does not replace using proper privilege rules on the MySQL server - it only hides the database in the [navigation frame](/navigation_frame "wikilink"). Since phpMyAdmin 2.2.1, this/these database(s) name(s) may contain MySQL wildcards characters (`_` and `%`); if you want to use literal instances of these characters, escape them (i.e. use `my_db` and not `my_db`).
+If set to a db-name, only this db is displayed in left frame. It may also be an array of db-names, where sorting order is relevant. For example: `$cfg['Servers'][$i]['only_db']` `=` `array('db1',` `'db2');`. This does not replace using proper privilege rules on the MySQL server - it only hides the database in the [[navigation frame|navigation_frame]]. Since phpMyAdmin 2.2.1, this/these database(s) name(s) may contain MySQL wildcards characters (`_` and `%`); if you want to use literal instances of these characters, escape them (i.e. use `my_db` and not `my_db`).
 
 If you want to have certain databases at the top, but don't care about the others, you do not need to specify all other databases. Use: `$cfg['Servers'][$i]['only_db']` `=` `array('db3',` `'db4',` `'*');` instead to tell phpMyAdmin that it should display db3 and db4 on top, and the rest in alphabetic order.
 
@@ -145,19 +145,19 @@ Verbose name for this host - leave blank to show the hostname
 
 ### pmadb
 
-Database used for [relations](/relation "wikilink"), [bookmarks](/bookmark "wikilink"), and PDF features (see scripts/create_tables.sql). See [pmadb](/pmadb "wikilink") for complete information. Leave blank for no support DEFAULT: 'phpmyadmin'
+Database used for [[relations|relation]], [[bookmarks|bookmark]], and PDF features (see scripts/create_tables.sql). See [[pmadb|pmadb]] for complete information. Leave blank for no support DEFAULT: 'phpmyadmin'
 
 `$cfg['Servers'][$i]['pmadb'] = '';`
 
 ### bookmarktable
 
-Bookmark table - leave blank for no [bookmark](/bookmark "wikilink") support DEFAULT: 'pma_bookmark'
+Bookmark table - leave blank for no [[bookmark|bookmark]] support DEFAULT: 'pma_bookmark'
 
 `$cfg['Servers'][$i]['bookmarktable'] = '';`
 
 ### relation
 
-Table to describe the [relation](/relation "wikilink") between links (more information in Documentation.html) - leave blank for no relation-links support DEFAULT: 'pma_relation'
+Table to describe the [[relation|relation]] between links (more information in Documentation.html) - leave blank for no relation-links support DEFAULT: 'pma_relation'
 
 `$cfg['Servers'][$i]['relation'] = '';`
 
@@ -227,7 +227,7 @@ Table to store users and their assingnment to different user groups - leave blan
 
 ### tracking
 
-Table to store [version/change tracking](/Change_tracking "wikilink") data - leave blank to disable DEFAULT: 'pma_tracking'
+Table to store [[version/change tracking|Change_tracking]] data - leave blank to disable DEFAULT: 'pma_tracking'
 
 `$cfg['Servers'][$i]['tracking'] = '';`
 
@@ -269,7 +269,7 @@ Whether a DROP DATABASE IF EXISTS statement will be added as first line to the l
 
 ### userconfig
 
-Table to store user preferences -- allows users to set most preferences by themselves and store them in the [phpMyAdmin configuration storage database](/pmadb "wikilink").
+Table to store user preferences -- allows users to set most preferences by themselves and store them in the [[phpMyAdmin configuration storage database|pmadb]].
 
 If you don't allow for storing preferences in pmadb, users can still personalize phpMyAdmin, but settings will be saved in browser's local storage, or, it is is unavailable, until the end of session. DEFAULT: 'pma_userconfig'
 
@@ -283,7 +283,7 @@ Table in which to store information for the designer feature. DEFAULT: 'pma_desi
 
 ### MaxTableUiprefs
 
-Maximum number of records saved in [table_uiprefs](/Config#table_uiprefs "wikilink").
+Maximum number of records saved in [[table_uiprefs|Config#table_uiprefs]].
 
 `$cfg['Servers'][$i]['MaxTableUiprefs'] = 100;`
 
@@ -307,7 +307,7 @@ Whether to allow logins without a password. The default value of false for this 
 
 ### AllowNoPasswordRoot
 
-By popular request, this directive will be replaced by [`AllowNoPassword`](/#AllowNoPassword "wikilink") in future versions (starting with 3.2.0).
+By popular request, this directive will be replaced by [[`AllowNoPassword`|#AllowNoPassword]] in future versions (starting with 3.2.0).
 
 Whether to allow access to root user without password. The default value of false for this parameter prevents unintended access to a MySQL server with was left with an empty password for root.
 
@@ -401,7 +401,7 @@ Name of PHP script to be sources and executed to obtain login credentials. This 
 
 ### SignonSession
 
-Name of session which will be used for signon authentication method, see [authentication types](/auth_types#signon "wikilink") for an example. Avoid using session name `phpMyAdmin`. Takes effect only if [ SignonScript](Config#SignonScript "wikilink") is not configured.
+Name of session which will be used for signon authentication method, see [[authentication types|auth_types#signon]] for an example. Avoid using session name `phpMyAdmin`. Takes effect only if [ SignonScript](Config#SignonScript "wikilink") is not configured.
 
 ` $cfg['Servers'][$i]['SignonSession'] = '';`
 

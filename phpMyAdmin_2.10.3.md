@@ -16,4 +16,4 @@ Release Notes
 -   + \[lang\] Russian revision, thanks to Victor Volkov and the users of php-myadmin.ru
 -   - Do not try to delete an internal relation if we just deleted an InnoDB one
 
-[Category:History](/Category:History "wikilink") [Category:Releases](/Category:Releases "wikilink") [Category:News](/Category:News "wikilink")
+[[Category:History|Category:History]] [[Category:Releases|Category:Releases]] [[Category:News|Category:News]]

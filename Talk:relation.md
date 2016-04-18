@@ -4,5 +4,5 @@ does anybody know whether it is possible to export the diagram produced with des
 there isn't any inf in both wiki and documentation
 
 
-This is being discussed [here](http://sourceforge.net/forum/message.php?msg_id=4789045), presumably by the same person who posted it here. --[Ibennetch](/User:Ibennetch "wikilink") 23:00, 22 February 2008 (CET)
+This is being discussed [here](http://sourceforge.net/forum/message.php?msg_id=4789045), presumably by the same person who posted it here. --[[Ibennetch|User:Ibennetch]] 23:00, 22 February 2008 (CET)
 

@@ -148,4 +148,4 @@ In this case, the only two parameters passed to some_url.php are *some_var* and 
 
 ### Escaping SQL output
 
-[Category:Devel](/Category:Devel "wikilink")
+[[Category:Devel|Category:Devel]]

@@ -16,34 +16,34 @@ thanks
 Jon
 
 
-It seems like the session.save_path in your php.ini is set to a dir to which php is not allowed to write to (maybe by a faulty installer), see [Requirements](/Requirements "wikilink") (point 7) and learn more from <http://php.net> . Please ask your questions in the help forums next time, see links on the main page of this wiki. --[windkiel](/User:Jwind "wikilink") 23:49, 7 January 2008 (CET)
+It seems like the session.save_path in your php.ini is set to a dir to which php is not allowed to write to (maybe by a faulty installer), see [[Requirements|Requirements]] (point 7) and learn more from <http://php.net> . Please ask your questions in the help forums next time, see links on the main page of this wiki. --[[windkiel|User:Jwind]] 23:49, 7 January 2008 (CET)
 
 <!-- -->
 
 
 
-current PHP versions do not require session.save_path to be set. --[Sebastian Mendel](/User:Cybot "wikilink") 10:27, 8 January 2008 (CET)
+current PHP versions do not require session.save_path to be set. --[[Sebastian Mendel|User:Cybot]] 10:27, 8 January 2008 (CET)
 
 <!-- -->
 
 
 
-I don't agree on that. If you don't set session.save_path php uses $_ENV\['TMP'\] (user dependent! , see above "JONOSB~1") where php almost never has rights to write to.--[windkiel](/User:Jwind "wikilink") 21:14, 8 January 2008 (CET)
+I don't agree on that. If you don't set session.save_path php uses $_ENV\['TMP'\] (user dependent! , see above "JONOSB~1") where php almost never has rights to write to.--[[windkiel|User:Jwind]] 21:14, 8 January 2008 (CET)
 
 <!-- -->
 
 
 
-edit: my first formulation was not correct. Jon didn't forget to set s.s_p but it is not set properly. --[windkiel](/User:Jwind "wikilink") 02:27, 10 January 2008 (CET)
+edit: my first formulation was not correct. Jon didn't forget to set s.s_p but it is not set properly. --[[windkiel|User:Jwind]] 02:27, 10 January 2008 (CET)
 
 <!-- -->
 
 
 
-IMHO this is a missconfiguration, $_ENV\['TMP'\] should lead to the users TEMP under which the web server is running, if this does not work the webserver is not setup correctly or the user under which the web server runs. And if this is the case a not accessible session folder is the least problem the server will have. PHP is not the only component of a websevrer which could need access to a TEMP directory and configuring each part of the web server independently will lead to more trouble/problems. --[Sebastian Mendel](/User:Cybot "wikilink") 09:50, 9 January 2008 (CET)
+IMHO this is a missconfiguration, $_ENV\['TMP'\] should lead to the users TEMP under which the web server is running, if this does not work the webserver is not setup correctly or the user under which the web server runs. And if this is the case a not accessible session folder is the least problem the server will have. PHP is not the only component of a websevrer which could need access to a TEMP directory and configuring each part of the web server independently will lead to more trouble/problems. --[[Sebastian Mendel|User:Cybot]] 09:50, 9 January 2008 (CET)
 
 
-May be it so - at least by setting session.save_path to a proper value often helps (e.g.,if $_ENV\['TMP'\] isn't set) and can't hurt. Another benefit is that you can avoid that your session gets destroyed by other applications (garbage collection) when you choose a unique foldername. --[windkiel](/User:Jwind "wikilink") 23:17, 9 January 2008 (CET)
+May be it so - at least by setting session.save_path to a proper value often helps (e.g.,if $_ENV\['TMP'\] isn't set) and can't hurt. Another benefit is that you can avoid that your session gets destroyed by other applications (garbage collection) when you choose a unique foldername. --[[windkiel|User:Jwind]] 23:17, 9 January 2008 (CET)
 
-please use forum or mailing list to discuss problems, probbaly your permissions are not setup correctly. --[Sebastian Mendel](/User:Cybot "wikilink") 10:27, 8 January 2008 (CET)
+please use forum or mailing list to discuss problems, probbaly your permissions are not setup correctly. --[[Sebastian Mendel|User:Cybot]] 10:27, 8 January 2008 (CET)
 

@@ -1,4 +1,4 @@
-Here an example [`config.inc.php`](/config.inc.php "wikilink") for use with multiple servers:
+Here an example [[`config.inc.php`|config.inc.php]] for use with multiple servers:
 
 `<?php `
 `$cfg['blowfish_secret']='multiServerExample70518';`
@@ -27,4 +27,4 @@ Here an example [`config.inc.php`](/config.inc.php "wikilink") for use with mult
 `// further general options ...`
 `?>`
 
-More simple example `config.inc.php` files are provided on the [Quick Install](/Quick_Install#Manually "wikilink") page.
+More simple example `config.inc.php` files are provided on the [[Quick Install|Quick_Install#Manually]] page.

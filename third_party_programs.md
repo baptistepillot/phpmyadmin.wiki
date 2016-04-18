@@ -18,10 +18,10 @@ Importing/Exporting
 
 ### BigDump
 
-Import large [SQL](/SQL "wikilink") files, work around the PHP size limit (though phpMyAdmin also tries to do so). BigDump can handle only complete inserts. <http://www.ozerov.de/bigdump.php>
+Import large [[SQL|SQL]] files, work around the PHP size limit (though phpMyAdmin also tries to do so). BigDump can handle only complete inserts. <http://www.ozerov.de/bigdump.php>
 
 ### db_backup
 
-Automated [SQL](/SQL "wikilink") backups. <http://restkultur.ch/personal/wolf/scripts/db_backup/>
+Automated [[SQL|SQL]] backups. <http://restkultur.ch/personal/wolf/scripts/db_backup/>
 
-[Category:MySQL](/Category:MySQL "wikilink")
+[[Category:MySQL|Category:MySQL]]

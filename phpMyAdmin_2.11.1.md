@@ -21,4 +21,4 @@ Fixes:
 -   patch \#1787915 Avoid CSS reloading on every click, thanks to Juergen Wind
 -   bug \#1798627 \[GUI\] Wrong storage engine displayed
 
-[Category:History](/Category:History "wikilink") [Category:Releases](/Category:Releases "wikilink") [Category:News](/Category:News "wikilink")
+[[Category:History|Category:History]] [[Category:Releases|Category:Releases]] [[Category:News|Category:News]]

@@ -7,13 +7,13 @@ While every effort is made to keep both this document and the phpMyAdmin applica
 auth_type http or cookie
 -------------------------
 
--   In a shared server environment where others could potentially read your [config.inc.php](/config.inc.php "wikilink"), you should use [auth_type](/Config#auth_type "wikilink") `cookie` or `http`. If you were to use `config`, other users may be able to read your password from `config.inc.php`; with cookie and http that information is not stored in the file.
+-   In a shared server environment where others could potentially read your [[config.inc.php|config.inc.php]], you should use [[auth_type|Config#auth_type]] `cookie` or `http`. If you were to use `config`, other users may be able to read your password from `config.inc.php`; with cookie and http that information is not stored in the file.
 -   `auth_type` `config` automatically logs a user in to the server using whatever log in name and password are in `config.inc.php`. If an unauthorized user is able to guess the location of your phpMyAdmin, they could gain access. Again, http or cookies is preferred for this setting.
 
 Limit access to library files
 -----------------------------
 
-Most webservers (Apache, IIS, and others) provide a means to limit access to certain files and directories (for example, with Apache [.htaccess](/.htaccess "wikilink") files). You should deny access to the `./libraries` subdirectory as a security precaution.
+Most webservers (Apache, IIS, and others) provide a means to limit access to certain files and directories (for example, with Apache [[.htaccess|.htaccess]] files). You should deny access to the `./libraries` subdirectory as a security precaution.
 
 Permissions: config.inc.php, ./scripts, etc
 -------------------------------------------
@@ -38,4 +38,4 @@ Properly securing MySQL is beyond the scope of this article, but here are some t
 -   Many MySQL installations install with an anonymous user which has limited permissions. It may be desirable to remove that user.
 -   Many MySQL installations install with a root user that has an empty password. You should change the password to one that is sufficiently long and complex.
 
-[Category:Security](/Category:Security "wikilink")
+[[Category:Security|Category:Security]]

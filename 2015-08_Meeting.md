@@ -1,11 +1,11 @@
-See also the [2015-08 Meeting IRC Log](/2015-08_Meeting_IRC_Log "wikilink")
+See also the [[2015-08 Meeting IRC Log|2015-08_Meeting_IRC_Log]]
 
 Add support for xz compression
 ------------------------------
 
 ### Agenda
 
-Revisit [2015-04_Meeting\#RFE_Add_support_for_xz_compression](/2015-04_Meeting#RFE_Add_support_for_xz_compression "wikilink"). Has there been any update on the status of the xz PHP module?
+Revisit [[2015-04_Meeting\#RFE_Add_support_for_xz_compression|2015-04_Meeting#RFE_Add_support_for_xz_compression]]. Has there been any update on the status of the xz PHP module?
 
 ### Meeting
 
@@ -71,7 +71,7 @@ Newbie issues
 
 ### Agenda
 
-How about tagging some issues which look easy to fix for newbies? I sometimes get questions about such issue and try to find one, but tagging them while receiving might be better approach. The [Tasks_for_junior_developers](/Tasks_for_junior_developers "wikilink") contains no useful information for newbies at all...
+How about tagging some issues which look easy to fix for newbies? I sometimes get questions about such issue and try to find one, but tagging them while receiving might be better approach. The [[Tasks_for_junior_developers|Tasks_for_junior_developers]] contains no useful information for newbies at all...
 
 --[Nijel](https://github.com/Nijel) 15:36, 11 August 2015 (CEST)
 
@@ -79,4 +79,4 @@ How about tagging some issues which look easy to fix for newbies? I sometimes ge
 
 We'll assign a "newbie" tag to easy and not urgent issues. The team should not fix them, but we'll see what happens (if no newbie works on them, we might revisit the tag).
 
-[Category: Meetings](/Category:_Meetings "wikilink")
+[[Category: Meetings|Category:_Meetings]]

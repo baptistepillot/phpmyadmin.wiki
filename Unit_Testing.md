@@ -10,7 +10,7 @@ PHP Unit
 
 ### Setup
 
-See: [TestingEnvironment](/TestingEnvironment "wikilink")
+See: [[TestingEnvironment|TestingEnvironment]]
 
 ### Configuration files
 
@@ -106,4 +106,4 @@ The following class hierarchy is used:
     -   PmaTestCase
         -   PmaMessageTest
 
-[Unit testing](/Category:Devel "wikilink")
+[[Unit testing|Category:Devel]]

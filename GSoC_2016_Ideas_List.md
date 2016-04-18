@@ -1,6 +1,6 @@
 List of ideas for Google Summer of Code 2016. Our development efforts aim towards the release of phpMyAdmin 4.7.
 
-For details about participating in the Summer of Code for the phpMyAdmin project, please refer to our [GSoC 2016 Applicant Guide](/GSoC_2016_Applicant_Guide "wikilink").
+For details about participating in the Summer of Code for the phpMyAdmin project, please refer to our [[GSoC 2016 Applicant Guide|GSoC_2016_Applicant_Guide]].
 
 Possible mentors are listed for each idea; however, *mentors generally do not wish to help a student drafting his proposal*. You can use the phpmyadmin-devel mailing list to ask *specific questions* about these ideas.
 
@@ -45,7 +45,7 @@ In the current visual builder, there is a gear icon that call an options dialog 
 
 -   <https://github.com/phpmyadmin/phpmyadmin/issues/6317>
 
-Mentor: [User:Ibennetch](/User:Ibennetch "wikilink")?
+Mentor: [[User:Ibennetch|User:Ibennetch]]?
 
 Enhancements collection B
 -------------------------
@@ -78,7 +78,7 @@ Enhancements collection B
 
 -   <https://github.com/phpmyadmin/phpmyadmin/issues/11565>
 
-Mentor: [User:Ibennetch](/User:Ibennetch "wikilink")
+Mentor: [[User:Ibennetch|User:Ibennetch]]
 
 Error reporting server
 ----------------------
@@ -96,7 +96,7 @@ See it's code at <https://github.com/phpmyadmin/error-reporting-server/>
 
 Requirements: PHP and MySQL knowledge, CakePHP experience welcome.
 
-Mentor: [User:Nijel](/User:Nijel "wikilink")
+Mentor: [[User:Nijel|User:Nijel]]
 
 Selenium testsuite
 ------------------
@@ -113,7 +113,7 @@ phpMyAdmin already has quite good testsuite, but we really lack in browser based
 
 The goal is to make the testsuite reliable so that it can be run on every commit.
 
-Mentor: [User:Nijel](/User:Nijel "wikilink")
+Mentor: [[User:Nijel|User:Nijel]]
 
 Download customization
 ----------------------
@@ -126,7 +126,7 @@ Currently we offer two download sets - English or all languages. However there m
 
 There are already some parts of phpMyAdmin which can be safely removed: <http://docs.phpmyadmin.net/en/latest/faq.html#how-can-i-reduce-the-installed-size-of-phpmyadmin-on-disk>
 
-Mentor: [User:Nijel](/User:Nijel "wikilink")
+Mentor: [[User:Nijel|User:Nijel]]
 
 Theme generator
 ---------------
@@ -135,7 +135,7 @@ This would be a tool that automates and/or makes easier the task of creating the
 
 Note that actually creating themes is not generally approved by Google as part of GSoC, so if you have a great idea for a standalone theme it probably will not make a good GSoC project.
 
-Possible mentors: [User:Ibennetch](/User:Ibennetch "wikilink")
+Possible mentors: [[User:Ibennetch|User:Ibennetch]]
 
 Codebase refactoring towards MVC
 --------------------------------
@@ -157,7 +157,7 @@ This project is open-ended, so, you are welcome to approach things differently. 
 
 \[1\] <https://wiki.phpmyadmin.net/pma/Feasibility_assessment_for_MVC_architecture>
 
-Mentor: [User:Zixtor](/User:Zixtor "wikilink")
+Mentor: [[User:Zixtor|User:Zixtor]]
 
 Your idea
 ---------
@@ -166,4 +166,4 @@ None of above did attract you? Feel free to come up with your own idea, you can 
 
 Please note that the project is supposed to take the whole summer, so you will most likely have to combine several enhancement requests to get a big enough project.
 
-[Category:Google Summer of Code 2016](/Category:Google_Summer_of_Code_2016 "wikilink")
+[[Category:Google Summer of Code 2016|Category:Google_Summer_of_Code_2016]]

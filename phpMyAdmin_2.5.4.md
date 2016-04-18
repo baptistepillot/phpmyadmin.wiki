@@ -44,4 +44,4 @@ Release notes
 -   Safari and fonts
 -   scratchboard PDF editor and switching paper sizes
 
-[Category:History](/Category:History "wikilink") [Category:Releases](/Category:Releases "wikilink")
+[[Category:History|Category:History]] [[Category:Releases|Category:Releases]]

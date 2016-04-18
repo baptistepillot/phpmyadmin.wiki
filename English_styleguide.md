@@ -27,4 +27,4 @@ When referring to a software program, we always use the proper name and official
 -   MySQL
 -   PHP
 
-[Category:Devel](/Category:Devel "wikilink") [Category:Documentation](/Category:Documentation "wikilink")
+[[Category:Devel|Category:Devel]] [[Category:Documentation|Category:Documentation]]

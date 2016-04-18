@@ -1,3 +1,3 @@
-See also [User_Guide\#Transformations](/User_Guide#Transformations "wikilink").
+See also [[User_Guide\#Transformations|User_Guide#Transformations]].
 
-[Category:Feature](/Category:Feature "wikilink")
+[[Category:Feature|Category:Feature]]

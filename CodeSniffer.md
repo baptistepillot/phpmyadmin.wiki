@@ -126,4 +126,4 @@ Documentation
 -   PHPCS in NetBeans tutorial <http://www.amaxus.com/cms-blog/coding-standards-netbeans-php-codesniffer>
 -   PHPCS in Eclipse tutorial <http://www.websitefactors.co.uk/php/2011/10/installing-php-codesniffer-properly-in-eclipse/>
 
-[C](/Category:Devel "wikilink")
+[[C|Category:Devel]]

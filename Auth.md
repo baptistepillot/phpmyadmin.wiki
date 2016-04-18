@@ -30,4 +30,4 @@ authFails()
 
 Called when authentication against MySQL fails. At the end it should call `auth()`, but meanwhile it could check for cause of failure (check `libraries/plugins/auth/AuthenticationCookie.class.php` for example) and show some meaningful error messages to user.
 
-[A](/Category:Devel "wikilink")
+[[A|Category:Devel]]

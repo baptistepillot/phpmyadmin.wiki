@@ -15,4 +15,4 @@ Release notes
 -   verification on encrypted zip files;
 -   security fixes.
 
-[Category:History](/Category:History "wikilink") [Category:Releases](/Category:Releases "wikilink") [Category:News](/Category:News "wikilink")
+[[Category:History|Category:History]] [[Category:Releases|Category:Releases]] [[Category:News|Category:News]]

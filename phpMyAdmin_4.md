@@ -1,4 +1,4 @@
-This page shows the feature list for phpMyAdmin 4. This is a base for discussion. Some ideas for [version 3](/phpMyAdmin_3 "wikilink") could be reused.
+This page shows the feature list for phpMyAdmin 4. This is a base for discussion. Some ideas for [[version 3|phpMyAdmin_3]] could be reused.
 
 Roadmap
 -------
@@ -18,7 +18,7 @@ and &lt;?php&gt; mix will be cleaned up in the process. The
 <html>
 output will be moved to lib/include files which can be called by either the index page or by the specific files (which can still be referenced seperately).
 
-[More details](/Remove_frames "wikilink").
+[[More details|Remove_frames]].
 
 ### OOP
 
@@ -32,4 +32,4 @@ Table browsing is used in several parts. It will be rewritten and used more cons
 
 We like the feature and the interface, but it doesn't work in some case (big tables, on tables with no indexes). Rewriting the functionality can be a GSoC project. A FAQ item will be created mentioning the restrictions of the current db sync feature, until the feature is rewritten, tables with no indexes wont be fixed.
 
-[phpMyAdmin 4](/Category:Devel "wikilink")
+[[phpMyAdmin 4|Category:Devel]]

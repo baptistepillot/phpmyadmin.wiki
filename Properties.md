@@ -1,4 +1,4 @@
-[I](/Category:Devel "wikilink")
+[[I|Category:Devel]]
 
 The properties system is based on the Composite design pattern which allows groups of objects to be treated as independent items, facilitating the group operations that need to be done (an operation on the group can reach the whole group subtree).
 

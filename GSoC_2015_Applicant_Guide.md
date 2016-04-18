@@ -1,6 +1,6 @@
 If you want to participate in GSoC 2015 as a student, you should do your best to persuade us that you are the best candidate.
 
-Hopefully, your involvement will continue after GSoC. Refer to [GSoC 2015 After the Summer](/GSoC_2015_After_the_Summer "wikilink") to see what could happen.
+Hopefully, your involvement will continue after GSoC. Refer to [[GSoC 2015 After the Summer|GSoC_2015_After_the_Summer]] to see what could happen.
 
 Have time during summer
 -----------------------
@@ -14,11 +14,11 @@ Get involved with phpMyAdmin
 
 We accept only people who have already contributed some code to phpMyAdmin and are active on the [phpmyadmin-devel](https://lists.sourceforge.net/mailman/listinfo/phpmyadmin-devel) mailing list. So you should get in touch with us as soon as possible, look at existing bug reports or feature requests and try to fix/implement some of them. Please do not submit code containing an implementation of what you intend to work on during the summer.
 
-The preferred way to make a contribution is to fork our code on Github (see [Git\#Forking_on_Github](/Git#Forking_on_Github "wikilink")), fix some bug or implement a feature, and open pull request. You will receive feedback on your code, most likely with suggestions for improvements and you can improve your knowledge of tools we use and our coding standards before GSoC starts.
+The preferred way to make a contribution is to fork our code on Github (see [[Git\#Forking_on_Github|Git#Forking_on_Github]]), fix some bug or implement a feature, and open pull request. You will receive feedback on your code, most likely with suggestions for improvements and you can improve your knowledge of tools we use and our coding standards before GSoC starts.
 
-In addition to the Google deadline for the submission of your project proposal/application, the deadline for submitting your patch(es) is a week later (see [GSoC timeline](/#Be_familiar_with_the_GSoC_timeline "wikilink") below). We will evaluate student patches as part of our student ranking process.
+In addition to the Google deadline for the submission of your project proposal/application, the deadline for submitting your patch(es) is a week later (see [[GSoC timeline|#Be_familiar_with_the_GSoC_timeline]] below). We will evaluate student patches as part of our student ranking process.
 
-More details about developing phpMyAdmin are available at <http://www.phpmyadmin.net/home_page/improve.php>. See also [Tasks for junior developers](/Tasks_for_junior_developers "wikilink").
+More details about developing phpMyAdmin are available at <http://www.phpmyadmin.net/home_page/improve.php>. See also [[Tasks for junior developers|Tasks_for_junior_developers]].
 
 Be familiar with the GSoC timeline
 ----------------------------------
@@ -33,13 +33,13 @@ Official GSoC information is available at <http://www.google-melange.com/>. The 
 Write a good proposal
 ---------------------
 
-The proposal represents yourself, so take care and write a good one. Use our [template](/GSoC_2015_Student_Application_Template "wikilink") (it should be automatically used in [Google Summer of Code site](http://google-melange.com/)), fill in all fields and describe the project as much as you can.
+The proposal represents yourself, so take care and write a good one. Use our [[template|GSoC_2015_Student_Application_Template]] (it should be automatically used in [Google Summer of Code site](http://google-melange.com/)), fill in all fields and describe the project as much as you can.
 
 Choosing a good title and summary also helps a lot, as it makes your proposal easily recognizable among others.
 
 The schedule and list of deliverables is also crucial, because it will be used for your evaluation during the project. If you fail to properly list those, your mentor might expect you to do more work and you will not pass the evaluation.
 
-Don't be afraid of submitting multiple quality proposals, the most exposed ideas from our [ideas list](/GSoC_2015_Ideas_List "wikilink") usually receive several proposals and we choose only one. So having a backup proposal is a good idea.
+Don't be afraid of submitting multiple quality proposals, the most exposed ideas from our [[ideas list|GSoC_2015_Ideas_List]] usually receive several proposals and we choose only one. So having a backup proposal is a good idea.
 
 Submit early and monitor comments to your proposal
 --------------------------------------------------
@@ -53,16 +53,16 @@ There is no need to email the phpmyadmin-devel mailing list or your potential me
 Learn the technologies we use
 -----------------------------
 
-We use [Git](/Git "wikilink") for managing source code, GitHub is our storage for the Git and used for pull requests and code review and SourceForge.net trackers for tracking bugs/feature requests. You're expected to use these during summer project, so you should know how to use them.
+We use [[Git|Git]] for managing source code, GitHub is our storage for the Git and used for pull requests and code review and SourceForge.net trackers for tracking bugs/feature requests. You're expected to use these during summer project, so you should know how to use them.
 
-We also use Jenkins and Travis for [Continuous Integration](/Continuous_Integration "wikilink") : running tests, checking coding style, ... It will be useful to get familiar with those tools and their reports as it will help you to write code that integrates well with the current codebase.
+We also use Jenkins and Travis for [[Continuous Integration|Continuous_Integration]] : running tests, checking coding style, ... It will be useful to get familiar with those tools and their reports as it will help you to write code that integrates well with the current codebase.
 
 Links
 -----
 
--   [GSoC 2015 Student Guide](/GSoC_2015_Student_Guide "wikilink") - what you will have to do if you are accepted
--   [GSoC 2015 Ideas List](/GSoC_2015_Ideas_List "wikilink") - ideas you might use to propose a project
+-   [[GSoC 2015 Student Guide|GSoC_2015_Student_Guide]] - what you will have to do if you are accepted
+-   [[GSoC 2015 Ideas List|GSoC_2015_Ideas_List]] - ideas you might use to propose a project
 -   [Summer of Code site](http://www.google-melange.com/gsoc/homepage/google/gsoc2015)
 -   [The DOs and DON’Ts of Google Summer of Code: Student Edition](http://feedproxy.google.com/~r/GoogleOpenSourceBlog/~3/Nl7KY-WMO10/dos-and-donts-of-google-summer-of-code.html) - Some tips for students who want to take part in GSoC
 
-[Category:Google Summer of Code 2015](/Category:Google_Summer_of_Code_2015 "wikilink")
+[[Category:Google Summer of Code 2015|Category:Google_Summer_of_Code_2015]]

@@ -1,4 +1,4 @@
-This release brought [character set](/character_set "wikilink") and MySQL 4.1 support.
+This release brought [[character set|character_set]] and MySQL 4.1 support.
 
 Released September 27, 2004.
 
@@ -7,7 +7,7 @@ Release notes
 
 ### About patch level 3
 
-Version 2.6.0-pl3 fixes [XSS](/XSS "wikilink") vulnerabilities. See the [PMASA-2004-3](https://www.phpmyadmin.net/security/PMASA-2016-13/) security announcement.
+Version 2.6.0-pl3 fixes [[XSS|XSS]] vulnerabilities. See the [PMASA-2004-3](https://www.phpmyadmin.net/security/PMASA-2016-13/) security announcement.
 
 ### About patch level 2
 
@@ -19,7 +19,7 @@ Version 2.6.0-pl1 fixes a problem that prevents using 2.6.0 under PHP 4.1.x and 
 
 ### Upgrade note
 
-If you are using MySQL 4.1.2 or later, the [pmadb](/pmadb "wikilink") must be in [UTF-8](/UTF-8 "wikilink"). See Linked-tables infrastructure in Documentation.html for a way to correctly create the pmadb, or upgrade it.
+If you are using MySQL 4.1.2 or later, the [[pmadb|pmadb]] must be in [[UTF-8|UTF-8]]. See Linked-tables infrastructure in Documentation.html for a way to correctly create the pmadb, or upgrade it.
 
 ### Improvements
 
@@ -29,14 +29,14 @@ If you are using MySQL 4.1.2 or later, the [pmadb](/pmadb "wikilink") must be in
 -   Improved support for character sets
 -   Support for UTF-8 databases under MySQL 4.1
 -   Site-configurable header and footer
--   [export](/export "wikilink"):
+-   [[export|export]]:
     -   can add custom text to SQL export headers
     -   support for IF NOT EXISTS
     -   support for INSERT IGNORE and UPDATE IGNORE
     -   use unbuffered queries
-    -   enclosing [SQL](/SQL "wikilink") export in a transaction
+    -   enclosing [[SQL|SQL]] export in a transaction
     -   selective row export
-    -   improved [ANSI](/ANSI "wikilink") compatibility
+    -   improved [[ANSI|ANSI]] compatibility
 -   Operations: now copy table defaults to "structure and data"
 -   Operations: database renaming
 -   Editing: option "Go back to this page"
@@ -105,7 +105,7 @@ If you are using MySQL 4.1.2 or later, the [pmadb](/pmadb "wikilink") must be in
 -   Interface: Icons not displayed for index management
 -   Problem when the query contains quotes
 -   Wrong detection of the CREATE privilege
--   Problem when the [bookmarks](/bookmark "wikilink") table does not exist
+-   Problem when the [[bookmarks|bookmark]] table does not exist
 -   Password error when copying a user
 -   Search page and empty VARCHAR column
 -   IIS crash: header problem
@@ -195,4 +195,4 @@ If you are using MySQL 4.1.2 or later, the [pmadb](/pmadb "wikilink") must be in
 -   (pl3) Security fixes for multiple XSS vulnerabilities
 -   (pl3) Illegal mix of collations for converted strings
 
-[Category:History](/Category:History "wikilink") [Category:Releases](/Category:Releases "wikilink")
+[[Category:History|Category:History]] [[Category:Releases|Category:Releases]]

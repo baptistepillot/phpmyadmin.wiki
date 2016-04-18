@@ -126,4 +126,4 @@ Separate SQL Query window (querywindow.php & js/querywindow.js)
 -   Use jQueryUI's Tabs and re-build the HTML for this page
 -   If necessary, refactor some functions from js/querywindow.js
 
-[Category:Google Summer of Code 2010](/Category:Google_Summer_of_Code_2010 "wikilink") [Category: AJAX](/Category:_AJAX "wikilink")
+[[Category:Google Summer of Code 2010|Category:Google_Summer_of_Code_2010]] [[Category: AJAX|Category:_AJAX]]

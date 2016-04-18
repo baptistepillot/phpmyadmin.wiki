@@ -20,7 +20,7 @@ All repositories are also exported using git server:
 Merging different branches
 --------------------------
 
-See [Git\#Merging_translations](/Git#Merging_translations "wikilink").
+See [[Git\#Merging_translations|Git#Merging_translations]].
 
 Conflict resolution
 -------------------
@@ -35,4 +35,4 @@ In case po files can not be automatically merged, you need to manually fix possi
 `git commit`
 `git push`
 
-[Category:Devel](/Category:Devel "wikilink") [Category:Translating](/Category:Translating "wikilink")
+[[Category:Devel|Category:Devel]] [[Category:Translating|Category:Translating]]

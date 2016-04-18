@@ -1,7 +1,7 @@
-In [phpMyAdmin](/phpMyAdmin "wikilink") you can keep a history log of executed [SQL](/SQL "wikilink") statements called **SQL history**. This requires you set up [pmadb](/pmadb "wikilink").
+In [[phpMyAdmin|phpMyAdmin]] you can keep a history log of executed [[SQL|SQL]] statements called **SQL history**. This requires you set up [[pmadb|pmadb]].
 
-Requires: [Config\#pmadb](/Config#pmadb "wikilink"), [Config\#history](/Config#history "wikilink")
+Requires: [[Config\#pmadb|Config#pmadb]], [[Config\#history|Config#history]]
 
-See also: [Config\#QueryHistoryDB](/Config#QueryHistoryDB "wikilink"), [Config\#QueryWindowDefTab](/Config#QueryWindowDefTab "wikilink"), [Config\#QueryHistoryMax](/Config#QueryHistoryMax "wikilink")
+See also: [[Config\#QueryHistoryDB|Config#QueryHistoryDB]], [[Config\#QueryWindowDefTab|Config#QueryWindowDefTab]], [[Config\#QueryHistoryMax|Config#QueryHistoryMax]]
 
-[Category:Feature](/Category:Feature "wikilink")
+[[Category:Feature|Category:Feature]]

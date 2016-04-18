@@ -4,7 +4,7 @@ Packaging
 Debian (and Ubuntu, which uses very same package) packaging tries to setup all stuff for you, so following things can be done automatically:
 
 -   Configuration of web server (works for Apache and lighttpd).
--   Creating of [phpMyAdmin configuration storage](/pmadb "wikilink").
+-   Creating of [[phpMyAdmin configuration storage|pmadb]].
 -   Securing setup script.
 
 You can find more details about packaging in [README.Debian](https://aphrodite.kinkhorst.nl/wsvn/debian/phpmyadmin/trunk/debian/README.Debian) (also available in the package as /usr/share/doc/phmyadmin/README.Debian).
@@ -14,7 +14,7 @@ Common problems
 
 ### Failure during installation
 
-You might get failure during installation when you install phpMyAdmin together with MySQL server, because the MySQL server is not yet fully functional and [pmadb](/pmadb "wikilink") can not be created.
+You might get failure during installation when you install phpMyAdmin together with MySQL server, because the MySQL server is not yet fully functional and [[pmadb|pmadb]] can not be created.
 
 To fix this simply reconfigure phpmyadmin package after the installation:
 

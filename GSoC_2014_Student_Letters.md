@@ -12,4 +12,4 @@ Message to rejected students
 
 We're sorry about that, but you were not chosen this year. We had a lot of great applications and we could only choose a few of them. However we encourage you to stay around phpMyAdmin and contribute further. This is especially a good idea if you are considering to participate in next year's Google Summer of Code.
 
-[Category:Google Summer of Code 2014](/Category:Google_Summer_of_Code_2014 "wikilink")
+[[Category:Google Summer of Code 2014|Category:Google_Summer_of_Code_2014]]

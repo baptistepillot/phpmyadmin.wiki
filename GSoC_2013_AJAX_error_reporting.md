@@ -43,11 +43,11 @@ Crash reports may contain, among other relevant information, the following:
 
 -   phpMyAdmin version
 -   Current url
--   [Microhistory](/Microhistory "wikilink") entries
+-   [[Microhistory|Microhistory]] entries
 -   A stack trace
 -   The user-agent string
 -   The current language
--   Whether [configuration storage](/Configuration_storage "wikilink") is installed/active
+-   Whether [[configuration storage|Configuration_storage]] is installed/active
 
 Configuration
 -------------

@@ -19,4 +19,4 @@ To add new translation for phpMyAdmin, you need to invoke:
 
 For the documentaiton, it is enough to add language code into LANGUAGES list in Makefile.
 
-[Category:Devel](/Category:Devel "wikilink") [Category:Translating](/Category:Translating "wikilink")
+[[Category:Devel|Category:Devel]] [[Category:Translating|Category:Translating]]

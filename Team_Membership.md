@@ -1,4 +1,4 @@
-For more information on how to become a team member, see [Becoming Team Member](/Becoming_Team_Member "wikilink").
+For more information on how to become a team member, see [[Becoming Team Member|Becoming_Team_Member]].
 
 Things you should or can do as a phpMyAdmin team member:
 
@@ -12,7 +12,7 @@ If you want to closely follow bug/feature/patches tracker, you're welcome to sub
 Git setup
 ---------
 
-If you face any trouble with git, first check our [Git](/Git "wikilink") wiki page, which contains more information and hints useful for our git workflow. There is also a private git repository for dealing with non-disclosed security issues, see [Git Security](/Git_Security "wikilink").
+If you face any trouble with git, first check our [[Git|Git]] wiki page, which contains more information and hints useful for our git workflow. There is also a private git repository for dealing with non-disclosed security issues, see [[Git Security|Git_Security]].
 
 Web presence
 ------------
@@ -21,4 +21,4 @@ In the website git repository, you are welcome to add yourself to the list of te
 
 In the planet git repository, you can add your blog to be syndicated on [Planet phpMyAdmin](http://planet.phpmyadmin.net/).
 
-[Category:Devel](/Category:Devel "wikilink")
+[[Category:Devel|Category:Devel]]

@@ -36,7 +36,7 @@ Publish a Git repository
 ------------------------
 
 -   Publish your changes immediately in your Git repository.
--   We recommend to use repo.or.cz for sharing code, see [Git\#Publishing_changes_for_merge](/Git#Publishing_changes_for_merge "wikilink").
+-   We recommend to use repo.or.cz for sharing code, see [[Git\#Publishing_changes_for_merge|Git#Publishing_changes_for_merge]].
 -   Write about location of your Git repository to [phpmyadmin-devel](https://lists.sourceforge.net/mailman/listinfo/phpmyadmin-devel) mailing list.
 -   Push every change you've done so that we can track your progress. GSoC has few deadlines, but we want to see your code continuously!
 
@@ -64,4 +64,4 @@ Don't forget documentation
 -   Having documentation for end users is a must, you need to include it in our existing documentation (do not add separate documents).
 -   The documentation should be done as you code, do not keep it on last moment.
 
-[Category:Google Summer of Code 2010](/Category:Google_Summer_of_Code_2010 "wikilink")
+[[Category:Google Summer of Code 2010|Category:Google_Summer_of_Code_2010]]

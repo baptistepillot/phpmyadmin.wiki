@@ -104,4 +104,4 @@ Fixes:
 
 Detailed list of changes is usually available under <http://www.phpmyadmin.net/ChangeLog.txt> or refer to the ChangeLog in the distribution kit.
 
-[Category:History](/Category:History "wikilink") [Category:Releases](/Category:Releases "wikilink") [Category:News](/Category:News "wikilink")
+[[Category:History|Category:History]] [[Category:Releases|Category:Releases]] [[Category:News|Category:News]]

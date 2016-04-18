@@ -1,6 +1,6 @@
 List of ideas for Google Summer of Code 2013. Our development efforts aim towards the release of phpMyAdmin 4.1.
 
-For details about participating in the Summer of Code for the phpMyAdmin project, please refer to our [GSoC 2013 Applicant Guide](/GSoC_2013_Applicant_Guide "wikilink").
+For details about participating in the Summer of Code for the phpMyAdmin project, please refer to our [[GSoC 2013 Applicant Guide|GSoC_2013_Applicant_Guide]].
 
 Possible mentors are listed for each idea; however, *mentors generally do not wish to help a student drafting his proposal*. You can use the phpmyadmin-devel mailing list to ask *specific questions* about these ideas.
 
@@ -15,7 +15,7 @@ Due to the large amount of ongoing refactoring, the major challenge here will be
 
 Requirements: PHP and MySQL knowledge, unit testing experience welcome.
 
-Mentor: [User:Nijel](/User:Nijel "wikilink")
+Mentor: [[User:Nijel|User:Nijel]]
 
 Refactoring: Designer/schema integration
 ----------------------------------------
@@ -29,7 +29,7 @@ This project should at least bring:
 -   Usability of designer (with schema export) without configuring the phpMyAdmin configuration storage
 -   Reduce huge duplication of code in schema handling
 
-Mentor: [User:Nijel](/User:Nijel "wikilink")
+Mentor: [[User:Nijel|User:Nijel]]
 
 Refactoring: SQL executor, Column's structure manipulation
 ----------------------------------------------------------
@@ -40,30 +40,30 @@ The tbl_create.php, tbl_structure.php, tbl_addfield.php and libraries/tbl_proper
 
 The tbl_indexes.php handles the index creation and modification.
 
-Mentor: [User:Lem9](/User:Lem9 "wikilink")
+Mentor: [[User:Lem9|User:Lem9]]
 
 Refactoring: Server view
 ------------------------
 
 The Server view is accessible from the main page and contains links like Databases, Status, Privileges, and so on. The names of the scripts involved begin with "server_". They need refactoring (but some of them already have received some refactoring efforts).
 
-Mentor: [User:Lem9](/User:Lem9 "wikilink")
+Mentor: [[User:Lem9|User:Lem9]]
 
 Synchronize data
 ----------------
 
 The recently removed synchronize feature had many shortcomings, mostly regarding data sync for big tables. However we would like to have first class synchronization support and that would be your task. To prepare yourself for this project, it is suggested to test the removed feature (it was included in 3.5 releases) to find out where original implementation had problems and propose good solution to these in your application.
 
-Mentor: [User:Ruleant](/User:Ruleant "wikilink")
+Mentor: [[User:Ruleant|User:Ruleant]]
 
 AJAX error reporting
 --------------------
 
-Please see: [GSoC_2013_AJAX_error_reporting](/GSoC_2013_AJAX_error_reporting "wikilink")
+Please see: [[GSoC_2013_AJAX_error_reporting|GSoC_2013_AJAX_error_reporting]]
 
-Mentor: [User:Roccivic](/User:Roccivic "wikilink")
+Mentor: [[User:Roccivic|User:Roccivic]]
 
-Co-mentor: [User:Ruleant](/User:Ruleant "wikilink")
+Co-mentor: [[User:Ruleant|User:Ruleant]]
 
 Interface improvements
 ----------------------
@@ -124,7 +124,7 @@ Configurable menus
 
 -   <https://sourceforge.net/p/phpmyadmin/feature-requests/316/>
 
-Mentor: [User:Ibennetch](/User:Ibennetch "wikilink")
+Mentor: [[User:Ibennetch|User:Ibennetch]]
 
 Your idea
 ---------
@@ -133,4 +133,4 @@ None of above did attract you? Feel free to come up with your own idea, you can 
 
 Please note that the project is supposed to take whole summer, so you will most likely have to combine several feature requests to get big enough project.
 
-[Category:Google Summer of Code 2013](/Category:Google_Summer_of_Code_2013 "wikilink")
+[[Category:Google Summer of Code 2013|Category:Google_Summer_of_Code_2013]]

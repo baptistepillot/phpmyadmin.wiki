@@ -23,4 +23,4 @@ Zhang Hao had the task to carry forward codebase improvements this year. The pro
 
 Our successful student from last year, Smita Kumari, has applied for this year's GSoC as well. This time the project was to improve performance and usability of the error reporting server. The project has started very well with focus on upgrading the server to use CakePHP 3. However short after starting this, Smita has been hired by Google, thus she could not no longer participate in the program. Anyway she has managed to complete basic performance improvements and make the error reporting server again usable with the amounts of data we're receiving.
 
-[Category:Google Summer of Code 2015](/Category:Google_Summer_of_Code_2015 "wikilink")
+[[Category:Google Summer of Code 2015|Category:Google_Summer_of_Code_2015]]

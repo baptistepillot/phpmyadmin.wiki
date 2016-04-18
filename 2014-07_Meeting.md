@@ -1,4 +1,4 @@
-See also the [2014-07_Meeting_IRC_Log](/2014-07_Meeting_IRC_Log "wikilink")
+See also the [[2014-07_Meeting_IRC_Log|2014-07_Meeting_IRC_Log]]
 
 Vote for covering some of GSoC reunion expenses
 -----------------------------------------------
@@ -24,7 +24,7 @@ Security coordinator and team
 
 ### Agenda
 
-Michal has stepped down from the security coordinator role (for now). It's time to find a replacement and to discuss about the security team mailing list. Details about the security tasks are on [Security Of phpMyAdmin](/Security_Of_phpMyAdmin "wikilink").
+Michal has stepped down from the security coordinator role (for now). It's time to find a replacement and to discuss about the security team mailing list. Details about the security tasks are on [[Security Of phpMyAdmin|Security_Of_phpMyAdmin]].
 
 --[Lem9](https://github.com/Lem9) 16:42, 8 July 2014 (CEST)
 
@@ -43,4 +43,4 @@ Marc asks about the next team meeting; we had previously discussed possibly atte
 
 Both are still "on the table" but we don't need to vote today about where to go. We'll attempt to restart discussion on the team mailing list, although some dates aren't yet set which makes it difficult to plan.
 
-[Category:Meetings](/Category:Meetings "wikilink")
+[[Category:Meetings|Category:Meetings]]

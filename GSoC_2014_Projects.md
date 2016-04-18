@@ -7,7 +7,7 @@ Project, Interface Improvements, aims at improving the phpMyAdmin web interface 
 
 Student: **Ashutosh Dhundhara**
 
-Mentor: [User:Lem9](/User:Lem9 "wikilink")
+Mentor: [[User:Lem9|User:Lem9]]
 
 Blog: <http://ashutoshdhundhara.wordpress.com/>
 
@@ -22,7 +22,7 @@ The goal of user interface design is to make the user's interaction as simple an
 
 Student: **Chirayu Chiripal**
 
-Mentor: [User:Ibennetch](/User:Ibennetch "wikilink")
+Mentor: [[User:Ibennetch|User:Ibennetch]]
 
 Blog: <https://chirayuchiripal.wordpress.com/>
 
@@ -30,7 +30,7 @@ Git: <https://github.com/D-storm>
 
 Proposal: <http://www.google-melange.com/gsoc/proposal/review/org/google/gsoc2014/dstorm/5629499534213120>
 
-Alternate Link to Proposal: [User Interface Enhancements](/User:ChirayuChiripal/GSOC_2014_Proposal "wikilink")
+Alternate Link to Proposal: [[User Interface Enhancements|User:ChirayuChiripal/GSOC_2014_Proposal]]
 
 php Error Reporting - Dhananjay
 -------------------------------
@@ -39,7 +39,7 @@ This project extends the existing error reporting module and server for collecti
 
 Student: **Dhananjay Nakrani**
 
-Mentor: [User:Nijel](/User:Nijel "wikilink")
+Mentor: [[User:Nijel|User:Nijel]]
 
 Blog: <http://dhananjay92.wordpress.com/>
 
@@ -54,7 +54,7 @@ SQL query window needs to be replaced, also on the GSOC 2014 ideas list. A query
 
 Student: **Edward Cheng**
 
-Mentor: [User:Nijel](/User:Nijel "wikilink")
+Mentor: [[User:Nijel|User:Nijel]]
 
 Blog: <http://www.priedw.tk/>
 
@@ -69,7 +69,7 @@ This project aims at implementing two new features or structure tools for phpMyA
 
 Student: **Smita Kumari**
 
-Mentor: [User:Lem9](/User:Lem9 "wikilink")
+Mentor: [[User:Lem9|User:Lem9]]
 
 Blog: <http://smita786.blogspot.com/>
 
@@ -84,7 +84,7 @@ Being one of the most renowned open source software for MySQL administrator, php
 
 Student: **Kankanamge Bimal Yashodha**
 
-Mentor: [User:Madhuracj](/User:Madhuracj "wikilink")
+Mentor: [[User:Madhuracj|User:Madhuracj]]
 
 Blog:
 
@@ -92,4 +92,4 @@ Git: <https://github.com/kb-yashodha/phpmyadmin>
 
 Proposal: <http://www.google-melange.com/gsoc/proposal/review/org/google/gsoc2014/kbyashodha/5629499534213120>
 
-[Category:Google Summer of Code 2014](/Category:Google_Summer_of_Code_2014 "wikilink")
+[[Category:Google Summer of Code 2014|Category:Google_Summer_of_Code_2014]]

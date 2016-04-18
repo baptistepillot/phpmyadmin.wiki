@@ -1,4 +1,4 @@
-The PHP `mbstring` functions provide support for languages represented by multi-byte character sets, e.g., Chinese, Japanese, Korean, Russian and more. See the [PHP manual section](/:php:mbstring "wikilink") on mbstring for more information on how this might affect you.
+The PHP `mbstring` functions provide support for languages represented by multi-byte character sets, e.g., Chinese, Japanese, Korean, Russian and more. See the [[PHP manual section|:php:mbstring]] on mbstring for more information on how this might affect you.
 
 phpMyAdmin sometimes requires these functions to properly display database information, though no database corruption should result if it is not installed [1](http://sourceforge.net/forum/message.php?msg_id=4023588).
 
@@ -24,4 +24,4 @@ For Windows users having particular difficulty installing the extension, [this f
 
 ------------------------------------------------------------------------
 
-Non windows installations need `--enable-mbstring` in the configure options, see [PHP manual section](/:php:mbstring "wikilink") and <http://php.net/manual/en/install.unix.php>
+Non windows installations need `--enable-mbstring` in the configure options, see [[PHP manual section|:php:mbstring]] and <http://php.net/manual/en/install.unix.php>

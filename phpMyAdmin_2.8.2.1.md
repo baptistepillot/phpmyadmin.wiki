@@ -9,7 +9,7 @@
 Announcement
 ------------
 
-The [phpMyAdmin](/phpMyAdmin "wikilink") Project is proud to announce the immediate availability of phpMyAdmin 2.8.2.1. No new features appear in this version -- it's a bugfix only release.
+The [[phpMyAdmin|phpMyAdmin]] Project is proud to announce the immediate availability of phpMyAdmin 2.8.2.1. No new features appear in this version -- it's a bugfix only release.
 
 Development of new features is happening in the 2.9 series.
 
@@ -110,14 +110,14 @@ Authors & Copyright
 
 ### Copyright (C) 2001-2006
 
--   [Marc Delisle](/Marc_Delisle "wikilink") <Marc.Delisle_at_cegepsherbrooke.qc.ca>
--   [Olivier Müller](/Olivier_Müller "wikilink") <om_at_omnis.ch>
--   [Robin Johnson](/Robin_Johnson "wikilink") <robbat2_at_users.sourceforge.net>
--   [Alexander M. Turek](/Alexander_M._Turek "wikilink") <me_at_derrabus.de>
--   [Michal Čihař](/Michal_Čihař "wikilink") <michal@cihar.com>
--   [Garvin Hicking](/Garvin_Hicking "wikilink") <me_at_supergarv.de>
--   [Sebastian Mendel](/Sebastian_Mendel "wikilink") <cybot_tm_at_users.sourceforge.net>
--   + many other people (check the [Credits](/Credits "wikilink") section of our documentation)
+-   [[Marc Delisle|Marc_Delisle]] <Marc.Delisle_at_cegepsherbrooke.qc.ca>
+-   [[Olivier Müller|Olivier_Müller]] <om_at_omnis.ch>
+-   [[Robin Johnson|Robin_Johnson]] <robbat2_at_users.sourceforge.net>
+-   [[Alexander M. Turek|Alexander_M._Turek]] <me_at_derrabus.de>
+-   [[Michal Čihař|Michal_Čihař]] <michal@cihar.com>
+-   [[Garvin Hicking|Garvin_Hicking]] <me_at_supergarv.de>
+-   [[Sebastian Mendel|Sebastian_Mendel]] <cybot_tm_at_users.sourceforge.net>
+-   + many other people (check the [[Credits|Credits]] section of our documentation)
 
 This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.
 
@@ -125,6 +125,6 @@ This program is distributed in the hope that it will be useful, but WITHOUT ANY 
 
 You should have received a copy of the GNU General Public License along with this program; if not, write to the Free Software Foundation, Inc., 59 Temple Place, Suite 330, Boston, MA 02111-1307 USA
 
-[Marc Delisle](/Marc_Delisle "wikilink")/ 2006-08-02
+[[Marc Delisle|Marc_Delisle]]/ 2006-08-02
 
-[Category:History](/Category:History "wikilink") [Category:Releases](/Category:Releases "wikilink") [Category:News](/Category:News "wikilink")
+[[Category:History|Category:History]] [[Category:Releases|Category:Releases]] [[Category:News|Category:News]]

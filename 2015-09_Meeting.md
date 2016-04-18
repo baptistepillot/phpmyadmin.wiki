@@ -1,4 +1,4 @@
-See also the [2015-09 Meeting IRC Log](/2015-09_Meeting_IRC_Log "wikilink")
+See also the [[2015-09 Meeting IRC Log|2015-09_Meeting_IRC_Log]]
 
 Happy birthday phpMyAdmin!
 --------------------------
@@ -64,10 +64,10 @@ Drizzle
 
 ### Agenda
 
-Should we remove Drizzle support in 4.6? We got no objection on the developers mailing list, in fact just one intervention asking what is Drizzle. See also [Drizzle for developers](/Drizzle_for_developers "wikilink").
+Should we remove Drizzle support in 4.6? We got no objection on the developers mailing list, in fact just one intervention asking what is Drizzle. See also [[Drizzle for developers|Drizzle_for_developers]].
 
 ### Meeting
 
 It's agreed to remove Drizzle support for the next release.
 
-[Category: Meetings](/Category:_Meetings "wikilink")
+[[Category: Meetings|Category:_Meetings]]

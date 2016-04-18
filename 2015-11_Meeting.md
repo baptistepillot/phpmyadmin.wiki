@@ -1,4 +1,4 @@
-See also the [2015-11 Meeting IRC Log](/2015-11_Meeting_IRC_Log "wikilink")
+See also the [[2015-11 Meeting IRC Log|2015-11_Meeting_IRC_Log]]
 
 Dividing the work between developers
 ------------------------------------
@@ -49,7 +49,7 @@ GSoC 2016
 
 ### Agenda
 
--   We should soon update the [GSoC 2016 Ideas List](/GSoC_2016_Ideas_List "wikilink"), as it's an important criteria used by Google to select an organization and for students to participate. Note that the org application deadline is Feb 19 (https://developers.google.com/open-source/gsoc/timeline).
+-   We should soon update the [[GSoC 2016 Ideas List|GSoC_2016_Ideas_List]], as it's an important criteria used by Google to select an organization and for students to participate. Note that the org application deadline is Feb 19 (https://developers.google.com/open-source/gsoc/timeline).
 
 <!-- -->
 
@@ -78,7 +78,7 @@ Packagist (follow-up)
 
 ### Agenda
 
--   Follow-up for [2015-10_Meeting\#Packagist_version](/2015-10_Meeting#Packagist_version "wikilink")
+-   Follow-up for [[2015-10_Meeting\#Packagist_version|2015-10_Meeting#Packagist_version]]
 
 ### Meeting
 
@@ -115,4 +115,4 @@ Accepted.
 
 --[Lem9](https://github.com/Lem9) 01:16, 11 November 2015 (CET)
 
-[Category:Meetings](/Category:Meetings "wikilink")
+[[Category:Meetings|Category:Meetings]]

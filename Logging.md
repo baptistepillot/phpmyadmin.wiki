@@ -5,9 +5,9 @@ Everyone seems to want a different type of logging: some want a log of all queri
 Related tracker items
 ---------------------
 
--   [Auditlog](/:rfe:1978911 "wikilink")
--   [Brute force protection](/:rfe:1975401 "wikilink")
--   [login attempt e-mail notification](/:rfe:1802132 "wikilink")
+-   [[Auditlog|:rfe:1978911]]
+-   [[Brute force protection|:rfe:1975401]]
+-   [[login attempt e-mail notification|:rfe:1802132]]
 
 Current State
 -------------

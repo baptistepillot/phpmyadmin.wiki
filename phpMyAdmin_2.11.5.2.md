@@ -21,4 +21,4 @@ Fixes for 2.11.5.x:
 
 Detailed list of changes as usual available under [QA_2_11](http://pma.cihar.com/QA_2_11/changelog.php) / [latest dev](http://www.phpmyadmin.net/ChangeLog.txt) or refer to the ChangeLog in the distribution kit.
 
-[Category:History](/Category:History "wikilink") [Category:Releases](/Category:Releases "wikilink") [Category:News](/Category:News "wikilink")
+[[Category:History|Category:History]] [[Category:Releases|Category:Releases]] [[Category:News|Category:News]]

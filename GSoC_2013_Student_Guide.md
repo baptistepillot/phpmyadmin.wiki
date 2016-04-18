@@ -1,6 +1,6 @@
 What to do if you have been accepted as a student for Google Summer of Code 2013?
 
-If you are looking for information about applying to GSoC, please look at [GSoC 2013 Applicant Guide](/GSoC_2013_Applicant_Guide "wikilink").
+If you are looking for information about applying to GSoC, please look at [[GSoC 2013 Applicant Guide|GSoC_2013_Applicant_Guide]].
 
 Communicate
 -----------
@@ -38,7 +38,7 @@ Publish a Git repository
 ------------------------
 
 -   Publish your changes immediately in your Git repository.
--   We recommend to use github.com for sharing code, see [Git\#Publishing_changes_for_merge](/Git#Publishing_changes_for_merge "wikilink").
+-   We recommend to use github.com for sharing code, see [[Git\#Publishing_changes_for_merge|Git#Publishing_changes_for_merge]].
 -   Write about location of your Git repository to [phpmyadmin-devel](https://lists.sourceforge.net/mailman/listinfo/phpmyadmin-devel) mailing list.
 -   Push every change you've done so that we can track your progress. GSoC has few deadlines, but we want to see and merge your code continuously!
 -   Every commit should contain single change and the code should be working on every commit. Try to prevent huge breakages.
@@ -71,7 +71,7 @@ Don't forget documentation
 After the Summer
 ----------------
 
-Hopefully, your involvement will continue after GSoC. Refer to [GSoC 2013 After the Summer](/GSoC_2013_After_the_Summer "wikilink") to see what could happen.
+Hopefully, your involvement will continue after GSoC. Refer to [[GSoC 2013 After the Summer|GSoC_2013_After_the_Summer]] to see what could happen.
 
 Links
 -----
@@ -80,6 +80,6 @@ Links
 
 <!-- -->
 
--   [Coding guidelines](/Coding_guidelines "wikilink") - Guidelines about coding for phpMyAdmin
+-   [[Coding guidelines|Coding_guidelines]] - Guidelines about coding for phpMyAdmin
 
-[Category:Google Summer of Code 2013](/Category:Google_Summer_of_Code_2013 "wikilink")
+[[Category:Google Summer of Code 2013|Category:Google_Summer_of_Code_2013]]

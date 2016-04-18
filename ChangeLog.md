@@ -144,4 +144,4 @@ Description:
 -   In most cases identical to the summary of the tracker item.
 -   Please keep it short and to the point
 
-[ChangeLog](/Category:Devel "wikilink")
+[[ChangeLog|Category:Devel]]

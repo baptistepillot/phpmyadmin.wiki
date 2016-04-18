@@ -81,4 +81,4 @@ Preparing advisories
 
 The advisories are prepared as draft in the website administration. Once they are ready to publish, just remove the draft flag and they will appear on the website.
 
-[G](/Category:Security "wikilink") [G](/Category:Devel "wikilink")
+[[G|Category:Security]] [[G|Category:Devel]]

@@ -65,7 +65,7 @@ This is what you might expect back after calling this function:
 For themers
 -----------
 
-If you wish to use sprites in your theme, you can checkout the latest version of phpMyAdmin from [Git](/Git "wikilink"), copy your theme into the 'themes' folder and follow the instructions for maintainers below to generate the sprites.
+If you wish to use sprites in your theme, you can checkout the latest version of phpMyAdmin from [[Git|Git]], copy your theme into the 'themes' folder and follow the instructions for maintainers below to generate the sprites.
 
 For maintainers
 ---------------
@@ -91,4 +91,4 @@ or
 
 ` /home/username/phpmyadmin/scripts/generate-sprites /home/username/phpmyadmin`
 
-[Category:Devel](/Category:Devel "wikilink")
+[[Category:Devel|Category:Devel]]

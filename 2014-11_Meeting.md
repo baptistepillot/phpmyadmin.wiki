@@ -1,4 +1,4 @@
-See also the [2014-11 Meeting IRC Log](/2014-11_Meeting_IRC_Log "wikilink").
+See also the [[2014-11 Meeting IRC Log|2014-11_Meeting_IRC_Log]].
 
 Version 4.3
 -----------
@@ -38,7 +38,7 @@ Who would like to be the organization administrator for GSoC 2015?
 
 Michal will fill this role again with Atul as the backup/assistant.
 
-These two will begin to update the wiki pages for [Google Summer of Code 2015](/:Category:Google_Summer_of_Code_2015 "wikilink")
+These two will begin to update the wiki pages for [[Google Summer of Code 2015|:Category:Google_Summer_of_Code_2015]]
 
 Tester role
 -----------
@@ -104,4 +104,4 @@ Feature request: <https://sourceforge.net/p/phpmyadmin/feature-requests/1559/>
 
 There was some further discussion about additional ideas and improving themes; no decisions were made and most discussion will continue in the tracker.
 
-[Category:Meetings](/Category:Meetings "wikilink")
+[[Category:Meetings|Category:Meetings]]

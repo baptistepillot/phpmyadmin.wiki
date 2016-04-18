@@ -1,4 +1,4 @@
-IRC meeting for January 2014; see also the [2014-01 Meeting IRC Log](/2014-01_Meeting_IRC_Log "wikilink").
+IRC meeting for January 2014; see also the [[2014-01 Meeting IRC Log|2014-01_Meeting_IRC_Log]].
 
 Team membership, commit access and so on
 ----------------------------------------
@@ -103,4 +103,4 @@ LinuxTag 2014 is suggested.
 
 Everybody present is in favor and most will be available, so the decision is done.
 
-[Category:Meetings](/Category:Meetings "wikilink")
+[[Category:Meetings|Category:Meetings]]

@@ -1,4 +1,4 @@
-*This is a draft of the application that the phpMyAdmin project will send to Google to apply as a mentoring organization. Students should most likely look at the [applicant guide](/GSoC_2013_Applicant_Guide "wikilink").*
+*This is a draft of the application that the phpMyAdmin project will send to Google to apply as a mentoring organization. Students should most likely look at the [[applicant guide|GSoC_2013_Applicant_Guide]].*
 
 Organization description
 ------------------------
@@ -104,4 +104,4 @@ Are you an established or larger organization who would like to vouch for a new 
 
 N/A
 
-[Category:Google Summer of Code 2013](/Category:Google_Summer_of_Code_2013 "wikilink")
+[[Category:Google Summer of Code 2013|Category:Google_Summer_of_Code_2013]]

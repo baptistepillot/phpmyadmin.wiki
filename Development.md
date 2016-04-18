@@ -1,50 +1,50 @@
 Developer documentation
 -----------------------
 
--   [Git usage hints](/Git "wikilink")
--   [Issue tracker](/Issue_tracker "wikilink")
--   [Translating](/Translating "wikilink")
-    -   [Gettext for developers](/Gettext_for_developers "wikilink")
-    -   [Gettext for translators](/Gettext_for_translators "wikilink")
-    -   [Translation server](/Translation_server "wikilink")
--   [Tasks for new developers](/Junior "wikilink")
--   [Developer guidelines](/Developer_guidelines "wikilink")
-    -   [ChangeLog format](/ChangeLog "wikilink")
-    -   [Documentation](/Documentation "wikilink")
-    -   [Release Targets](/Release_Targets "wikilink")
-    -   [Icons/Sprites Usage](/Icons/Sprites_Usage "wikilink")
-    -   [Security pitfalls](/Security_pitfalls "wikilink") : guidelines on how to avoid them
-    -   [New file template](/File_template "wikilink")
+-   [[Git usage hints|Git]]
+-   [[Issue tracker|Issue_tracker]]
+-   [[Translating|Translating]]
+    -   [[Gettext for developers|Gettext_for_developers]]
+    -   [[Gettext for translators|Gettext_for_translators]]
+    -   [[Translation server|Translation_server]]
+-   [[Tasks for new developers|Junior]]
+-   [[Developer guidelines|Developer_guidelines]]
+    -   [[ChangeLog format|ChangeLog]]
+    -   [[Documentation|Documentation]]
+    -   [[Release Targets|Release_Targets]]
+    -   [[Icons/Sprites Usage|Icons/Sprites_Usage]]
+    -   [[Security pitfalls|Security_pitfalls]] : guidelines on how to avoid them
+    -   [[New file template|File_template]]
 -   Quality Assurance (QA)
-    -   [CodeSniffer usage hints](/CodeSniffer "wikilink")
-    -   [Continuous Integration](/Continuous_Integration "wikilink")
-    -   [Unit Testing](/Unit_Testing "wikilink")
--   [Generating pages and ajax responses in pma4](/Generating_pages_and_ajax_responses_in_pma4 "wikilink")
--   [The generic AJAX page loader](/Page_loader "wikilink")
--   [Navigation](/Navigation "wikilink")
--   [Microhistory](/Microhistory "wikilink")
--   [Setting a JavaScript breakpoint](/JS_Debugging "wikilink")
--   [Import plugins description](/Import_(development) "wikilink")
--   [Export plugins description](/Export_(development) "wikilink")
--   [Generic plugin interface description](/Plugins "wikilink")
--   [Properties system description](/Properties "wikilink")
--   [Authentication description](/Auth "wikilink")
--   [Creating releases](/Releasing "wikilink")
--   [Releasing themes](/Releasing_themes "wikilink")
--   [Drizzle for developers](/Drizzle_for_developers "wikilink")
--   [BBcode markup](/BBcode_markup "wikilink")
--   [Short links](/Short_links "wikilink")
--   [English styleguide](/English_styleguide "wikilink") for written text presented to the user rather than code
--   [User interface](/User_interface "wikilink") — expectations about how we interact with the user
+    -   [[CodeSniffer usage hints|CodeSniffer]]
+    -   [[Continuous Integration|Continuous_Integration]]
+    -   [[Unit Testing|Unit_Testing]]
+-   [[Generating pages and ajax responses in pma4|Generating_pages_and_ajax_responses_in_pma4]]
+-   [[The generic AJAX page loader|Page_loader]]
+-   [[Navigation|Navigation]]
+-   [[Microhistory|Microhistory]]
+-   [[Setting a JavaScript breakpoint|JS_Debugging]]
+-   [[Import plugins description|Import_(development)]]
+-   [[Export plugins description|Export_(development)]]
+-   [[Generic plugin interface description|Plugins]]
+-   [[Properties system description|Properties]]
+-   [[Authentication description|Auth]]
+-   [[Creating releases|Releasing]]
+-   [[Releasing themes|Releasing_themes]]
+-   [[Drizzle for developers|Drizzle_for_developers]]
+-   [[BBcode markup|BBcode_markup]]
+-   [[Short links|Short_links]]
+-   [[English styleguide|English_styleguide]] for written text presented to the user rather than code
+-   [[User interface|User_interface]] — expectations about how we interact with the user
 -   Resources
-    -   [Project infrastructure](/Infrastructure "wikilink")
-    -   [Social networks](/Social_networks "wikilink")
--   [Team meetings](/:Category:Meetings "wikilink")
+    -   [[Project infrastructure|Infrastructure]]
+    -   [[Social networks|Social_networks]]
+-   [[Team meetings|:Category:Meetings]]
 
 Organization
 ------------
 
--   [Reimbursements](/Reimbursements "wikilink")
+-   [[Reimbursements|Reimbursements]]
 
 API documentation
 -----------------
@@ -63,9 +63,9 @@ If you speak a language besides English, take a look at the [translations](http:
 What is planned?
 ----------------
 
--   See suggestions for [phpMyAdmin 3](/phpMyAdmin_3 "wikilink") (which has of course been released, but some of the proposed features haven't been implemented).
--   See suggestions for [phpMyAdmin 4](/phpMyAdmin_4 "wikilink") (which has also been released)
--   [UI plugins](/UI_plugins "wikilink")
--   [AJAX](/AJAX "wikilink")
+-   See suggestions for [[phpMyAdmin 3|phpMyAdmin_3]] (which has of course been released, but some of the proposed features haven't been implemented).
+-   See suggestions for [[phpMyAdmin 4|phpMyAdmin_4]] (which has also been released)
+-   [[UI plugins|UI_plugins]]
+-   [[AJAX|AJAX]]
 
-[Category:Devel](/Category:Devel "wikilink") [Category:NeedHelp](/Category:NeedHelp "wikilink")
+[[Category:Devel|Category:Devel]] [[Category:NeedHelp|Category:NeedHelp]]

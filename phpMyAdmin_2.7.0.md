@@ -8,11 +8,11 @@ Release notes
 ### Notes
 
 -   Configuration files coming from before phpMyAdmin 2.3.0 (released on 2002-08-11) are no longer supported.
--   You can still use your [config.inc.php](/config.inc.php "wikilink") file, but this file can be simplified, containing only the parameters you want to change from their corresponding default value in config.default.php.
+-   You can still use your [[config.inc.php|config.inc.php]] file, but this file can be simplified, containing only the parameters you want to change from their corresponding default value in config.default.php.
 
 ### Improvements
 
--   New plugin-based [import](/import "wikilink") module
+-   New plugin-based [[import|import]] module
 -   Some pages now use fieldsets for better look
 -   Better support for information_schema
 -   Upgrade script new options
@@ -24,7 +24,7 @@ Release notes
 -   New transformation: SQL pretty printing
 -   Ability to limit maximum size of extended insert
 -   Support for searching in the foreign key window
--   Can now replace an existing [bookmark](/bookmark "wikilink")
+-   Can now replace an existing [[bookmark|bookmark]]
 -   New shortcuts for IP rules
 -   Detect lack of privileges for "Create new table"
 
@@ -49,4 +49,4 @@ Release notes
 -   (pl1) Security fix on variable import_blacklist
 -   (pl2) Create table dialog was not displayed on some MySQL 4.0.x installations
 
-[Category:History](/Category:History "wikilink") [Category:Releases](/Category:Releases "wikilink")
+[[Category:History|Category:History]] [[Category:Releases|Category:Releases]]

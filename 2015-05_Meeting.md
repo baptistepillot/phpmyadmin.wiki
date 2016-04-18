@@ -1,4 +1,4 @@
-See also the [2015-05 Meeting IRC Log](/2015-05_Meeting_IRC_Log "wikilink")
+See also the [[2015-05 Meeting IRC Log|2015-05_Meeting_IRC_Log]]
 
 RFE Improve caching
 -------------------
@@ -105,4 +105,4 @@ Pull request: add configuration directive for logo_left.png
 
 Declined
 
-[Category:Meetings](/Category:Meetings "wikilink")
+[[Category:Meetings|Category:Meetings]]

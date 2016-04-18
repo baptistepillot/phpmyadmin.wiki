@@ -1,6 +1,6 @@
 LinuxTag is getting closer so we should plan some things for that.
 
-See also the [2014-04 Meeting IRC Log](/2014-04_Meeting_IRC_Log "wikilink").
+See also the [[2014-04 Meeting IRC Log|2014-04_Meeting_IRC_Log]].
 
 LinuxTag - reimbursements
 -------------------------
@@ -41,7 +41,7 @@ What demo will we show on the beamer?
 
 A slideshow on the beamer for displaying commonly used features; but we'll also have laptops available for demo purposes.
 
-We'll discuss screenshots on the mailing list and [User:Ibennetch](/User:Ibennetch "wikilink") will compile them together.
+We'll discuss screenshots on the mailing list and [[User:Ibennetch|User:Ibennetch]] will compile them together.
 
 LinuxTag - flyers
 -----------------
@@ -129,7 +129,7 @@ We are looking for a team member to occupy this role.
 
 ### Meeting
 
-[User:nijel](/User:nijel "wikilink") volunteers.
+[[User:nijel|User:nijel]] volunteers.
 
 Publishing version 4.2 before GSoC ?
 ------------------------------------
@@ -164,4 +164,4 @@ He would like to know if the team thinks that this kind of feature is relevant t
 
 We think this is a good idea and will further the purpose of phpMyAdmin which is to make it easy for administrating MySQL servers -- but there are concerns about doing it in a way that doesn't impact the user interface. We will ask for screenshots or mockups before the user spends too much time changing code so we can offer feedback about the design.
 
-[Category:Meetings](/Category:Meetings "wikilink")
+[[Category:Meetings|Category:Meetings]]

@@ -30,4 +30,4 @@ Release notes
 -   problem with https
 -   could not revoke some user permissions
 
-[Category:History](/Category:History "wikilink") [Category:Releases](/Category:Releases "wikilink")
+[[Category:History|Category:History]] [[Category:Releases|Category:Releases]]

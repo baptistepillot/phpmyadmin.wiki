@@ -1,4 +1,4 @@
-See also the [2016-01 Meeting IRC Log](/2016-01_Meeting_IRC_Log "wikilink")
+See also the [[2016-01 Meeting IRC Log|2016-01_Meeting_IRC_Log]]
 
 Proposal to close issues
 ------------------------
@@ -90,4 +90,4 @@ After reading <https://github.com/phpmyadmin/phpmyadmin/pull/11844> I would like
 
 We agree that it's still needed, as administrators need a way to be able to restrict session validity and will want better control than relying on the PHP `gc_maxlifetime`.
 
-[Category:Meetings](/Category:Meetings "wikilink")
+[[Category:Meetings|Category:Meetings]]

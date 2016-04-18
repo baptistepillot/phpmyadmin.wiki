@@ -1,4 +1,4 @@
-This page lists articles about [phpMyAdmin](/phpMyAdmin "wikilink"), sorted by language. Feel free to add any interesting article.
+This page lists articles about [[phpMyAdmin|phpMyAdmin]], sorted by language. Feel free to add any interesting article.
 
 Castellano (Spanish)
 --------------------
@@ -66,4 +66,4 @@ Nederlands
 
 -   [Wikipedia article](http://sr.wikipedia.org/wiki/PhpMyAdmin)
 
-[Category:Using phpMyAdmin](/Category:Using_phpMyAdmin "wikilink")
+[[Category:Using phpMyAdmin|Category:Using_phpMyAdmin]]

@@ -1,11 +1,11 @@
-See also the [2014-08 Meeting IRC Log](/2014-08_Meeting_IRC_Log "wikilink").
+See also the [[2014-08 Meeting IRC Log|2014-08_Meeting_IRC_Log]].
 
 GSoC 2014 report
 ----------------
 
 ### Agenda
 
-As GSoC 2014 is almost over, it would be interesting to hear from mentors how it went and which new features have been merged. See [GSoC 2014 Projects](/GSoC_2014_Projects "wikilink").
+As GSoC 2014 is almost over, it would be interesting to hear from mentors how it went and which new features have been merged. See [[GSoC 2014 Projects|GSoC_2014_Projects]].
 
 --[Lem9](https://github.com/Lem9) 18:39, 11 August 2014 (CEST)
 
@@ -39,4 +39,4 @@ Let's vote about a IRL (In Real Life) team meeting during FOSDEM 2015 (31 Januar
 
 Our next IRL meeting will indeed be during FOSDEM 2015; we'll also ask for a booth there.
 
-[Category:Meetings](/Category:Meetings "wikilink")
+[[Category:Meetings|Category:Meetings]]

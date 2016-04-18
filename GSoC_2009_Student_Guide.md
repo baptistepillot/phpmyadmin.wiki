@@ -20,4 +20,4 @@ What to do if you have been accepted as a student for Google Summer of Code 2009
 5.  Follow any rules MySQL will set up for students (the list below is currently based on last year).
     -   Send weekly reports to soc@lists.mysql.com.
 
-[Category:Google Summer of Code 2009](/Category:Google_Summer_of_Code_2009 "wikilink")
+[[Category:Google Summer of Code 2009|Category:Google_Summer_of_Code_2009]]

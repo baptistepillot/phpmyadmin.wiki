@@ -1,6 +1,6 @@
 List of ideas for Google Summer of Code 2014. Our development efforts aim towards the release of phpMyAdmin 4.3.
 
-For details about participating in the Summer of Code for the phpMyAdmin project, please refer to our [GSoC 2014 Applicant Guide](/GSoC_2014_Applicant_Guide "wikilink").
+For details about participating in the Summer of Code for the phpMyAdmin project, please refer to our [[GSoC 2014 Applicant Guide|GSoC_2014_Applicant_Guide]].
 
 Possible mentors are listed for each idea; however, *mentors generally do not wish to help a student drafting his proposal*. You can use the phpmyadmin-devel mailing list to ask *specific questions* about these ideas.
 
@@ -15,7 +15,7 @@ If you want to get started with something, look at incomplete tests in our tests
 
 Requirements: PHP and MySQL knowledge, unit testing experience welcome.
 
-Mentor: [User:Nijel](/User:Nijel "wikilink")
+Mentor: [[User:Nijel|User:Nijel]]
 
 Interface improvements
 ----------------------
@@ -77,7 +77,7 @@ Here is a collection of requested improvements:
 -   Support InnoDB for database Query by example
     -   <https://sourceforge.net/p/phpmyadmin/feature-requests/1491/>
 
-Mentor: [User: Lem9](/User:_Lem9 "wikilink")
+Mentor: [[User: Lem9|User:_Lem9]]
 
 User interface enhancements
 ---------------------------
@@ -106,7 +106,7 @@ Some potential tasks for the project include:
     -   <http://sourceforge.net/p/phpmyadmin/feature-requests/1426/>
 -   Improved notification when attempting to insert invalid data \[for instance, when using the AES_ENCRYPT() function on a varchar(5) column\]. This would require PMA have knowledge of which functions map to which column types.
 
-Mentor: [User: ibennetch](/User:_ibennetch "wikilink")
+Mentor: [[User: ibennetch|User:_ibennetch]]
 
 Structure tools
 ---------------
@@ -137,7 +137,7 @@ More details at:
 
 Note that the principle of normalization is not universally accepted, see for example <http://lambda-the-ultimate.org/node/3762>.
 
-Mentor: [User: Lem9](/User:_Lem9 "wikilink")
+Mentor: [[User: Lem9|User:_Lem9]]
 
 Error reporting improvements
 ----------------------------
@@ -149,7 +149,7 @@ phpMyAdmin now has error reporting server, which collects information about java
 -   Better integration of error reporting server with our issue tracking at sf.net.
 -   Various other improvements, see <https://github.com/phpmyadmin/error-reporting-server/issues>
 
-Mentor: [User:Nijel](/User:Nijel "wikilink")
+Mentor: [[User:Nijel|User:Nijel]]
 
 Refactoring: Designer/schema integration
 ----------------------------------------
@@ -163,7 +163,7 @@ This project should at least bring:
 -   Usability of designer (with schema export) possibly without configuring the phpMyAdmin configuration storage
 -   Reduce huge duplication of code in schema handling
 
-Mentor: [User:Madhuracj](/User:Madhuracj "wikilink")
+Mentor: [[User:Madhuracj|User:Madhuracj]]
 
 Your idea
 ---------
@@ -172,4 +172,4 @@ None of above did attract you? Feel free to come up with your own idea, you can 
 
 Please note that the project is supposed to take whole summer, so you will most likely have to combine several feature requests to get big enough project.
 
-[Category:Google Summer of Code 2014](/Category:Google_Summer_of_Code_2014 "wikilink")
+[[Category:Google Summer of Code 2014|Category:Google_Summer_of_Code_2014]]

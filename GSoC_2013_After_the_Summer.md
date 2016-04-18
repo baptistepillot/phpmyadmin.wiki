@@ -22,4 +22,4 @@ Testimonials
 
 Some of our current developers and active team members started as a GSoC student. Read their testimonials on how and why they joined the team and what made them decide to be active in the phpMyAdmin community in particular and FLOSS in general.
 
-[Category:Google Summer of Code 2013](/Category:Google_Summer_of_Code_2013 "wikilink")
+[[Category:Google Summer of Code 2013|Category:Google_Summer_of_Code_2013]]

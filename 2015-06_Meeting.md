@@ -1,4 +1,4 @@
-See also the [2015-06 Meeting IRC Log](/2015-06_Meeting_IRC_Log "wikilink")
+See also the [[2015-06 Meeting IRC Log|2015-06_Meeting_IRC_Log]]
 
 BUG Supporting huge databases
 -----------------------------
@@ -69,4 +69,4 @@ Let's discuss our orientation about these tests.
 
 We won't add more tests that assert HTML tags; as we move to templates, we won't assert HTML tags, just data.
 
-[Category:Meetings](/Category:Meetings "wikilink")
+[[Category:Meetings|Category:Meetings]]

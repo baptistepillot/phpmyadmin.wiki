@@ -2,6 +2,6 @@
 
 It should be executed with every update of MySQL server.
 
-[phpMyAdmin](/phpMyAdmin "wikilink") tries to detect if these tables are up to date and reports an error if not so.
+[[phpMyAdmin|phpMyAdmin]] tries to detect if these tables are up to date and reports an error if not so.
 
 More information is available at <http://www.mysql.com> (or directly for MySQL [version 5.0](http://dev.mysql.com/doc/refman/5.0/en/mysql-fix-privilege-tables.html))

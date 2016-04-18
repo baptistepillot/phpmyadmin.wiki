@@ -1,4 +1,4 @@
-See also [2016-04_Meeting_IRC_Log](/2016-04_Meeting_IRC_Log "wikilink")
+See also [[2016-04_Meeting_IRC_Log|2016-04_Meeting_IRC_Log]]
 
 Supporting Conservancy in general
 ---------------------------------
@@ -101,4 +101,4 @@ I've received t-shirts Marc had and I'd like to send it to every team member who
 
 The cost is approved.
 
-[Category:Meetings](/Category:Meetings "wikilink")
+[[Category:Meetings|Category:Meetings]]

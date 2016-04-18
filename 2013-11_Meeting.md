@@ -1,4 +1,4 @@
-IRC meeting for November 2013, there is also [2013-11 Meeting IRC Log](/2013-11_Meeting_IRC_Log "wikilink").
+IRC meeting for November 2013, there is also [[2013-11 Meeting IRC Log|2013-11_Meeting_IRC_Log]].
 
 DCO and Signed-Off-By when committing
 -------------------------------------
@@ -20,7 +20,7 @@ preparing for GSoC 2014
 
 ### Agenda
 
-In preparation for GSoC 2014, we would need some ideas on the [GSoC 2014 Ideas List](/GSoC_2014_Ideas_List "wikilink").
+In preparation for GSoC 2014, we would need some ideas on the [[GSoC 2014 Ideas List|GSoC_2014_Ideas_List]].
 
 --[Ruleant](https://github.com/Ruleant) 20:17, 9 October 2013 (CEST)
 
@@ -123,4 +123,4 @@ Roadmap to 4.1
 -   We'll hold a bug fixing contest (probably in February) (for non-showstopper bugs)
     -   Marc will talk to Packt Publishing about having prizes, for example five ebooks
 
-[Category:Meetings](/Category:Meetings "wikilink")
+[[Category:Meetings|Category:Meetings]]

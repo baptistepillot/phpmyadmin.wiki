@@ -5,4 +5,4 @@ The best place to start is looking at the [issue tracker](https://github.com/php
 
 If you are about to implement new feature (not tagged newbie) it is good idea to ask on the development list whether the feature is worth implementing before working on it.
 
-[Category:Devel](/Category:Devel "wikilink")
+[[Category:Devel|Category:Devel]]

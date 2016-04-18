@@ -15,4 +15,4 @@ Release notes
 -   Import: correctly fail if file is too short
 -   Default font family on original theme
 
-[Category:History](/Category:History "wikilink") [Category:Releases](/Category:Releases "wikilink") [Category:News](/Category:News "wikilink")
+[[Category:History|Category:History]] [[Category:Releases|Category:Releases]] [[Category:News|Category:News]]

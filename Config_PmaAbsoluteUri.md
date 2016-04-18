@@ -59,4 +59,4 @@ say, and re-iterate that you should have:
 
 ` cfg['PmaAbsoluteUri'] = '';`
 
-[PmaAbsoluteUri](/Category:Configuration "wikilink")
+[[PmaAbsoluteUri|Category:Configuration]]

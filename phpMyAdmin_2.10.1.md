@@ -35,4 +35,4 @@ Release notes
 -   - bug \#1679801 \[core\] XSS vulnerability in PMA_sanitize(), thanks to sp3x SecurityReason
 -   - bug \#1704467 XSS vulnerability in browse_foreigners.php, thanks to sp3x SecurityReason
 
-[Category:History](/Category:History "wikilink") [Category:Releases](/Category:Releases "wikilink") [Category:News](/Category:News "wikilink")
+[[Category:History|Category:History]] [[Category:Releases|Category:Releases]] [[Category:News|Category:News]]

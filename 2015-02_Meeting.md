@@ -1,4 +1,4 @@
-See also the [2015-02 Meeting IRC Log](/2015-02_Meeting_IRC_Log "wikilink")
+See also the [[2015-02 Meeting IRC Log|2015-02_Meeting_IRC_Log]]
 
 Bug discussion: Zero Conf
 -------------------------
@@ -64,4 +64,4 @@ This was quite a productive part of the meeting.
 
 Regarding 260, we feel this is too fragile to implement for the same reasons we removed editing rows that do not have a primary key. For 406, this is really not ideal use of the relational features and probably best left not implemented.
 
-[Category:Meetings](/Category:Meetings "wikilink")
+[[Category:Meetings|Category:Meetings]]

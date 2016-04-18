@@ -80,7 +80,7 @@ Experiences: What relevant experiences do you have?
 
 Open source: Have you ever contributed to some open source project, if so then to which projects?
 
-phpMyAdmin contributions: Show us what you have contributed to phpMyAdmin so far. Please note that not providing any patch before GSoC, you will most likely won't be accepted (see our [student checklist](/GSoC_2010_Student_Checklist "wikilink")).
+phpMyAdmin contributions: Show us what you have contributed to phpMyAdmin so far. Please note that not providing any patch before GSoC, you will most likely won't be accepted (see our [[student checklist|GSoC_2010_Student_Checklist]]).
 
 What criteria did you use to select the individuals who will act as mentors for your organization? Please be as specific as possible:
 -------------------------------------------------------------------------------------------------------------------------------------
@@ -124,4 +124,4 @@ Backup Admin (Link ID):
 
 lem9
 
-[Category:Google Summer of Code 2010](/Category:Google_Summer_of_Code_2010 "wikilink")
+[[Category:Google Summer of Code 2010|Category:Google_Summer_of_Code_2010]]

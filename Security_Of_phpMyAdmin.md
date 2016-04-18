@@ -9,9 +9,9 @@ Technical kinds of vulnerability
 
 ### XSS - Cross Site Scripting
 
-The most common threat is [XSS](/XSS "wikilink")
+The most common threat is [[XSS|XSS]]
 
-General description: [:wikipedia:Cross-site_scripting](/:wikipedia:Cross-site_scripting "wikilink")
+General description: [[:wikipedia:Cross-site_scripting|:wikipedia:Cross-site_scripting]]
 
 When phpMyAdmin shows a piece of user data, e.g. something inside a user's database, all html special chars have to be escaped. When this escaping is missing somewhere a malicious user might fill a database with specially crafted content to trick an other user of that database into executing something. This could for example be a piece of JavaScript code that would do any number of nasty things.
 
@@ -19,15 +19,15 @@ phpMyAdmin tries to escape all userdata before it is rendered into html for the 
 
 ### SQL injection
 
-General description: [:wikipedia:Sql_injection](/:wikipedia:Sql_injection "wikilink")
+General description: [[:wikipedia:Sql_injection|:wikipedia:Sql_injection]]
 
-As the whole purpose of phpMyAdmin is to preform sql queries, this is not our first concern. SQL injection is sensitive to us though when it concerns the mysql control connection. This controlconnection can have additional privileges which the logged in user does not poses. E.g. access the [Configuration storage](/Configuration_storage "wikilink").
+As the whole purpose of phpMyAdmin is to preform sql queries, this is not our first concern. SQL injection is sensitive to us though when it concerns the mysql control connection. This controlconnection can have additional privileges which the logged in user does not poses. E.g. access the [[Configuration storage|Configuration_storage]].
 
 User data that is included in (administrative) queries should always be run through PMA_Util::backquote()
 
 ### CSRF - Cross site request forgery
 
-General description: [:wikipedia:Cross-site_request_forgery](/:wikipedia:Cross-site_request_forgery "wikilink")
+General description: [[:wikipedia:Cross-site_request_forgery|:wikipedia:Cross-site_request_forgery]]
 
 An attacker would trick a phpMyAdmin user into clicking on a link to provoke some action in phpMyAdmin. This link could either be sent via email or some random website. If successful this the attacker would be able to perform some action with the users privileges.
 
@@ -86,7 +86,7 @@ The tracker is here: <https://github.com/phpmyadmin/phpmyadmin-security/issues>
 
 ### Preparing fixes
 
-Preparation takes place in the [Git_Security](/Git_Security "wikilink") repository, and is internally communicated via the security mailinglist.
+Preparation takes place in the [[Git_Security|Git_Security]] repository, and is internally communicated via the security mailinglist.
 
 ### Obtaining CVE ID
 
@@ -100,6 +100,6 @@ Reporter might want to include his or company name together with link in PMASA, 
 
 ### Releasing and disclosing
 
-Once all changes are ready, they are pushed to public repository together with PMASA announcements and standard release process follows, see [Releasing](/Releasing "wikilink") for more details.
+Once all changes are ready, they are pushed to public repository together with PMASA announcements and standard release process follows, see [[Releasing|Releasing]] for more details.
 
-[Category:Security](/Category:Security "wikilink") [Category:Devel](/Category:Devel "wikilink")
+[[Category:Security|Category:Security]] [[Category:Devel|Category:Devel]]

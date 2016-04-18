@@ -16,4 +16,4 @@ In addition there are few extra tags:
 -   \[doc@anchor\]\[/doc\] - links to phpMyAdmin's documentation to given anchor
 -   \[conferr\] - shows iframe with configuration errors
 
-[Category:Devel](/Category:Devel "wikilink")
+[[Category:Devel|Category:Devel]]

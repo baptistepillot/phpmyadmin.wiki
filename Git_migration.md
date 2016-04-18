@@ -24,4 +24,4 @@ Do not forget to push tags:
 
 `git push --tags github`
 
-[Category:Devel](/Category:Devel "wikilink")
+[[Category:Devel|Category:Devel]]

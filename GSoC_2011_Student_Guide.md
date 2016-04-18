@@ -1,6 +1,6 @@
 What to do if you have been accepted as a student for Google Summer of Code 2011?
 
-If you are looking for information about applying to GSoC, please look at [GSoC 2011 Applicant Guide](/GSoC_2011_Applicant_Guide "wikilink").
+If you are looking for information about applying to GSoC, please look at [[GSoC 2011 Applicant Guide|GSoC_2011_Applicant_Guide]].
 
 Communicate
 -----------
@@ -38,7 +38,7 @@ Publish a Git repository
 ------------------------
 
 -   Publish your changes immediately in your Git repository.
--   We recommend to use repo.or.cz for sharing code, see [Git\#Publishing_changes_for_merge](/Git#Publishing_changes_for_merge "wikilink").
+-   We recommend to use repo.or.cz for sharing code, see [[Git\#Publishing_changes_for_merge|Git#Publishing_changes_for_merge]].
 -   Write about location of your Git repository to [phpmyadmin-devel](https://lists.sourceforge.net/mailman/listinfo/phpmyadmin-devel) mailing list.
 -   Push every change you've done so that we can track your progress. GSoC has few deadlines, but we want to see your code continuously!
 
@@ -73,6 +73,6 @@ Links
 
 <!-- -->
 
--   [Coding guidelines](/Coding_guidelines "wikilink") - Guidelines about coding for phpMyAdmin
+-   [[Coding guidelines|Coding_guidelines]] - Guidelines about coding for phpMyAdmin
 
-[Category:Google Summer of Code 2011](/Category:Google_Summer_of_Code_2011 "wikilink")
+[[Category:Google Summer of Code 2011|Category:Google_Summer_of_Code_2011]]

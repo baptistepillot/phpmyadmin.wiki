@@ -6,4 +6,4 @@ Current state of PHPExcel library
 
 This library was removed due to license issues.
 
-[Category:Devel](/Category:Devel "wikilink")
+[[Category:Devel|Category:Devel]]

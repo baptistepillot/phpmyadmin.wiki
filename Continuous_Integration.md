@@ -1,7 +1,7 @@
 ci.phpmyadmin
 -------------
 
-Continous integration server runs at <http://ci.phpmyadmin.net/> . It is running Jenkins as described on [Jenkins Setup](/Jenkins_Setup "wikilink") page.
+Continous integration server runs at <http://ci.phpmyadmin.net/> . It is running Jenkins as described on [[Jenkins Setup|Jenkins_Setup]] page.
 
 It does two jobs:
 
@@ -44,4 +44,4 @@ You can see current results here:
 -   <https://scrutinizer-ci.com/g/phpmyadmin/phpmyadmin/>
 -   <https://scrutinizer-ci.com/g/phpmyadmin/error-reporting-server/>
 
-[Category:Devel](/Category:Devel "wikilink")
+[[Category:Devel|Category:Devel]]

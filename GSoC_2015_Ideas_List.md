@@ -1,6 +1,6 @@
 List of ideas for Google Summer of Code 2015. Our development efforts aim towards the release of phpMyAdmin 4.5.
 
-For details about participating in the Summer of Code for the phpMyAdmin project, please refer to our [GSoC 2015 Applicant Guide](/GSoC_2015_Applicant_Guide "wikilink").
+For details about participating in the Summer of Code for the phpMyAdmin project, please refer to our [[GSoC 2015 Applicant Guide|GSoC_2015_Applicant_Guide]].
 
 Possible mentors are listed for each idea; however, *mentors generally do not wish to help a student drafting his proposal*. You can use the phpmyadmin-devel mailing list to ask *specific questions* about these ideas.
 
@@ -26,14 +26,14 @@ Specifically, the goals of this rewrite are:
 
 We are open to integrating an already existing library for some parts of this project.
 
-Mentor: [User: Lem9](/User:_Lem9 "wikilink")
+Mentor: [[User: Lem9|User:_Lem9]]
 
 Synchronization
 ---------------
 
 It would be great if phpMyAdmin included functionality to synchronize multiple databases, including between two hosts. This feature was implemented in phpMyAdmin 3.3.0, but some problems developed requiring it to be removed. Successfully returning the feature will deal properly with numerous obstacles such as PHP timeout and resource limits, slow or interrupted network connectivity, and differing MySQL versions. Another difficulty is deciding how to address conflicts; for instance how will the software handle if a new auto increment row is added to both instances (thereby occupying the same ID)?
 
-Mentor: [User: Ibennetch](/User:_Ibennetch "wikilink")
+Mentor: [[User: Ibennetch|User:_Ibennetch]]
 
 User interface improvements
 ---------------------------
@@ -44,7 +44,7 @@ User interface improvements
 -   Page-related settings: <https://sourceforge.net/p/phpmyadmin/feature-requests/1559/>
 -   Export: per-table structure/data: <https://sourceforge.net/p/phpmyadmin/feature-requests/1603/>
 
-Mentor: [User: Lem9](/User:_Lem9 "wikilink") or [User: Zixtor](/User:_Zixtor "wikilink")
+Mentor: [[User: Lem9|User:_Lem9]] or [[User: Zixtor|User:_Zixtor]]
 
 Feature request project enhancements
 ------------------------------------
@@ -63,7 +63,7 @@ This project aims to implement several requested features. You're welcome to add
 -   Alter privileges when renaming database/table/field: <https://sourceforge.net/p/phpmyadmin/feature-requests/657/>
 -   Print view CSS: <https://sourceforge.net/p/phpmyadmin/feature-requests/701/>
 
-Mentor: [User: Ibennetch](/User:_Ibennetch "wikilink")
+Mentor: [[User: Ibennetch|User:_Ibennetch]]
 
 Codebase Improvements: OOP and refactoring
 ------------------------------------------
@@ -104,7 +104,7 @@ The idea is open-ended and will be part of a work in progress, feel free to self
 
 **Update:** The actual project being implemented based on this idea in GSoC 2015 is <https://wiki.phpmyadmin.net/pma/GSoC_2015_Projects#Codebase_Improvements:_OOP_and_refactoring_-_Zhang>
 
-Mentor: [User: zixtor](/User:_zixtor "wikilink")
+Mentor: [[User: zixtor|User:_zixtor]]
 
 Automated testing
 -----------------
@@ -117,7 +117,7 @@ We currently perform functional tests by Selenium and use BrowserStack to execut
 
 Requirements: PHP and MySQL knowledge, unit testing experience welcome.
 
-Mentor: [User:Nijel](/User:Nijel "wikilink")
+Mentor: [[User:Nijel|User:Nijel]]
 
 Error reporting server
 ----------------------
@@ -136,14 +136,14 @@ See it's code at <https://github.com/phpmyadmin/error-reporting-server/>
 
 Requirements: PHP and MySQL knowledge, CakePHP experience welcome.
 
-Mentor: [User:Nijel](/User:Nijel "wikilink")
+Mentor: [[User:Nijel|User:Nijel]]
 
 Multi-table query generator
 ---------------------------
 
 We currently have this feature (open a database and click on Query) but we are looking for an improved UI. The way the UI works, leads to inconsistencies like the one described in <https://sourceforge.net/p/phpmyadmin/bugs/4795/>. We are not sure whether the improvement should take the form of the current visual builder, or something else. So we seek a student with creativity for this.
 
-Mentor: [User:Lem9](/User:Lem9 "wikilink")
+Mentor: [[User:Lem9|User:Lem9]]
 
 Your idea
 ---------
@@ -152,4 +152,4 @@ None of above did attract you? Feel free to come up with your own idea, you can 
 
 Please note that the project is supposed to take whole summer, so you will most likely have to combine several feature requests to get big enough project.
 
-[Category:Google Summer of Code 2015](/Category:Google_Summer_of_Code_2015 "wikilink")
+[[Category:Google Summer of Code 2015|Category:Google_Summer_of_Code_2015]]

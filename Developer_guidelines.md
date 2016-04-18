@@ -1,4 +1,4 @@
-[phpMyAdmin](/phpMyAdmin "wikilink") is [Open Source](/:wikipedia:Open_source_software "wikilink"), so you're invited to contribute to it. Many great features have been written by other people and you too can help to make phpMyAdmin a useful tool.
+[[phpMyAdmin|phpMyAdmin]] is [[Open Source|:wikipedia:Open_source_software]], so you're invited to contribute to it. Many great features have been written by other people and you too can help to make phpMyAdmin a useful tool.
 
 If you're planning to contribute source, please read the following information:
 
@@ -27,7 +27,7 @@ Coding style
 ------------
 
 -   Please stick with PEAR coding style and please try to keep your code as simple as possible: beginners are using phpMyAdmin as an example application.
--   To verify coding style you can install PHP_CodeSniffer and validate your code using `phpcs` `--standard=PMAStandard` `file.php`, see [CodeSniffer](/CodeSniffer "wikilink") for more details.
+-   To verify coding style you can install PHP_CodeSniffer and validate your code using `phpcs` `--standard=PMAStandard` `file.php`, see [[CodeSniffer|CodeSniffer]] for more details.
 -   As far as possible, we want the scripts to be HTML 5 and CSS 2 compliant on one hand, they fit the [PEAR coding standards](http://pear.php.net/manual/en/standards.php) on the other hand. Please pay attention to this.
 -   The exception from PEAR coding standards is not wrapping long translated strings - it cause further complication to translators (embedded new lines in strings).
 -   Variables used for phpMyAdmin Configuration Storage should use underscores; i.e. `table_info` not `bookmarktable`.
@@ -48,16 +48,16 @@ Make sure to add this to your .vimrc to make it work :
 Unit testing
 ------------
 
-We use several test suites to help ensure quality code. All new code should be covered by test cases to ensure proper [Unit Testing](/Unit_Testing "wikilink").
+We use several test suites to help ensure quality code. All new code should be covered by test cases to ensure proper [[Unit Testing|Unit_Testing]].
 
 Best practices
 --------------
 
 -   Please enable error reporting in PHP by `error_reporting` `=` `E_ALL` in `php.ini`.
--   Please enable showing PHP errors and warnings by the `$cfg['Error_Handler']['display']` configuration directive, see [Config\#Error_Handler](/Config#Error_Handler "wikilink").
--   Please use gettext wrappers around all messages (`__('Some` `text')` or `_ngettext()` function). See [Gettext for developers](/Gettext_for_developers "wikilink") for more information.
+-   Please enable showing PHP errors and warnings by the `$cfg['Error_Handler']['display']` configuration directive, see [[Config\#Error_Handler|Config#Error_Handler]].
+-   Please use gettext wrappers around all messages (`__('Some` `text')` or `_ngettext()` function). See [[Gettext for developers|Gettext_for_developers]] for more information.
 -   The DBG extension ([PHP Debugger DBG](http://phpdbg.com/)) is now supported by phpMyAdmin for developers to better debug and profile their code. Please see the [configuration options](http://docs.phpmyadmin.net/en/latest/config.html#cfg_DBG) for more information.
--   If you want to be really helpful, write an entry for the [ChangeLog](/ChangeLog "wikilink").
+-   If you want to be really helpful, write an entry for the [[ChangeLog|ChangeLog]].
 
 Join mailing list
 -----------------
@@ -82,4 +82,4 @@ Except from "borrowed" libraries like PHPExcel and tcpdf, we do not put author n
 -   the author does not "own" the code; he may be more familiar with it but team members can modify it (and the community can propose patches)
 -   significant authors are credited our documentation.
 
-[Category:Devel](/Category:Devel "wikilink")
+[[Category:Devel|Category:Devel]]

@@ -29,4 +29,4 @@ Speaker : [Ruleant](https://github.com/Ruleant)
 -   Designer
 -   Multi-table db query
 
-[Category:DebConf13](/Category:DebConf13 "wikilink")
+[[Category:DebConf13|Category:DebConf13]]

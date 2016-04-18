@@ -1,4 +1,4 @@
-Also see discussion at [2015-04_Meeting_IRC_Log](/2015-04_Meeting_IRC_Log "wikilink").
+Also see discussion at [[2015-04_Meeting_IRC_Log|2015-04_Meeting_IRC_Log]].
 
 Shortcuts should be for common tasks, and generally for tasks that use the keyboard. For instance, a shortcut key to change to the Structure tab maybe a poor candidates because the user will not use their keyboard on the Structure page. The SQL query tab may be a good candidate because the user already will be using their keyboard to enter a portion of the query, using the keyboard to modify it is a good use of shortcut keys. These are just examples and aren't official decisions about the matter.
 

@@ -13,4 +13,4 @@ Followed by this in case of an include or library .php file (not for files in th
 `    exit;`
 `}`
 
-[F](/Category:Devel "wikilink")
+[[F|Category:Devel]]

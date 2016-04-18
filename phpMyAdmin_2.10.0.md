@@ -12,4 +12,4 @@ Release notes
 -   Calendar on search page
 -   DOS-style end-of-lines in setup-generated files
 
-[Category:History](/Category:History "wikilink") [Category:Releases](/Category:Releases "wikilink") [Category:News](/Category:News "wikilink")
+[[Category:History|Category:History]] [[Category:Releases|Category:Releases]] [[Category:News|Category:News]]

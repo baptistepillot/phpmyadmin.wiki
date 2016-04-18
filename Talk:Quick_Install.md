@@ -12,7 +12,7 @@ And YES of course I did check that nothing has been written either before "&lt;p
 What could be wrong?
 
 
-PHP 5.1.6 . Consider upgrading PHP and MySQL, PHP versions 5.1.5/6 are buggy, see <http://bugs.php.net/bug.php?id=39099> , <http://bugs.php.net/bug.php?id=39036> (php515/6 & mysql5024a bug). But can be cookies not working as intended or hardened php issues as well --[windkiel](/User:Jwind "wikilink") 13:25, 11 April 2007 (CEST)
+PHP 5.1.6 . Consider upgrading PHP and MySQL, PHP versions 5.1.5/6 are buggy, see <http://bugs.php.net/bug.php?id=39099> , <http://bugs.php.net/bug.php?id=39036> (php515/6 & mysql5024a bug). But can be cookies not working as intended or hardened php issues as well --[[windkiel|User:Jwind]] 13:25, 11 April 2007 (CEST)
 
 Extract Files
 -------------

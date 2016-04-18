@@ -1,4 +1,4 @@
-See also the [2015-03 Meeting IRC Log](/2015-03_Meeting_IRC_Log "wikilink")
+See also the [[2015-03 Meeting IRC Log|2015-03_Meeting_IRC_Log]]
 
 Supporting Conservancy defend the GPL
 -------------------------------------
@@ -108,4 +108,4 @@ See <https://github.com/phpmyadmin/phpmyadmin/pull/1547>.
 
 ### Meeting
 
-[Category:Meetings](/Category:Meetings "wikilink")
+[[Category:Meetings|Category:Meetings]]

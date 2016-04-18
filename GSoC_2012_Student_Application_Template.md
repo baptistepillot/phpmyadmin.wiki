@@ -1,4 +1,4 @@
-Please keep the titles, the text is there just for description and you can delete it from your application. You can find more detailed information in our [applicant guide](/GSoC_2012_Applicant_Guide "wikilink").
+Please keep the titles, the text is there just for description and you can delete it from your application. You can find more detailed information in our [[applicant guide|GSoC_2012_Applicant_Guide]].
 
 Name
 ----
@@ -73,6 +73,6 @@ Have you ever contributed to some open source project, if so then to which proje
 phpMyAdmin contributions
 ------------------------
 
-Show us what you have contributed to phpMyAdmin so far. Please note that not providing any patch before GSoC, you will most likely won't be accepted (see our [applicant guide](/GSoC_2011_Applicant_Guide "wikilink")).
+Show us what you have contributed to phpMyAdmin so far. Please note that not providing any patch before GSoC, you will most likely won't be accepted (see our [[applicant guide|GSoC_2011_Applicant_Guide]]).
 
-[Category:Google Summer of Code 2012](/Category:Google_Summer_of_Code_2012 "wikilink")
+[[Category:Google Summer of Code 2012|Category:Google_Summer_of_Code_2012]]

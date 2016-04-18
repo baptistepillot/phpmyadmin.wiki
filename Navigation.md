@@ -92,4 +92,4 @@ In order to refresh the navigation, the navigation tree is transversed backwards
 
 The resizing and scrolling of the navigation panel is implemeted in the ResizeHandler and ScrollHandler objects in the 'js/navigation.js' file. Both objects are almost self-contained and only rely on jQuery and the mousewheel plugin.
 
-[Category:Devel](/Category:Devel "wikilink")
+[[Category:Devel|Category:Devel]]

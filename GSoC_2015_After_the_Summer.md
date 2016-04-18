@@ -27,4 +27,4 @@ Some of our current developers and active team members started as a GSoC student
 -   <http://madhuracj.blogspot.ca/2014/07/retrospect.html>
 -   <http://madhuracj.blogspot.ca/2014/08/retrospect-continued.html>
 
-[Category:Google Summer of Code 2015](/Category:Google_Summer_of_Code_2015 "wikilink")
+[[Category:Google Summer of Code 2015|Category:Google_Summer_of_Code_2015]]

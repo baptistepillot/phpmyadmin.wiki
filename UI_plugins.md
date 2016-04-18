@@ -35,4 +35,4 @@ Plugins need to modify somehow phpMyAdmins user interface, so they have to be ab
 
 -   When execution will hit hook place, all hooks from array/object will be called, they can place link or whatever in this place
 
-[UI plugins](/Category:Devel "wikilink")
+[[UI plugins|Category:Devel]]

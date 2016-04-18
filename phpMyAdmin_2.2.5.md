@@ -36,4 +36,4 @@ Release notes
 -   always take into account the get_magic_quotes status
 -   js bugs with MSIE autocomplete feature
 
-[Category:Releases](/Category:Releases "wikilink") [Category:History](/Category:History "wikilink")
+[[Category:Releases|Category:Releases]] [[Category:History|Category:History]]

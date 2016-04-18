@@ -1,6 +1,6 @@
-[E](/Category:Devel "wikilink")
+[[E|Category:Devel]]
 
-The major difference from the [import plugins](/Import_(development) "wikilink") is that there are several functions which each export some piece of the data. See one of the existing plugins for a working example.
+The major difference from the [[import plugins|Import_(development)]] is that there are several functions which each export some piece of the data. See one of the existing plugins for a working example.
 
 The following is a skeleton of an export plug-in:
 

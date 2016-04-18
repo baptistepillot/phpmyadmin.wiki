@@ -1,4 +1,4 @@
-See also the [2015-04 Meeting IRC Log](/2015-04_Meeting_IRC_Log "wikilink")
+See also the [[2015-04 Meeting IRC Log|2015-04_Meeting_IRC_Log]]
 
 Removing unmaintained branches
 ------------------------------
@@ -52,7 +52,7 @@ RFE Add support for xz compression
 
 There is no clear decision, however the difficulty is with installing the module and the fact that the module author is deceased. We will wait several months and see what happens with the module.
 
-Added to [2015-08 Meeting](/2015-08_Meeting "wikilink").
+Added to [[2015-08 Meeting|2015-08_Meeting]].
 
 RFE Voice commands
 ------------------
@@ -131,4 +131,4 @@ The team seems to agree this is reasonable for the user to desire, so we should 
 
 This is unfortunately outside the scope of the project to fix.
 
-[Category:Meetings](/Category:Meetings "wikilink")
+[[Category:Meetings|Category:Meetings]]

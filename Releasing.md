@@ -38,4 +38,4 @@ Once maintenance for given branch is over, it can be removed from git. For examp
 
 `git push origin :MAINT_4_5_3`
 
-[Category:Devel](/Category:Devel "wikilink")
+[[Category:Devel|Category:Devel]]
