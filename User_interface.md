@@ -7,7 +7,7 @@ Where possible, we test for valid user input before submitting a form. For insta
 
 Missing but required form fields should be highlighted in red after the first submission attempt (as seen on the `Create` `database` or `Add` `user` pages).
 
-![Required_field.png](../images/Required_field.png)
+![Required_field.png](images/Required_field.png)
 
 Waiting for server
 ------------------
@@ -21,6 +21,6 @@ Before doing anything destructive (such as DROP DATABASE or TRUNCATE), we should
 
 Confirmation dialogs and informational messages should use the standard interface we've implemented (`PMA_ajaxShowMessage`). 
 
-![AJAX_confirmation.png](../images/AJAX_confirmation.png)
+![AJAX_confirmation.png](images/AJAX_confirmation.png)
 
 [[Category:Devel|Category:Devel]]

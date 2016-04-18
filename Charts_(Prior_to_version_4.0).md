@@ -5,11 +5,11 @@ Chart display
 
 Since phpMyAdmin version 3.4.0, you can easily generate charts from a SQL query by clicking the "Display chart" link in the "Query results operations" area:
 
-![query_result_operations.png](../images/query_result_operations.png)
+![query_result_operations.png](images/query_result_operations.png)
 
 A window layer "Display chart" is shown in which you can select the chart type and configure the titles of the chart and axises.
 
-![display_chart.png](../images/display_chart.png)
+![display_chart.png](images/display_chart.png)
 
 Chart implementation
 --------------------
@@ -75,7 +75,7 @@ First of all a result table of one column and many rows will be drawn as simple 
 `SELECT  569 UNION`
 `SELECT  282`
 
-![one_column.png](../images/one_column.png)
+![one_column.png](images/one_column.png)
 
 And the result of this query and the chart is:
 
@@ -96,7 +96,7 @@ Two column query result table will also generate the same chart as above, but no
 `SELECT  282, '2010-02' UNION`
 `SELECT 2960, '2010-03'`
 
-![two_columns.png](../images/two_columns.png)
+![two_columns.png](images/two_columns.png)
 
 The result of this query and the chart will look like this:
 
@@ -127,7 +127,7 @@ Additional, third, column can be used to specify different series that data belo
 
 The result table and the chart for this query will be something in the lines of this:
 
-![three_columns.png](../images/three_columns.png)
+![three_columns.png](images/three_columns.png)
 
 | Amount | Month   | Operator |
 |--------|---------|----------|
@@ -160,7 +160,7 @@ When having three rows one can just swap some columns and get a different groupi
 
 And the result table and chart will look like:
 
-![three_columns_swap.png](../images/three_columns_swap.png)
+![three_columns_swap.png](images/three_columns_swap.png)
 
 | Amount | Operator | Month   |
 |--------|----------|---------|
