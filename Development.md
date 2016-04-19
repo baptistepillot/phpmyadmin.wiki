@@ -16,7 +16,6 @@ Developer documentation
     -   [[Security pitfalls|Security_pitfalls]] : guidelines on how to avoid them
     -   [[New file template|File_template]]
 -   Quality Assurance (QA)
-    -   [[CodeSniffer usage hints|CodeSniffer]]
     -   [[Continuous Integration|Continuous_Integration]]
     -   [[Unit Testing|Unit_Testing]]
 -   [[Generating pages and ajax responses in pma4|Generating_pages_and_ajax_responses_in_pma4]]
