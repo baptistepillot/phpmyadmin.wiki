@@ -3,11 +3,14 @@ ci.phpmyadmin
 
 Continous integration server runs at <http://ci.phpmyadmin.net/> . It is running Jenkins as described on [[Jenkins Setup|Jenkins_Setup]] page.
 
-It does two jobs:
+It does run following jobs:
 
--   nightly full tests run
--   tests master branch on every commit
--   tests maintenance branches on every commit
+- nightly full tests run
+- tests master branch on every commit
+- tests maintenance branches on every commit
+- website tests
+- error reporting server tests
+- nightly documentation build and links tests
 
 It is configured to send mails to all people who have commited code while the tests broke. This email is sent to devel mailing list as well.
 
@@ -22,6 +25,7 @@ Travis CI
 You can see current results here:
 
 -   <https://travis-ci.org/phpmyadmin/phpmyadmin>
+-   <https://travis-ci.org/phpmyadmin/website>
 -   <https://travis-ci.org/phpmyadmin/error-reporting-server>
 
 Coveralls
