@@ -3,7 +3,7 @@ Our presence on social networks. If team member wants to get access to given soc
 Google+
 -------
 
-**Admin**: ruleant, nijel
+**Admin**: nijel
 
 <https://plus.google.com/+phpmyadmin>
 
@@ -17,13 +17,13 @@ Youtube
 Facebook
 --------
 
-**Admin**: nijel, lem9, ruleant
+**Admin**: nijel, ibennetch
 
 <https://www.facebook.com/pages/PhpMyAdmin/157021164334486>
 
 Twitter
 -------
 
-**Admin**: nijel, lem9
+**Admin**: nijel
 
 <http://twitter.com/phpmya>
