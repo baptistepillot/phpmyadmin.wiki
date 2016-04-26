@@ -1,3 +1,5 @@
+phpMyadmin 4.0 was released on 2013-05-03. The content of this page is kept for historical reasons.
+
 This page shows the feature list for phpMyAdmin 4. This is a base for discussion. Some ideas for [[version 3|phpMyAdmin_3]] could be reused.
 
 Roadmap
