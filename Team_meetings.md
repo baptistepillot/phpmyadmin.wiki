@@ -1,5 +1,6 @@
 * [[2017-03_Meeting]]
 * [[2016-09_Meeting]]
+* [[2016-05_Meeting]]
 * [[2016-04_Meeting_IRC_Log]]
 * [[2016-04_Meeting]]
 * [[2016-03_Meeting]]
