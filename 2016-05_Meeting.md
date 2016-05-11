@@ -1,3 +1,5 @@
+See also [[2016-05_Meeting_IRC_Log|2016-05_Meeting_IRC_Log]]
+
 Attending: ibennetch, nijel
 
 Roadmap for 5.0?
