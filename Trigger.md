@@ -7,15 +7,15 @@ Objective: When a new member record is added to the members table, add a corresp
 3.  In the "Run SQL query/queries on database" form, change the Delimiter to $$. (Located in a small box at the bottom of the form)
 4.  Enter your SQL trigger into the main dialog box on the form. The correct syntax is as follows (per a MySQL employee and it worked for me...)
 
-`CREATE TRIGGER membership `
-`AFTER INSERT ON members `
-`FOR EACH ROW `
-`BEGIN `
-`INSERT INTO member_since (member_id,signup_date) values (NEW.member_id,now()); `
-`END;$$ `
+`CREATE TRIGGER membership `
+`AFTER INSERT ON members `
+`FOR EACH ROW `
+`BEGIN `
+`INSERT INTO member_since (member_id,signup_date) values (NEW.member_id,now()); `
+`END;$$ `
 
 Finally hit "GO" and hopefully you'll have created your new trigger.
 
 for running this command you should have "Super privilege" otherwise you will receive following error :
 
-`#1227 - Access denied; you need the SUPER privilege for this operation`
+`#1227 - Access denied; you need the SUPER privilege for this operation`

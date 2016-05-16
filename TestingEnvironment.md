@@ -26,17 +26,17 @@ Installing Selenium
     -   The dependency requirement for PhpUnit_Selenium is already declared in **composer.json** in the phpMyAdmin directory. But you would require **composer** to be installed on your machine to download the required dependencies.
     -   You can download the composer.phar in the phpMyAdmin directory (if it's not already installed globally on your machine) by running the command below
 
-`curl -sS `[`https://getcomposer.org/installer`](https://getcomposer.org/installer)` | php`
+`curl -sS `[`https://getcomposer.org/installer`](https://getcomposer.org/installer)` | php`
 
 For other composer installation instructions, please refer to [Composer](https://getcomposer.org/doc/00-intro.md#installation-linux-unix-osx)
 
 -   To resolve and download dependencies, run the install command inside the phpMyAdmin directory:
 
-`php composer.phar install`
+`php composer.phar install`
 
 -   If you did a global install and do not have the phar in that directory run this instead:
 
-`composer install`
+`composer install`
 
 ### Configuring Selenium
 
@@ -46,7 +46,7 @@ For other composer installation instructions, please refer to [Composer](https:/
 
 -   If your browser is not natively in English, you will probably have to add this in **config.inc.php**:
 
-`$cfg['Lang'] = 'en';`
+`$cfg['Lang'] = 'en';`
 
 otherwise, tests that are looking for a specific English message will fail.
 
@@ -57,12 +57,12 @@ If you successfully configured your testing environment, you can start running t
 
 -   You can run test from command line specifying the configuration file.
 
-`$ cd $PHPMYADMIN_SOURCES`
-`$ phpunit -c phpunit.xml.nocoverage`
+`$ cd $PHPMYADMIN_SOURCES`
+`$ phpunit -c phpunit.xml.nocoverage`
 
 -   If you are also interested in the code coverage report, run this command. It will take much longer and will use quite a lot memory :
 
-`$ phpunit -c phpunit.xml.dist`
+`$ phpunit -c phpunit.xml.dist`
 
 Currently Unit Tests under heavy development. Details can be found on the [[UnitTesting|UnitTesting]] page.
 

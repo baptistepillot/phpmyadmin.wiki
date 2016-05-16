@@ -49,10 +49,10 @@ Another example is when sql.php is called from another page with the "back" para
 
 To overcome this issue, it is possible to add metadata to links to indicate whether the links will lead to a new page or to a new version of the same page.
 
-`    <!-- Forces the microhistory to record the response as a new page -->`
-`    <a rel="newpage" href="http://www.example.com/pma/server_engines.php?engine=MyISAM"></a>`
+`    <!-- Forces the microhistory to record the response as a new page -->`
+`    <a rel="newpage" href="http://www.example.com/pma/server_engines.php?engine=MyISAM"></a>`
 ``
-`    <!-- Forces the microhistory to just update its record for the current page -->`
-`    <a rel="samepage" href="http://www.example.com/pma/server_engines.php?engine=MyISAM"></a>`
+`    <!-- Forces the microhistory to just update its record for the current page -->`
+`    <a rel="samepage" href="http://www.example.com/pma/server_engines.php?engine=MyISAM"></a>`
 
 [[Category:Devel|Category:Devel]]

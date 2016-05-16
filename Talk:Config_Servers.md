@@ -4,6 +4,6 @@ Default Configs
 
 To view many default configuration settings and values, view
 
-` ./phpMyAdmin/libraries/config.default.php`
+` ./phpMyAdmin/libraries/config.default.php`
 
 -[[AskApache|User:AskApache]] 02:16, 28 April 2012 (CEST)

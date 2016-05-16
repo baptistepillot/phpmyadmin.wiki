@@ -55,11 +55,11 @@ Indentation
 -   See [PEAR identation rules](http://pear.php.net/manual/en/standards.indenting.php) for more details.
 -   If you're using vim as an editor, tabs will automatically be converted into 4 spaces by the directive on top of each file in the phpMyAdmin codebase :
 
-` /* vim: set expandtab sw=4 ts=4 sts=4: */`
+` /* vim: set expandtab sw=4 ts=4 sts=4: */`
 
 Make sure to add this to your .vimrc to make it work :
 
-` set modeline`
+` set modeline`
 
 Unit testing
 ------------

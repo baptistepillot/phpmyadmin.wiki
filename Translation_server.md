@@ -27,12 +27,12 @@ Conflict resolution
 
 In case po files can not be automatically merged, you need to manually fix possible conflicts:
 
-`git remote add weblate `[`git://l10n.cihar.com/phpmyadmin-master.git`](git://l10n.cihar.com/phpmyadmin-master.git)
-`git remote update weblate`
-`git checkout origin/master`
-`git merge weblate/master`
-`# Fix merge conflicts`
-`git commit`
-`git push`
+`git remote add weblate `[`git://l10n.cihar.com/phpmyadmin-master.git`](git://l10n.cihar.com/phpmyadmin-master.git)
+`git remote update weblate`
+`git checkout origin/master`
+`git merge weblate/master`
+`# Fix merge conflicts`
+`git commit`
+`git push`
 
 [[Category:Devel|Category:Devel]] [[Category:Translating|Category:Translating]]

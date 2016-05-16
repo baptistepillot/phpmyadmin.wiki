@@ -19,14 +19,14 @@ See: [[TestingEnvironment|TestingEnvironment]]
 This file runs before starting test and contain all general code that should run before tests. For Selenium tests, no changes should be done in this file, only in phpunit.xml (see test/README.rst).
 
 `<?php`
-` `
-`// Adding phpMyAdmin sources to include path`
-`set_include_path(get_include_path() . PATH_SEPARATOR . dirname(realpath("../index.php");`
-`// Setting constants for testing`
-`define('PHPMYADMIN', 1);`
-`define('TESTSUITE', 1);`
+` `
+`// Adding phpMyAdmin sources to include path`
+`set_include_path(get_include_path() . PATH_SEPARATOR . dirname(realpath("../index.php");`
+`// Setting constants for testing`
+`define('PHPMYADMIN', 1);`
+`define('TESTSUITE', 1);`
 `session_start();`
-`// You can put some additional code that should run before tests here`
+`// You can put some additional code that should run before tests here`
 `?>`
 
 **phpunit.xml**
@@ -50,39 +50,39 @@ Developers may made a local copy of this files - bootstrap.php and phpunit.xml. 
 
 You can run PHPUnit test from command line for whole suite.
 
-`$ cd `<pma_dir>
-`$ phpunit`
+`$ cd `<pma_dir>
+`$ phpunit`
 
-`PHPUnit 3.5.13 by Sebastian Bergmann.`
-`...............................................................  63 / 317 ( 19%)`
-`.............SSSSS............................................. 126 / 317 ( 39%)`
-`............................................................... 189 / 317 ( 59%)`
-`............................................................... 252 / 317 ( 79%)`
-`............................................................SSS 315 / 317 ( 99%)`
+`PHPUnit 3.5.13 by Sebastian Bergmann.`
+`...............................................................  63 / 317 ( 19%)`
+`.............SSSSS............................................. 126 / 317 ( 39%)`
+`............................................................... 189 / 317 ( 59%)`
+`............................................................... 252 / 317 ( 79%)`
+`............................................................SSS 315 / 317 ( 99%)`
 `SS`
-`Time: 4 seconds, Memory: 28.50Mb`
+`Time: 4 seconds, Memory: 28.50Mb`
 
 Or for specific test
 
-`$ phpunit test/libraries/core/PMA_isValid_test.php`
+`$ phpunit test/libraries/core/PMA_isValid_test.php`
 
 Also you can specify configuration files for PHPUnit
 
-`$ phpunit -c my_phpunit.xml --bootstrap my_bootstrap.php`
+`$ phpunit -c my_phpunit.xml --bootstrap my_bootstrap.php`
 
 And include or exclude specific groups.
 
-`$ phpunit --list-groups`
+`$ phpunit --list-groups`
 
-`PHPUnit 3.5.13 by Sebastian Bergmann.`
-`Available test group(s):`
-` - Selenium`
-` - __nogroup__`
-` - common.lib-tests`
+`PHPUnit 3.5.13 by Sebastian Bergmann.`
+`Available test group(s):`
+` - Selenium`
+` - __nogroup__`
+` - common.lib-tests`
 
 And for example exclude Selenium tests.
 
-`$ phpunit --exclude-group Selenium`
+`$ phpunit --exclude-group Selenium`
 
 From a browser.
 

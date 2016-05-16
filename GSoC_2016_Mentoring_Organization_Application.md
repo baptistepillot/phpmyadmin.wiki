@@ -47,7 +47,7 @@ What is your success/fail rate per year?
 -   2014 6/6 100%
 -   2015 4/4 100% \*
 
-`* One student was hired by Google during GSoC, so we've accepted five, but ended up with four.`
+`* One student was hired by Google during GSoC, so we've accepted five, but ended up with four.`
 
 Note that 2008 and 2009 were both under the MySQL program as we were not directly a mentoring organization.
 

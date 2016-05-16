@@ -15,7 +15,7 @@ The changes made through web interface are comitted under your name to a local b
 
 To add new translation for phpMyAdmin, you need to invoke:
 
-`msginit -i po/phpmyadmin.pot -l LANG_CODE --no-translator -o po/LANG_CODE.po`
+`msginit -i po/phpmyadmin.pot -l LANG_CODE --no-translator -o po/LANG_CODE.po`
 
 For the documentaiton, it is enough to add language code into LANGUAGES list in Makefile.
 

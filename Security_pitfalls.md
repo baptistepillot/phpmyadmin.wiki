@@ -33,7 +33,7 @@ echo "<p>This is an example of a badly escaped string : " . $bad_string . "</p>"
 
 When this is evaluated by a Javascript enabled browser, this is printed on the screen:
 
-` This is an example of a badly escaped string : `
+` This is an example of a badly escaped string : `
 
 And a Javascript generated popup saying *"Hello world!"*, but any script could have been executed.
 
@@ -52,7 +52,7 @@ Output :
 
 When this is evaluated by a Javascript enabled browser, this is printed on the screen:
 
-` This is an example of a correctly escaped string : `
+` This is an example of a correctly escaped string : `
 
 <script>
 alert('Hello world!')

@@ -5,23 +5,23 @@ You can install Jenkins using their Debian repository for automatic installation
 
 -   Add repository key to your system
 
-`wget -q -O - `[`http://pkg.jenkins-ci.org/debian/jenkins-ci.org.key`](http://pkg.jenkins-ci.org/debian/jenkins-ci.org.key)` | sudo apt-key add -`
+`wget -q -O - `[`http://pkg.jenkins-ci.org/debian/jenkins-ci.org.key`](http://pkg.jenkins-ci.org/debian/jenkins-ci.org.key)` | sudo apt-key add -`
 
 -   Add these lines at the end of your /etc/apt/sources.list
 
-`## Jenkins CI`
-`deb `[`http://pkg.jenkins-ci.org/debian`](http://pkg.jenkins-ci.org/debian)` binary/`
+`## Jenkins CI`
+`deb `[`http://pkg.jenkins-ci.org/debian`](http://pkg.jenkins-ci.org/debian)` binary/`
 
 -   Now you can install Jenkins using apt-get
 
-`sudo apt-get update`
-`sudo apt-get install jenkins`
+`sudo apt-get update`
+`sudo apt-get install jenkins`
 
 -   Be sure this pulls in Sun Java, Jenkins fails to work with OpenJDK. You will also need a JDK installed, JRE is not enough.
 
 Or download latest debian package from <http://mirrors.jenkins-ci.org/> And install using dpkg
 
-`sudo dpkg -i jenkins_1.413_all.deb`
+`sudo dpkg -i jenkins_1.413_all.deb`
 
 Additional Packages
 -------------------
@@ -30,11 +30,11 @@ Dont forget to install required packages to get code from Git repo and build wit
 
 -   Git
 
-`sudo apt-get install git  # (on older systems the package is called git-core)`
+`sudo apt-get install git  # (on older systems the package is called git-core)`
 
 -   Apache Ant
 
-`sudo apt-get install ant`
+`sudo apt-get install ant`
 
 Testing Environment
 -------------------
@@ -43,13 +43,13 @@ Make sure that you have configured [[TestingEnvironment|TestingEnvironment]] cor
 
 -   You can quick check this by verifying phpUnit version
 
-`phpunit --version`
+`phpunit --version`
 
 Should be 3.5.13 or greater.
 
 -   And try to run phpUnit tests
 
-`phpunit -c phpunit.xml.nocoverage`
+`phpunit -c phpunit.xml.nocoverage`
 
 Getting plugins
 ---------------
@@ -76,32 +76,32 @@ Or using Jenkins CLI:
 
 -   Download CLI jar from <http://localhost:8080/cli>
 
-`wget `[`http://localhost:8080/jnlpJars/jenkins-cli.jar`](http://localhost:8080/jnlpJars/jenkins-cli.jar)
+`wget `[`http://localhost:8080/jnlpJars/jenkins-cli.jar`](http://localhost:8080/jnlpJars/jenkins-cli.jar)
 
 -   Install needed plugins
 
-`java -jar jenkins-cli.jar -s `[`http://localhost:8080`](http://localhost:8080)` install-plugin git`
-`java -jar jenkins-cli.jar -s `[`http://localhost:8080`](http://localhost:8080)` install-plugin clover`
-`java -jar jenkins-cli.jar -s `[`http://localhost:8080`](http://localhost:8080)` install-plugin cloverphp`
-`java -jar jenkins-cli.jar -s `[`http://localhost:8080`](http://localhost:8080)` install-plugin htmlpublisher`
-`java -jar jenkins-cli.jar -s `[`http://localhost:8080`](http://localhost:8080)` install-plugin plot`
-`java -jar jenkins-cli.jar -s `[`http://localhost:8080`](http://localhost:8080)` install-plugin checkstyle`
-`java -jar jenkins-cli.jar -s `[`http://localhost:8080`](http://localhost:8080)` install-plugin violations`
-`java -jar jenkins-cli.jar -s `[`http://localhost:8080`](http://localhost:8080)` install-plugin pmd`
-`java -jar jenkins-cli.jar -s `[`http://localhost:8080`](http://localhost:8080)` install-plugin dry`
-`java -jar jenkins-cli.jar -s `[`http://localhost:8080`](http://localhost:8080)` install-plugin jdepend`
-`java -jar jenkins-cli.jar -s `[`http://localhost:8080`](http://localhost:8080)` install-plugin xunit`
+`java -jar jenkins-cli.jar -s `[`http://localhost:8080`](http://localhost:8080)` install-plugin git`
+`java -jar jenkins-cli.jar -s `[`http://localhost:8080`](http://localhost:8080)` install-plugin clover`
+`java -jar jenkins-cli.jar -s `[`http://localhost:8080`](http://localhost:8080)` install-plugin cloverphp`
+`java -jar jenkins-cli.jar -s `[`http://localhost:8080`](http://localhost:8080)` install-plugin htmlpublisher`
+`java -jar jenkins-cli.jar -s `[`http://localhost:8080`](http://localhost:8080)` install-plugin plot`
+`java -jar jenkins-cli.jar -s `[`http://localhost:8080`](http://localhost:8080)` install-plugin checkstyle`
+`java -jar jenkins-cli.jar -s `[`http://localhost:8080`](http://localhost:8080)` install-plugin violations`
+`java -jar jenkins-cli.jar -s `[`http://localhost:8080`](http://localhost:8080)` install-plugin pmd`
+`java -jar jenkins-cli.jar -s `[`http://localhost:8080`](http://localhost:8080)` install-plugin dry`
+`java -jar jenkins-cli.jar -s `[`http://localhost:8080`](http://localhost:8080)` install-plugin jdepend`
+`java -jar jenkins-cli.jar -s `[`http://localhost:8080`](http://localhost:8080)` install-plugin xunit`
 
 -   Also you may install some additional useful plugins
 
-`java -jar jenkins-cli.jar -s `[`http://localhost:8080`](http://localhost:8080)` install-plugin saferestart`
-`java -jar jenkins-cli.jar -s `[`http://localhost:8080`](http://localhost:8080)` install-plugin dashboard-view`
-`java -jar jenkins-cli.jar -s `[`http://localhost:8080`](http://localhost:8080)` install-plugin jquery`
-`java -jar jenkins-cli.jar -s `[`http://localhost:8080`](http://localhost:8080)` install-plugin jquery-ui`
+`java -jar jenkins-cli.jar -s `[`http://localhost:8080`](http://localhost:8080)` install-plugin saferestart`
+`java -jar jenkins-cli.jar -s `[`http://localhost:8080`](http://localhost:8080)` install-plugin dashboard-view`
+`java -jar jenkins-cli.jar -s `[`http://localhost:8080`](http://localhost:8080)` install-plugin jquery`
+`java -jar jenkins-cli.jar -s `[`http://localhost:8080`](http://localhost:8080)` install-plugin jquery-ui`
 
 -   Restart Jenkins
 
-`java -jar jenkins-cli.jar -s `[`http://localhost:8080`](http://localhost:8080)` safe-restart`
+`java -jar jenkins-cli.jar -s `[`http://localhost:8080`](http://localhost:8080)` safe-restart`
 
 Installing additional required PHP Tools
 ----------------------------------------
@@ -110,22 +110,22 @@ To run code analysis you need to install additional PHP code analyzers. Like `PH
 
 -   Add additional PEAR channels
 
-`sudo pear channel-discover pear.pdepend.org`
-`sudo pear channel-discover pear.phpmd.org`
-`sudo pear channel-discover pear.phpunit.de`
-`sudo pear channel-discover components.ez.no`
-`sudo pear channel-discover pear.netpirates.net`
+`sudo pear channel-discover pear.pdepend.org`
+`sudo pear channel-discover pear.phpmd.org`
+`sudo pear channel-discover pear.phpunit.de`
+`sudo pear channel-discover components.ez.no`
+`sudo pear channel-discover pear.netpirates.net`
 
 -   Install packages
 
-`sudo pear install pdepend/PHP_Depend`
-`sudo pear install phpmd/PHP_PMD`
-`sudo pear install PHPDocumentor`
-`sudo pear install PHP_CodeSniffer`
-`sudo pear install -a phpunit/phpcpd`
-`sudo pear install phpunit/phploc`
-`sudo pear install -a phpunit/PHP_CodeBrowser`
-`sudo pear install -a phpunit/PHPUnit`
+`sudo pear install pdepend/PHP_Depend`
+`sudo pear install phpmd/PHP_PMD`
+`sudo pear install PHPDocumentor`
+`sudo pear install PHP_CodeSniffer`
+`sudo pear install -a phpunit/phpcpd`
+`sudo pear install phpunit/phploc`
+`sudo pear install -a phpunit/PHP_CodeBrowser`
+`sudo pear install -a phpunit/PHPUnit`
 
 Build configuration
 -------------------

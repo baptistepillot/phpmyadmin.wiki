@@ -7,7 +7,7 @@ Format
 
 Example:
 
-`- issue #00001 Added support for foo bar`
+`- issue #00001 Added support for foo bar`
 
 Prefix:
 

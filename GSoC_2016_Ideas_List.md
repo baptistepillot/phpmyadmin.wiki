@@ -142,14 +142,14 @@ Codebase refactoring towards MVC
 
 phpMyAdmin codebase is undergoing refactoring on the lines of MVC architecture. Refactoring under this project will broadly involve Templating and OOPing of the scripts into controllers. The job is to look into the scripts and their linkages across the codebase, and refactor accordingly. Developer documentation regarding templates can be found at \[0\]. For general refactoring procedure expected in this project and for more background information, you can look at \[1\].
 
-`Task #1:- Refactoring the existing controllers and templates as per `[`https://github.com/phpmyadmin/phpmyadmin/issues/11870`](https://github.com/phpmyadmin/phpmyadmin/issues/11870)
+`Task #1:- Refactoring the existing controllers and templates as per `[`https://github.com/phpmyadmin/phpmyadmin/issues/11870`](https://github.com/phpmyadmin/phpmyadmin/issues/11870)
 
-`Task #2:- Templating, making controllers and associated refactoring for Database search:-`
-`libraries/DbSearch.class.php, libraries/DBQbe.class.php.`
+`Task #2:- Templating, making controllers and associated refactoring for Database search:-`
+`libraries/DbSearch.class.php, libraries/DBQbe.class.php.`
 
-`Task #3:- Templating, making controllers and associated refactoring for 'Server=>Status':-`
-`libraries/server_status.lib.php, server_status_monitor.lib.php, server_status_processes.lib.php, server_status_queries.lib.php,`
-`server_status_variables.lib.php, server_status_advisor.lib.php, ServerStatusData.php`
+`Task #3:- Templating, making controllers and associated refactoring for 'Server=>Status':-`
+`libraries/server_status.lib.php, server_status_monitor.lib.php, server_status_processes.lib.php, server_status_queries.lib.php,`
+`server_status_variables.lib.php, server_status_advisor.lib.php, ServerStatusData.php`
 
 This project is open-ended, so, you are welcome to approach things differently. You may plan to refactor some other scripts to different levels and accordingly frame your proposal. You can also discuss your plan or doubts on our development mailing list.
 

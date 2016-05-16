@@ -9,26 +9,26 @@ Do we want to use some extra services Conservancy provides? See <http://sfconser
 
 Do we want to have separate bank account?
 
-`     Please be aware that FSA does not require Conservancy to keep a`
-`     separate bank account for each project.  However, we usually keep some`
-`     of your funds in a segregated account for projects with larger`
-`     balances, mainly to be sure we properly credit your earmarked account`
-`     with interest earned.  If you prefer your funds to be in a segregated`
-`     account, please let us know and we'll try to accommodate the project.`
-`     Note that banking fees are particularly expensive for accounts less`
-`     than $3,500.`
-`     `
+`     Please be aware that FSA does not require Conservancy to keep a`
+`     separate bank account for each project.  However, we usually keep some`
+`     of your funds in a segregated account for projects with larger`
+`     balances, mainly to be sure we properly credit your earmarked account`
+`     with interest earned.  If you prefer your funds to be in a segregated`
+`     account, please let us know and we'll try to accommodate the project.`
+`     Note that banking fees are particularly expensive for accounts less`
+`     than $3,500.`
+`     `
 
 Do we want to receive donations using MissionFish?
 
-`             Conservancy also has a relationship with MissionFish `
-`             (www.missionfish.com) is eBay's nonprofit partner; they `
-`             provide services that allows eBay sellers to donate some or `
-`             all of their sales revenue to registered charities (with `
-`             MissionFish taking a small %age as overhead).  MissionFish `
-`             also enables registered charities to host auctions on eBay `
-`             without incurring transaction fees.  Receiving donations is `
-`             easy; hosting auctions is a bit more complicated.`
+`             Conservancy also has a relationship with MissionFish `
+`             (www.missionfish.com) is eBay's nonprofit partner; they `
+`             provide services that allows eBay sellers to donate some or `
+`             all of their sales revenue to registered charities (with `
+`             MissionFish taking a small %age as overhead).  MissionFish `
+`             also enables registered charities to host auctions on eBay `
+`             without incurring transaction fees.  Receiving donations is `
+`             easy; hosting auctions is a bit more complicated.`
 
 --[Nijel](https://github.com/Nijel) 09:12, 8 October 2013 (CEST)
 

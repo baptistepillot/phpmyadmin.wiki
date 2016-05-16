@@ -89,7 +89,7 @@ Fixing typo
 
 In case you want to fix typo in English (which won't affect translations), it is recommended to fix the typo in po files as well to avoid marking string as fuzzy (and forcing translators to review it). You can do it for example using sed:
 
-`sed -i 's/this is typo/this is a typo/' po/*.po`
+`sed -i 's/this is typo/this is a typo/' po/*.po`
 
 Adding a new message
 --------------------
@@ -122,7 +122,7 @@ When you fix a typo or grammar in a message (not changing the meaning/content of
 
 This can be done with this command :
 
-`sed -i 's/this is typo/this is a typo/' po/*.po`
+`sed -i 's/this is typo/this is a typo/' po/*.po`
 `./scripts/update-po`
 
 Merging different branches

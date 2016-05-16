@@ -44,8 +44,8 @@ Grouping itself, is a process of extracting a common prefix from groups of items
 
 For example:
 
-`// The separator is an underscore`
-`$GLOBALS['cfg']['NavigationTreeDbSeparator'] = "_";`
+`// The separator is an underscore`
+`$GLOBALS['cfg']['NavigationTreeDbSeparator'] = "_";`
 
 And we have the following dbs:
 

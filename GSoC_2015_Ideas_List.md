@@ -78,14 +78,14 @@ By OOPing, we don't expect plainly putting a class keyword over renamed function
 
 -   Table related functionality: OOPing of following lib.php files related to table functionality and restructuring using above concepts.
 
-`libraries/Table.class.php, TableSearch.class.php (these are already classes, just ought to fit into your new Table class scheme)`
-`libraries/tbl_chart.lib.php, tbl_columns_definition_form.lib.php, tbl_gis_visualization.lib.php, tbl_indexes.lib.php,`
-`tbl_printview.lib.php, tbl_relation.lib.php, tbl_views.lib.php`
+`libraries/Table.class.php, TableSearch.class.php (these are already classes, just ought to fit into your new Table class scheme)`
+`libraries/tbl_chart.lib.php, tbl_columns_definition_form.lib.php, tbl_gis_visualization.lib.php, tbl_indexes.lib.php,`
+`tbl_printview.lib.php, tbl_relation.lib.php, tbl_views.lib.php`
 
 -   Similarly for database related scripts..
 
-`libraries/DbSearch.class.php, libraries/DBQbe.class.php (Look for possible overlaps with Table search functionality)`
-`libraries/db_printview.lib.php etc.`
+`libraries/DbSearch.class.php, libraries/DBQbe.class.php (Look for possible overlaps with Table search functionality)`
+`libraries/db_printview.lib.php etc.`
 
 -   In the same line, libraries/structure.lib.php handles 'Structure' component of PMA tables and databases, so OOPing it and integrating it with new Table and Database classes of previous points.
 
@@ -93,12 +93,12 @@ By OOPing, we don't expect plainly putting a class keyword over renamed function
 
 -   For Server=&gt;Status component:-
 
-`libraries/server_status_monitor.lib.php, server_status_processes.lib.php, server_status_queries.lib.php, server_status_variables.lib.php, `
-`server_status_advisor.lib.php, server_user_groups.lib.php`
+`libraries/server_status_monitor.lib.php, server_status_processes.lib.php, server_status_queries.lib.php, server_status_variables.lib.php, `
+`server_status_advisor.lib.php, server_user_groups.lib.php`
 
 -   For Export/Import component:-
 
-`libraries/import.lib.php, libraries/export.lib.php`
+`libraries/import.lib.php, libraries/export.lib.php`
 
 The idea is open-ended and will be part of a work in progress, feel free to self-analyze the codebase, suggest better improvements and accordingly modify the idea. Also, while making above changes, it is to be incrementally made sure that application runs unaffected after merging the changes.
 

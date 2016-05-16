@@ -9,20 +9,20 @@ Here a short example:
 
 Instead of
 
-`012345 (string index)`
-`Närhet (displayed "ISO" representation)`
+`012345 (string index)`
+`Närhet (displayed "ISO" representation)`
 
 which should be stored as utf8 encoded string
 
-`0  [1´ä´2 ] 3   4   5   6  (idx)`
-`N  [Ã   ¤ ] r   h   e   t  (ISO)`
-`4e  c3  a4  72  68  65  74 (HEX)`
+`0  [1´ä´2 ] 3   4   5   6  (idx)`
+`N  [Ã   ¤ ] r   h   e   t  (ISO)`
+`4e  c3  a4  72  68  65  74 (HEX)`
 
 the data arrives already as "NÃ¤rhet" at mysqld and is stored as "double utf8 encoded" string (1st conversion done by your application, 2nd by mysql):
 
-`0  [1   2 ][3   4 ] 5   6   7   8  (idx)`
-`N   Ã   ƒ   Â   ¤   r   h   e   t  (ISO)`
-`4e  c3  83  c3  a4  72  68  65  74 (HEX)`
+`0  [1   2 ][3   4 ] 5   6   7   8  (idx)`
+`N   Ã   ƒ   Â   ¤   r   h   e   t  (ISO)`
+`4e  c3  83  c3  a4  72  68  65  74 (HEX)`
 
 Facit: The data is already stored "garbled" in the database.
 
@@ -31,20 +31,20 @@ Problem 2: wrong charset
 
 f.e. an UTF-8 encoded string is stored in a column which is marked as latin
 
-`012345 (string index)`
-`Närhet (displayed "ISO" representation)`
+`012345 (string index)`
+`Närhet (displayed "ISO" representation)`
 
 which should be stored as utf8 encoded string
 
-`0  [1´ä´2 ] 3   4   5   6  (idx)`
-`N  [Ã   ¤ ] r   h   e   t  (ISO)`
-`4e  c3  a4  72  68  65  74 (HEX)`
+`0  [1´ä´2 ] 3   4   5   6  (idx)`
+`N  [Ã   ¤ ] r   h   e   t  (ISO)`
+`4e  c3  a4  72  68  65  74 (HEX)`
 
 but is stored as latin
 
-`0   1   2   3   4   5   6  (idx)`
-`N   Ã   ¤   r   h   e   t  (ISO)`
-`4e  c3  a4  72  68  65  74 (HEX)`
+`0   1   2   3   4   5   6  (idx)`
+`N   Ã   ¤   r   h   e   t  (ISO)`
+`4e  c3  a4  72  68  65  74 (HEX)`
 
 resulting in NÃ¤rhet instead of Närhet
 
@@ -55,7 +55,7 @@ You need to tell MySQL what charset you are using in your scripts. In PHP the my
 
 always execute
 
-`SET NAMES 'UTF8';`
+`SET NAMES 'UTF8';`
 
 as first statement after you connected to your MySQL server.
 
@@ -69,7 +69,7 @@ In best, use UTF-8 everywhere:
 -   tell the browser:
     -   through HTTP headers:
 
-`header('Content-Type: text/html; charset=UTF-8', true);`
+`header('Content-Type: text/html; charset=UTF-8', true);`
 
 -   -   OR/AND inside the HTML:
 
@@ -106,10 +106,10 @@ To keep the content of the old garbled "double encoded" data you have to "ungarb
 
 Then MAKE A BACKUP/COPY of your db and change the line
 
-`/*!40101 SET NAMES latin1 */; `
+`/*!40101 SET NAMES latin1 */; `
 
 in the export file to
 
-`/*!40101 SET NAMES utf8 */;`
+`/*!40101 SET NAMES utf8 */;`
 
 and import it back into the database (selecting "charset of file = utf8", which is the default setting).

@@ -9,16 +9,16 @@ For Windows users having particular difficulty installing the extension, [this f
 
 :\* Correct extension_dir:
 
-`; Directory in which the loadable extensions (modules) reside.`
-`extension_dir = C:\PHP\ext`
+`; Directory in which the loadable extensions (modules) reside.`
+`extension_dir = C:\PHP\ext`
 
 :\* Dynamic Extensions (near other lines of "extension=..."):
 
-`extension=php_mbstring.dll `
+`extension=php_mbstring.dll `
 
 :\* In the Windows Extension section, un-comment (by removing the semi-colon):
 
-`;extension=php_mbstring.dll `
+`;extension=php_mbstring.dll `
 
 -   Now save php.ini; a web-server restart may be needed for the changes to take effect.
 

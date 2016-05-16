@@ -1,6 +1,6 @@
 Note: phpMyAdmin 2.11.7.1 doesn't let you change the language. Fix: Add
 
-`'lang', `
+`'lang', `
 
 to the allow_list in line 404 of libraries/common.inc.php
 

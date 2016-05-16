@@ -22,10 +22,10 @@ Here is a little tutorial how to set up themes per server. I'm not sure if this 
 
 All that is need to get to see the themes is to create the themes directory see [[FAQ 2.7|FAQ_2.7]] or read on. I just copied themes/original and made some changes to the background color
 
-`cd themes`
-`cp ./original ./big_green`
-`vi ./big_green/css/theme_right.css.php`
-`vi ./big_green/css/theme_left.css.php`
+`cd themes`
+`cp ./original ./big_green`
+`vi ./big_green/css/theme_right.css.php`
+`vi ./big_green/css/theme_left.css.php`
 
 Now delete the cookies in your browser and login to phpMyAdmin
 

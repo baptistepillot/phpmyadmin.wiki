@@ -20,8 +20,8 @@ authSetUser()
 
 After provided credentials are successfully verified against MySQL, this function is called. It needs to store the credentials to be available for further usage. At least it has to do following:
 
-`   $GLOBALS['cfg']['Server']['user']     = $GLOBALS['PHP_AUTH_USER'];`
-`   $GLOBALS['cfg']['Server']['password'] = $GLOBALS['PHP_AUTH_PW'];`
+`   $GLOBALS['cfg']['Server']['user']     = $GLOBALS['PHP_AUTH_USER'];`
+`   $GLOBALS['cfg']['Server']['password'] = $GLOBALS['PHP_AUTH_PW'];`
 
 But it might also store login information in cookies or whatever other storage.
 

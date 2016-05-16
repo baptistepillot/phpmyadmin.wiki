@@ -90,10 +90,10 @@ Edit config.inc.php
 
 Now edit `./`[[`config.inc.php`|config.inc.php]] and add the following two lines (somewhere near the other directives like `auth_type` is good):
 
-`$cfg['Servers'][$i]['controluser']   = 'pma';`
-`  //Use here whatever username was created above`
+`$cfg['Servers'][$i]['controluser']   = 'pma';`
+`  //Use here whatever username was created above`
 
-`$cfg['Servers'][$i]['controlpass']   = 'pmapass';`
-`  //use here the password to match that user`
+`$cfg['Servers'][$i]['controlpass']   = 'pmapass';`
+`  //use here the password to match that user`
 
 [[Category:Configuration|Category:Configuration]]

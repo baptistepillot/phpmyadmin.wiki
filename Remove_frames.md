@@ -97,8 +97,8 @@ Derives from PMA_Page and overrides some sections :
 A section_subsection.php file loads a corresponding inc.php file, creates an instance of a PMA_Page Class (using a [factory pattern](http://www.oodesign.com/factory-pattern.html)) and loads the page :
 
 `<?php`
-`require "libraries\Page.Class.php";`
-`$page = PageFactory->create("section_subsection");`
+`require "libraries\Page.Class.php";`
+`$page = PageFactory->create("section_subsection");`
 `$page->display_page();`
 `?>`
 
@@ -107,9 +107,9 @@ A section_subsection.php file loads a corresponding inc.php file, creates an ins
 When updating only a section of a page, f.e. when clicking a different tab, the corresponding function class can be used to get the html part that changes. This part can be replaced in the original html page. f.e.:
 
 `<?php`
-`require "libraries\Page.Class.php";`
-`$page = PageFactory->create("section_subsection");`
-`return $page->display_data();`
+`require "libraries\Page.Class.php";`
+`$page = PageFactory->create("section_subsection");`
+`return $page->display_data();`
 `?>`
 
 The output of this function/page can be inserted/replaced by Javascript in the current page. (AHAH)

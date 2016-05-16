@@ -5,7 +5,7 @@ Installing Sphinx
 
 On Debian/Ubuntu system, you can install it via this command:
 
-`sudo apt-get install python-sphinx`
+`sudo apt-get install python-sphinx`
 
 For installation on other systems, see [Installing Sphinx](http://sphinx-doc.org/latest/install.html).
 
@@ -19,7 +19,7 @@ Building
 
 Building HTML version:
 
-`make -C doc/ html`
+`make -C doc/ html`
 
 The result will be in doc/html folder.
 
