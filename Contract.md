@@ -9,16 +9,15 @@ refactoring.
 ## Work plan
 
 The ideal candidate will dynamically balance their workload based on outstanding issues and priority,
-but is anticipated as:
-
-* Code base improvement like refactoring and writing unit tests (45%)
-
-* Bug fixing and issue assessment (45%)
-
-* Implementation of new features (5%)
+but is anticipated to break down to these percentages (in priority order of what's most important to least):
 
 * Security maintenance (5%)
 
+* Bug fixing and issue assessment (45%)
+
+* Code base improvement like refactoring and writing unit tests (45%)
+
+* Implementation of new features (5%)
 
 ## Work conditions
 
