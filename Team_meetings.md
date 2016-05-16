@@ -1,5 +1,10 @@
+# Planned meetings
+
 * [[2017-03_Meeting]]
 * [[2016-09_Meeting]]
+
+# Past meetings 2016
+
 * [[2016-05_Meeting_IRC_Log]]
 * [[2016-05_Meeting]]
 * [[2016-04_Meeting_IRC_Log]]
@@ -9,6 +14,9 @@
 * [[2016-02_Meeting]]
 * [[2016-01_Meeting_IRC_Log]]
 * [[2016-01_Meeting]]
+
+# Past meetings 2015
+
 * [[2015-11_Meeting_IRC_Log]]
 * [[2015-11_Meeting]]
 * [[2015-10_Meeting_IRC_Log]]
@@ -32,6 +40,9 @@
 * [[2015-01_Meeting_IRC_Log]]
 * [[2015-01_Meeting_(FOSDEM)]]
 * [[2015-01_Meeting]]
+
+# Past meetings 2014
+
 * [[2014-12_Meeting]]
 * [[2014-11_Meeting_IRC_Log]]
 * [[2014-11_Meeting]]
@@ -52,6 +63,9 @@
 * [[2014-02_Meeting]]
 * [[2014-01_Meeting_IRC_Log]]
 * [[2014-01_Meeting]]
+
+# Past meetings 2013
+
 * [[2013-12_Meeting_IRC_Log]]
 * [[2013-12_Meeting]]
 * [[2013-11_Meeting_IRC_Log]]
@@ -61,6 +75,12 @@
 * [[2013-09_Meeting_IRC_Log]]
 * [[2013-09_Meeting]]
 * [[2013-08_Meeting_(DebConf13)]]
+
+# Past meetings 2012
+
 * [[2012-02_Meeting_(FOSDEM)_Discussions]]
 * [[2012-02_Meeting_(FOSDEM)_Agenda]]
+
+# Past meetings 2010
+
 * [[2010-02_Meeting_(FOSDEM)]]
