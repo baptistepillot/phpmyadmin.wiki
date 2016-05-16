@@ -87,6 +87,7 @@ Document the code
 -   Use inline documenation.
 -   PHP-Doc compatible for PHP.
 -   JS-Doc compatible for JavaScript.
+-   End user documentation, see [[Documentation]]
 
 Author names
 ------------
