@@ -14,7 +14,7 @@ refactoring.
 
 * Implementation of new features (5%)
 
-* Security coordination (5%)
+* Security maintenance (5%)
 
 ## Work conditions
 
