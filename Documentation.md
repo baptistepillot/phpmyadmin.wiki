@@ -25,7 +25,7 @@ The result will be in doc/html folder.
 
 The documentation is automatically built on [Read the Docs](https://readthedocs.org/) service:
 
--   [HTML version](https://phpmyadmin.readthedocs.org/en/latest/)
+-   [HTML version](https://docs.phpmyadmin.net/en/latest/)
 -   [Downloads of other formats](https://readthedocs.org/projects/phpmyadmin/downloads/)
 
 Translating
@@ -39,13 +39,13 @@ The documentation contains lot of [inline markup](http://sphinx-doc.org/rest.htm
 
 ### Updating
 
-To update version for translation, you need to have installed Sphinx and Gettext and checkout of both phpmyadmin and localized_docs repositories in same top level directory. Updating is then just matter of calling:
+To update version for translation, you need to have installed Sphinx and Gettext. Updating is then just matter of calling:
 
-`make`
+    git submodule update --remote
+    make
 
-This automatically updates po files, generates mo files and synchronizes sources of the documentation. Review changes and commit them using:
+See <https://github.com/phpmyadmin/localized_docs/blob/master/README.rst> for more details.
 
-`git commit -a -m 'Update generated files'`
 
 Links
 -----
