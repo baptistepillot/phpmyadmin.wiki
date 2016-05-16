@@ -2,3 +2,9 @@ Popular destinations:
 * [[Team meetings|Team_meetings]]
 * [[GSoC home|GSoC_home]]
 * [[Developer guidelines|Developer_guidelines]]
+
+User resources:
+* [Documentation](https://docs.phpmyadmin.net/)
+* [FAQ](https://docs.phpmyadmin.net/en/latest/faq.html)
+* [Support](https://www.phpmyadmin.net/support/)
+* [Download](https://www.phpmyadmin.net/downloads/)
