@@ -116,6 +116,7 @@ here are some documents which apply when asking for reimbursements:
 
 - [[Reimbursements]]
 - [[Travel_policy]]
+- [[Membership]]
 
 API documentation
 -----------------
