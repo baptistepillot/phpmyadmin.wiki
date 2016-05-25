@@ -1,6 +1,14 @@
 [[phpMyAdmin|phpMyAdmin]] is [Open Source](https://en.wikipedia.org/wiki/Open-source_software), so you're invited to contribute to it. Many great features have been written by other people and you too can help to make phpMyAdmin a useful tool.
 
-If you're planning to contribute source, please read the following information:
+What to contribute?
+-------------------
+
+You want to start contributing to phpMyAdmin and have no idea where to start?
+See Issue fixing section below.
+
+If you speak a language besides English, take a look at the
+[translations](https://www.phpmyadmin.net/translations/) page for to see if
+your languages needs improvement.
 
 Issue fixing
 ------------
@@ -107,6 +115,14 @@ here are some documents which apply when asking for reimbursements:
 
 - [[Reimbursements]]
 - [[Travel_policy]]
+
+API documentation
+-----------------
+
+All used functions and files should be described in the [phpDocumentor](http://phpdoc.org) format.
+
+Developer documentation can be viewed at <https://develdocs.phpmyadmin.net/>
+
 
 
 [[Category:Devel|Category:Devel]]

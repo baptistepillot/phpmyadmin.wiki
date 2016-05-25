@@ -40,25 +40,6 @@ Developer documentation
     -   [[Social networks|Social_networks]]
 -   [[Team meetings|:Category:Meetings]]
 
-Organization
-------------
-
--   [[Reimbursements|Reimbursements]]
-
-API documentation
------------------
-
-All used functions and files should be described in the [phpDocumentor](http://phpdoc.org) format.
-
-Developer documentation can be viewed at <https://develdocs.phpmyadmin.net/>
-
-What to contribute?
--------------------
-
-You want to start contributing to phpMyAdmin and have no idea where to start? Look at the [issues tracker](https://github.com/phpmyadmin/phpmyadmin/issues) for some feature you like.
-
-If you speak a language besides English, take a look at the [translations](http://www.phpmyadmin.net/home_page/translations.php) page for to see if your languages needs improvement.
-
 What is planned?
 ----------------
 
