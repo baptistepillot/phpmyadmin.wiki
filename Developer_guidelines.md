@@ -46,6 +46,7 @@ Branches in Git
 -   All new features are developed in master branch.
 -   There are also maintenance branches for every code stream (eg. all 4.1.x releases are made from QA_4_1 branch), these get bug fixes.
 -   There are branches for every release (eg. MAINT_4_1_1 for 4.1.1 release), which are used for possible security releases.
+-   See [[Git]] for tips for using Git
 
 Coding style
 ------------

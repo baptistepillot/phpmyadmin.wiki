@@ -1,7 +1,6 @@
 Developer documentation
 -----------------------
 
--   [[Git usage hints|Git]]
 -   [[Issue tracker|Issue_tracker]]
 -   [[Translating|Translating]]
     -   [[Gettext for developers|Gettext_for_developers]]
