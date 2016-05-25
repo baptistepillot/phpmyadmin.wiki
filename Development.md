@@ -34,9 +34,6 @@ Developer documentation
 -   [[Short links|Short_links]]
 -   [[English styleguide|English_styleguide]] for written text presented to the user rather than code
 -   [[User interface|User_interface]] — expectations about how we interact with the user
--   Resources
-    -   [[Project infrastructure|Infrastructure]]
-    -   [[Social networks|Social_networks]]
 -   [[Team meetings|:Category:Meetings]]
 
 [[Category:Devel|Category:Devel]] [[Category:NeedHelp|Category:NeedHelp]]

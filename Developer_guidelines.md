@@ -118,6 +118,8 @@ here are some documents which apply when asking for reimbursements:
 - [[Reimbursement policy|Reimbursements]]
 - [[Travel policy|Travel_policy]]
 - [[Team meetings|Meetings]]
+- [[Project infrastructure|Infrastructure]]
+- [[Social networks|Social_networks]]
 
 API documentation
 -----------------
