@@ -4,7 +4,7 @@ The wiki is mostly focused on developers, if you are looking for user documentat
 
 ## Popular destinations
 
-* [[Team meetings|Team_meetings]]
+* [[Team meetings|Meetings]]
 * [[GSoC home|GSoC_home]]
 * [[Developer guidelines|Developer_guidelines]]
 

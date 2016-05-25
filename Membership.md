@@ -16,6 +16,11 @@ There is a private team mailing list, you should have been subscribed to it on a
 
 If you want to closely follow bug/feature/patches tracker, you're welcome to subscribe to the [git notifications mailing lists](https://lists.phpmyadmin.net/mailman/listinfo/git) which will notify you of all changes on the trackers or subscribe to change notification through Github.
 
+Monthly meetings
+----------------
+
+Every second Wednesday in a month the IRC meeting is in place, see [[Meetings]].
+
 Git setup
 ---------
 
