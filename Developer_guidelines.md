@@ -123,6 +123,14 @@ All used functions and files should be described in the [phpDocumentor](http://p
 
 Developer documentation can be viewed at <https://develdocs.phpmyadmin.net/>
 
+What is planned?
+----------------
+
+Planning for past versions or general idea proposals:
+
+-   [[phpMyAdmin_3]]
+-   [[phpMyAdmin_4]]
+-   [[UI_plugins]]
 
 
 [[Category:Devel|Category:Devel]]

@@ -40,11 +40,4 @@ Developer documentation
     -   [[Social networks|Social_networks]]
 -   [[Team meetings|:Category:Meetings]]
 
-What is planned?
-----------------
-
--   See suggestions for [[phpMyAdmin 3|phpMyAdmin_3]] (which has of course been released, but some of the proposed features haven't been implemented).
--   See suggestions for [[phpMyAdmin 4|phpMyAdmin_4]] (which has also been released)
--   [[UI plugins|UI_plugins]]
-
 [[Category:Devel|Category:Devel]] [[Category:NeedHelp|Category:NeedHelp]]
