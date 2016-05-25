@@ -108,15 +108,16 @@ Except from "borrowed" libraries like PHPExcel and tcpdf, we do not put author n
 -   the author does not "own" the code; he may be more familiar with it but team members can modify it (and the community can propose patches)
 -   significant authors are credited our documentation.
 
-Conservancy
------------
+phpMyAdmin project and Software Freedom Conservancy
+---------------------------------------------------
 
 phpMyAdmin is member project of Software Freedom Conservancy, 
 here are some documents which apply when asking for reimbursements:
 
-- [[Reimbursements]]
-- [[Travel_policy]]
 - [[Membership]]
+- [[Reimbursement policy|Reimbursements]]
+- [[Travel policy|Travel_policy]]
+- [[Team meetings|Meetings]]
 
 API documentation
 -----------------
