@@ -1,9 +1,9 @@
-This is a short documentation on creating a release of phpMyAdmin. The --tag option should not be used on pre-release versions.
+This is a short documentation on creating a release of phpMyAdmin.
 
 1.  Adjust ChangeLog in the target branch - at least release date has to be set
 2.  Checkout the **phpmyadmin** repository, **master** branch (even if you intend to release from another branch).
 3.  Run `./scripts/create-release.sh`, for example: `./scripts/create-release.sh` `3.3.0` `MAINT_3_3_0` `--tag` `--stable`
-4.  Follow instructions printed by the script, most imprtantly
+4.  Follow instructions printed by the script, most importantly
     -   Write release notes
     -   Upload the files to the file server
     -   Add news item and send announcement mails
@@ -12,7 +12,7 @@ This is a short documentation on creating a release of phpMyAdmin. The --tag opt
 Stable releases
 ---------------
 
-For stable releases, we maintain separate STABLE branch in Git, which users can follow. This one is updated by pass `--stable` to the create release script:
+For stable releases, we maintain separate STABLE branch in Git, which users can follow. This one is updated by passing `--stable` to the create release script:
 
 `./scripts/create-release.sh 4.5.4 MAINT_4_5_4 --tag --stable`
 
