@@ -122,6 +122,61 @@ madhuracj-mobile:  Hello everyone
 ibennetch:  Or some other way to configure ssl for replication user.
 nijel:  probably, though that needs UI as well what makes it a bit more complex
 nijel:  madhuracj-mobile: you're one hour late, but we're still not yet done ;-)
-
-
+ibennetch:  Welcome madhuracj-mobile 
+madhuracj-mobile:  Yeah, I have set the wrong time to the calendar event.
+nijel:  ibennetch: I really don't see other way than to provide these options as SSL seems to be more widely used these days...
+ibennetch:  Okay, as long as we agree to adding all the configuration directives for a controluser.
+ibennetch:  I don't see any other way to do it, but hate adding all those new directives.
+ibennetch:  Oh, well :-)
+ibennetch:  Shall we wrap up or does everyone have a bit more time?
+nijel:  I can continue
+DevenB:  I am fine with half an hour more at least. 
+madhuracj-mobile:  Fine with me as well
+ibennetch:  Then we're on to the Lightning Round -- issues, pull requests, and so on.
+ibennetch:  I've proposed a patch for the controluser ssl issue, which seems to work for me, but needs someone else to review it before merging.
+nijel:  I've just posted my comment there :-)
+ibennetch:  Cool, I'll look in to that.
+ibennetch:  Next up is the pop out SQL window.
+ibennetch:  Is there enough there to work with? Should we close it or leave it open for now?
+nijel:  I think current code is not really useful and the pull request has not been updated for quite some time...
+nijel:  so I suggest closing this for now.
+ibennetch:  That's what I also thought.
+ibennetch:  setcookie/getcookie
+ibennetch:  Is this anything useful right now? One of the last comments is that without the matching PHP code it is rather useless, so I suspect we should close this as well.
+nijel:  I agree to close this.
+DevenB:  yes. plus it has not been updated since long and only has partial code as far as I think. I agree. 
+ibennetch:  Okay, moving on
+ibennetch:  ENUM editor adding extra blank spaces. Does this make sense?
+madhuracj-mobile:  Looks like a bug and nees to be fixed.
+ibennetch:  The editor defaults to 4 ENUM fields, if I fill in two and leave two blank it defines my enum like ('1','2','','')
+ibennetch:  Okay, I'll look in to that as well.
+ibennetch:  Any opinions about the favorite tables error?
+nijel:  indeed ENUM looks like a bug
+ibennetch:  No one was able to reproduce it. Can we close it?
+DevenB:  I can understand what he means now today when I re-read it. 
+ibennetch:  thanks nijel also
+madhuracj-mobile:  Not worth fixing IMO.
+nijel:  I think that I understood the problem here, but failed to reproduce it... The code handling it is quite straightforward...
+DevenB:  He means that the notice should only be shown when the Favorites button is hovered upon. and not when the actual popup is hovered.
+DevenB:  But that does not make much sense to me to fix as a bug. 
+ibennetch:  Oh? Perhaps I misunderstood his report. Trying to reproduce now...
+ibennetch:  No, I still don't see a problem here.
+ibennetch:  So we agree to close the Favorites popup issue?
+nijel:  Indeed the popup will not disappear if you are over it, but I don't think this is a bug...
+nijel:  so yes, we can close this
+DevenB:  yes. we can go ahead and close this.
+ibennetch:  I think that's the expected behavior with any UI...unless I'm completely missing the point.
+madhuracj-mobile:  Agreed to close this
+ibennetch:  Finally the SSL issues. nijel added some code about this so maybe the issue is outdated now
+ibennetch:  PHP documentation seems pretty clear about this but Michal was able to reproduce and fix some issues 
+nijel:  I really don't understand the OpenSSL problem there. The code used in case of useOpenSSL returning false is pretty much same as ours
+nijel:  The problem is that original reporter didn't really come back to the issue (I believe it was originally reported on the list)...
+ibennetch:  It was on the mailing list, so we can send a reply there. He/she was pretty responsive on email after the initial report.
+ibennetch:  Unless there's something else I think we can wind the meeting down.
+nijel:  okay, let's try to get him involved in the issue tracker
+nijel:  I also think we're done now
+ibennetch:  Thanks everyone for the good discussion. We'll discuss the wiki on the mailing list and look to vote in about a week about a direction.
+nijel:  thanks everybody for attending and see you in a month
+DevenB:  Bye everyone. Thanks for attending. See you in the next meeting. :-)
+madhuracj-mobile:  Bye.
 ```

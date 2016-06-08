@@ -35,4 +35,6 @@ Closing/assigning issues/PRs
 
 ### Meeting
 
+Issues were discussed and decision was made in the issue tracker.
+
 [[Category:Meetings|Category:Meetings]]
