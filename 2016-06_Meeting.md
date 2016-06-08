@@ -6,6 +6,11 @@ Last month, we discussed whether we were happy with the github wiki; we aren't e
 
 ### Meeting
 
+* AlecT was persuading rest of meeting that Mediawiki is the best choice
+* It indeed has way more features that other possibilities, though we don't use most them anywa
+* In the end the decision was postponed as we clearly need more time to discuss this
+* AlecT offered help with Mediawiki setup and migration in case we choose this way
+
 Controluser/replication socket connections/SSL
 ----------------------------------------------
 
@@ -14,6 +19,8 @@ We are potentially adding a lot more configuration options (see https://github.c
 Is this the right thing to do?
 
 ### Meeting
+
+* There doesn't seem to be other option than to allow configuring all these things for auxiliary connections as well.
 
 Closing/assigning issues/PRs
 ----------------------------
