@@ -1,3 +1,9 @@
+# IRC meeting location
+
+The meetings happen on the freenode network on the #phpmyadmin channel.
+
+They are scheduled on every second Wednesday in a month at 12:00 UTC.
+
 # Planned meetings
 
 * [[2017-03_Meeting]]
