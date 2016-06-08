@@ -1,13 +1,14 @@
 This is a short documentation on creating a release of phpMyAdmin.
 
-1.  Adjust ChangeLog in the target branch - at least release date has to be set
+1.  Adjust ChangeLog in the target branch - at least release date has to be set, if performing a security release then make sure security issues are noted in the ChangeLog as well.
+    Set the proper version in the appropriate files (noted by the script).
 2.  Checkout the **phpmyadmin** repository, **master** branch (even if you intend to release from another branch).
 3.  Run `./scripts/create-release.sh`, for example: `./scripts/create-release.sh` `3.3.0` `MAINT_3_3_0` `--tag` `--stable`
 4.  Follow instructions printed by the script, most importantly
     -   Write release notes
     -   Upload the files to the file server
     -   Add news item and send announcement mails
-    -   Increase version in released branch
+    -   Increase version in released branch (usually gets a `-dev` suffix so that the error-reporting server knows the difference between a released version and a development version).
 
 Stable releases
 ---------------
