@@ -9,7 +9,7 @@ refactoring.
 ## Work plan
 
 The ideal candidate will dynamically balance their workload based on outstanding issues and priority,
-but is anticipated to break down to these percentages (in priority order of what's most important to least):
+but is anticipated to break down to these percentages (in priority order of what's most important to least important):
 
 * Security maintenance (5%)
 
