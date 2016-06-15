@@ -3,7 +3,7 @@
 The wiki is mostly focused on developers, if you are looking for user documentation, you can find it at <https://docs.phpmyadmin.net/>.
 
 ## Baptiste Pillot's resources
-* [[Development configuration installation reminder|dev-reminer]]
+* [[Development configuration installation reminder|dev-reminder]]
 
 ## Popular destinations
 
